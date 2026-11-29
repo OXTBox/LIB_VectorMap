@@ -1,0 +1,100 @@
+# LIB_VectorMap: the plan (tube v1-01)
+
+28 Nov 2026, Claude (Opus). Plan only, nothing built. From your note `About_Lib_VectorMap.txt` (27 Nov, 8:21 pm)
+and your stack "Imagine this as 3D cities" (one card: your note in a field, and the ladder SESSION > CONCEPT >
+Feature > SubSystem > ... > Options drawn as boxes with arrows stepping down to the left).
+
+## In plain words
+
+The whole LIB_ARRAY as one open black field seen from above, like a flying overseer. Every piece of work is a
+building. **Height = time spent on it** (each bump of work adds a storey). **Nearness to 0,0,0 = how much it
+matters now** (the Priority Tube's rank 1 stands at the centre). Labels float above it all: the project names,
+and above them the big system each belongs to (Vibecode3D, xt3d / raylib-xtalk, Python, shared LIB_*).
+Black glass, neon edges, LED windows: a city inside a computer, not a suburb.
+
+The Priority Tube shows **what comes next**. The VectorMap shows **everything at once**: how big each thing
+has grown, where the time went, what is waiting, what is blocked.
+
+## Your ladder as a city
+
+| Your level | In the city | What it comes from |
+|---|---|---|
+| SESSION | one whole city, saved as its own map (your "oh wow": each session city in its own game map). Flip through them like levels and watch the city grow | session logs (`~/projects/logs`), Claude's transcripts, the commits of that day |
+| (system) | a **district**: a slice of the circle around 0,0,0, with its name floating highest: VIBECODE3D, XRAY / RAYLIB-XTALK, PYTHON, GAMES, SHARED LIB_* | Project Map zones (`LIB_DEV/ProjectMap/board.txt`) |
+| CONCEPT | a **block** with a floating label (a LIB, a game, an app; a Tube item) | the 55 repos, the Tube's items (`items.txt`, `extra_items.txt`) |
+| Feature | a **building** in the block | the Project Map's has / done / next lines, the Tube's bubbles |
+| SubSystem | the building's **floors** in a different shade (engine part, library, tool it leans on) | the Project Map's `link:` lines |
+| Issue | a **red beacon** on the roof (gone when fixed, a dim stub stays as history) | `LIB_SYSTEM/ISSUES` (34 tickets) |
+| Analysis, Options, Tests | **rooftop greebles**: antennas (analysis docs), a fork of thin masts (options waiting for your choice), a lit ring (tests passing; red when failing) | PLAN / HANDOFF files, the questions in them, the test lists |
+
+**My recommendation for the root:** SESSION, as you guessed. A session is the natural "save": one city map
+per session, and the newest is the one you open. CONCEPT is then the first thing you see inside it.
+
+## What kind of building (your question)
+
+Keep it to the known knowns, a few clear kinds, shape by what the thing **is**, size by how **big** it is:
+
+| Kind | Shape | Which things |
+|---|---|---|
+| Tower | tall, thin | engines and apps that grow by steady work: Vibecode3D, xt3d, xtalk_py, iGame3D XT |
+| Arena | wide, low, a ring | games (LIB_GAMES, Comfy Games, Prompt & Glaze) |
+| Library | long block with columns of light | knowledge: the corpus, LIB_LISTS, LIVECODE_FACTS, GAD |
+| Warehouse | big footprint, flat | stored data: XTJSON harvests, BVH, raylib's examples |
+| Factory | block with stacks (chimneys) | generators: translators, harvesters, make_*.py tools |
+| Toolshed | small cube | utilities: LIB_BAT, small scripts |
+
+- **Footprint** = how big the matter is (files / lines).
+- **Height** = time spent (commits, plus the Tube's minutes when done). 1828 commits in 55 repos today.
+- **Glow** = how recently it was touched (bright today, fading over a week).
+- **Colour of the edges** = the Project Map's colours, so both maps speak one language: gold done, green works,
+  white outline next, hot pink waits for your look, red blocked by something (a red string to YOU when it is
+  "owner:").
+
+## Where things stand on the ground
+
+- **Districts** are slices of the circle (angle = system); **distance from the centre = Tube rank** (rank 1
+  next to 0,0,0, the last ones at the edge). Things not in the Tube stand further out, by how long ago they
+  were last touched. So the centre is always "now", and old finished work settles into the outer rings.
+- Inside a slice, a concept's buildings stand on its own grid of lots (LIB_CITY's lots and streets), so the
+  city keeps a steady grid that you can walk, fly or drive, as you asked.
+- Every bump of time stays where it was put: a new session adds storeys and new lots, it never shuffles the
+  old ones (LIB_CITY already works this way: a denser city keeps every building of the sparser one).
+
+## The pieces we already have
+
+- **LIB_CITY** (20 Nov; you have not opened it yet): the city as a height map (PGM, grey x 4 = height), lots,
+  streets, the City Editor card, BOX / POST styles, ~20 fps at 425 buildings. The VectorMap writes the same
+  PGM, so the City Editor can show it on day one.
+- **Lean style** (lib_lean): clean outline-only walls: the neon-edges look, already measured fast.
+- **LIB_SHADERS** (xRay): glow / bloom for the neon in the xt3d window.
+- **The Project Map** (`board.txt` + `make_map.py`): the same data, in 2D. The VectorMap reads it; it does not
+  replace it.
+- **GAD** (Generic Any Data): the data between the steps is one plain table (one row a building), so any tool
+  can read it.
+- **xtpy / the Python window**: the third way to look at it, and how I can check the pictures myself.
+
+## Steps (each one something you can look at)
+
+1. **The data table** (Python, no 3D): `tools/make_vectormap.py` reads the Tube, the Project Map, ISSUES, git
+   and the session logs, writes `maps/<session>.vmap` (one line a building: system, concept, feature, kind,
+   footprint, height, glow, colour, beacons, label). A small text summary for you: the 10 tallest, the
+   blocked ones.
+2. **Onto the ground**: lay the table out (districts, rings, lots) and write a LIB_CITY PGM + a labels file.
+   Open it in the City Editor as it is: the first look at the shape.
+3. **The VectorMap card** (Vibecode3D, Engine 1): the city in Lean style + floating labels (system above
+   project), fly camera (arrows, zoom, ISO / TOP / LOW like the City Editor). Click a building: its line from
+   the table (and later: open its Tube bubble).
+4. **Session cities**: one map per session in `maps/`, a slider or Page keys to step through them.
+5. **Black glass and neon** in xRay (xt3d): dark glass faces, edge glow, LED windows by height, beacons pulsing.
+6. **Walk / drive** at street level (later; the grid is made for it from step 2).
+
+Steps 1 and 2 are about 2 hours of my work; step 3 about 3 hours.
+
+## Questions for you (my default in brackets: I go on with it if you say nothing)
+
+1. Root: SESSION, then CONCEPT? [yes: one city per session]
+2. Distance from the centre: the Tube's rank, or what was touched most recently? [Tube rank; untubed things
+   by age, further out]
+3. First window: Vibecode3D card (Engine 1), or straight to xRay for the neon? [Vibecode3D card first, xRay at step 5]
+4. Does the VectorMap become the Project Map's 3D view (one menu: 2D / 3D), or a separate app? [a separate
+   app that reads the same board.txt; join them later if you like it]
