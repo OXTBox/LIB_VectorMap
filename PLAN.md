@@ -90,7 +90,7 @@ Keep it to the known knowns, a few clear kinds, shape by what the thing **is**, 
 
 Steps 1 and 2 are about 2 hours of my work; step 3 about 3 hours.
 
-## Questions for you (my default in brackets: I go on with it if you say nothing)
+## Questions for you (answered 28 Nov late: see "Your answers" at the end)
 
 1. Root: SESSION, then CONCEPT? [yes: one city per session]
 2. Distance from the centre: the Tube's rank, or what was touched most recently? [Tube rank; untubed things
@@ -98,3 +98,18 @@ Steps 1 and 2 are about 2 hours of my work; step 3 about 3 hours.
 3. First window: Vibecode3D card (Engine 1), or straight to xRay for the neon? [Vibecode3D card first, xRay at step 5]
 4. Does the VectorMap become the Project Map's 3D view (one menu: 2D / 3D), or a separate app? [a separate
    app that reads the same board.txt; join them later if you like it]
+
+## Your answers (28 Nov, late)
+
+1. **Root:** first treat one session as a whole "game": iterate the city-from-data idea on that. A procedural
+   geometry style may suit one library best: pick it and stick with it. Each city is then like a Unity prefab
+   placed in the VectorMap's big-picture view.
+2. **Distance:** distance from the centre DECIDES the Tube's order (not the other way round): a giant 3D spider
+   web, with meals brought in to the MCP at the centre, seen in fly-through mode.
+3. **Window:** Vibecode3D, neon treatment first.
+4. **App:** its own app, in LIB_DEV. There may be a game in it some day; for now it is a tool.
+
+What changes in the steps: step 1 makes ONE session's city (a "prefab") first; step 2 picks the procedural
+style per library; the web layout (centre = MCP, distance = Tube order, moving a city changes the Tube) comes
+after the first city looks right. The Vibecode3D card gets the neon look from the start (Lean style edges + glow
+colours), xRay later.
