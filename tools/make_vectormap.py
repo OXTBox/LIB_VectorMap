@@ -33,9 +33,11 @@ THE TABLE (GAD style: plain text, one tab-separated line a building, "#" lines a
   last       the time of the feature's last commit, HH:MM
   note       the newest commit subject (or the next: line), shortened
 
-Which branch a commit belongs to: the local branch whose tip reaches the commit in the fewest steps
-(git rev-list --count C..TIP). Commits no side branch reaches belong to "main". A branch that was
-fast-forwarded into main keeps its name only while the branch itself is still there.
+Which branch a commit belongs to: each local side branch owns the commits from where it was created
+(the oldest line of its reflog, "branch: Created from ...") to its tip; with no reflog, what main does not
+have yet. When two branches hold a commit (one made from the other's tip) the one owning fewer commits wins.
+Commits no side branch owns belong to "main" (or "master"). A branch that was fast-forwarded into main keeps
+its name while the branch and its reflog are still there; a deleted branch's commits count as main's.
 """
 import argparse
 import math

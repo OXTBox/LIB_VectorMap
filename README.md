@@ -16,5 +16,6 @@ stack "Imagine this as 3D cities" (in `LIB_LLMOUT/Read/LIB_VectorMap/`).
   click a building for its line of the table.
 - **Tests:** `tests/check_table.py` (the table, 6 checks), `tests/t_vectormap.txt` (the card on both headless
   engines with the engine stand-ins, 9 checks: `OXT-BEYOND/tests/oxt_headless.py --engine both`),
-  `tests/play_hidden.py` (the card in the Python engine through the xt3d bench host: a real camera, a click on a
+  `tests/t_vectormap_player.txt` (the card opened as `Game_Player.exe VectorMap` opens it, real Engine 1, both
+  headless engines, 9 checks), `tests/play_hidden.py` (the card in the Python engine through the xt3d bench host: a real camera, a click on a
   building, pictures; run with `xtalk_py/.venv/bin/python -I`).

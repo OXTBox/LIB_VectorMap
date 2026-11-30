@@ -122,3 +122,7 @@ colours), xRay later.
   every building a Lean box (foot, roof, corner posts), width = files, height = commits + lines, beacons = Tube ids /
   issues named. Blocks ordered by system (ENGINES at the back, SYSTEM in front), 3 lots a row. The spider-web
   layout and Tube order by distance stay for later, as you said.
+- What step 1 did NOT reuse: LIB_CITY's library. Its buildings are coloured by height band, ours by the Project
+  Map's colours, so the card lays out its own blocks and lots and only copies the City Editor's camera (ISO / TOP /
+  LOW). Lean (lib_lean) draws every outline. Not measured yet: the frame rate in a real window (the Python engine
+  steps at 30 a second, so its "30" says nothing).
