@@ -11,7 +11,7 @@ stack "Imagine this as 3D cities" (in `LIB_LLMOUT/Read/LIB_VectorMap/`).
   summary. Standard library only; reads git (every repo under ~/projects), the Project Map board, the Tube, ISSUES.
   A branch's commits are found from its reflog ("Created from"), so fast-forward merges keep their branch names.
 - **The city:** `LIB_DEV/VectorMap/Vibecode3D_Play_VectorMap.livecodescript`, a Vibecode3D (Engine 1) card. Play it
-  with `LIB_BAT/play_vectormap.bat` (= `Game_Player.exe VectorMap`). One block a repo, one building a branch, Lean
+  with `Game_Player.exe VectorMap`, or a copy of Game_Player.exe renamed `VectorMap.exe` (LIB_DEV README). One block a repo, one building a branch, Lean
   style outlines (LIB_BIT lib_lean) in the Project Map colours; arrows / + - / V (ISO, TOP, LOW) / L (names);
   click a building for its line of the table.
 - **Tests:** `tests/check_table.py` (the table, 6 checks), `tests/t_vectormap.txt` (the card on both headless
