@@ -1,5 +1,20 @@
 # LIB_VectorMap
 
 The LIB_ARRAY as a 3D vector city: every piece of work a building, height = time spent, nearness to 0,0,0 =
-priority now. Plan only so far: see `PLAN.md` (28 Nov 2026). Source: the owner's note and his sketch stack
-"Imagine this as 3D cities" (in `LIB_LLMOUT/Read/LIB_VectorMap/`).
+priority now. The plan: `PLAN.md` (28 Nov 2026, with the owner's answers). Source: the owner's note and his sketch
+stack "Imagine this as 3D cities" (in `LIB_LLMOUT/Read/LIB_VectorMap/`).
+
+## Step 1 (29 Nov 2026): one session as a prefab city
+
+- **The table:** `python3 -I tools/make_vectormap.py --day 2026-11-29 [--until 16:55]` writes `maps/<day>.vmap`
+  (one tab-separated line a building; the script's header says every column and the colour rule) and prints a
+  summary. Standard library only; reads git (every repo under ~/projects), the Project Map board, the Tube, ISSUES.
+  A branch's commits are found from its reflog ("Created from"), so fast-forward merges keep their branch names.
+- **The city:** `LIB_DEV/VectorMap/Vibecode3D_Play_VectorMap.livecodescript`, a Vibecode3D (Engine 1) card. Play it
+  with `LIB_BAT/play_vectormap.bat` (= `Game_Player.exe VectorMap`). One block a repo, one building a branch, Lean
+  style outlines (LIB_BIT lib_lean) in the Project Map colours; arrows / + - / V (ISO, TOP, LOW) / L (names);
+  click a building for its line of the table.
+- **Tests:** `tests/check_table.py` (the table, 6 checks), `tests/t_vectormap.txt` (the card on both headless
+  engines with the engine stand-ins, 9 checks: `OXT-BEYOND/tests/oxt_headless.py --engine both`),
+  `tests/play_hidden.py` (the card in the Python engine through the xt3d bench host: a real camera, a click on a
+  building, pictures; run with `xtalk_py/.venv/bin/python -I`).

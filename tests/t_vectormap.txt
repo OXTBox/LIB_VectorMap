@@ -1,0 +1,75 @@
+-- LIB_VectorMap step 1: the VectorMap card (LIB_DEV/VectorMap) with the engine stand-ins, on both headless engines:
+--   python3 -I ~/projects/OXT-BEYOND/tests/oxt_headless.py --engine both ~/projects/LIB_VectorMap/tests/t_vectormap.txt
+-- It reads maps/2026-11-29.vmap (23 lines: 21 buildings + 2 next lots, 9 repos). The stand-ins' projection is a fixed one,
+-- not the camera: the click check here tests the card's picking, the camera-true click is tests/play_hidden.py's.
+local tStub, tS, tErr, tState, tN, tW, tHUD
+put textDecode(url ("binfile:/home/igame3d/projects/LIB_GAMES/tools/engine_stubs.livecodescript"), "UTF-8") into tStub
+delete line 1 of tStub
+put return & textDecode(url ("binfile:/home/igame3d/projects/LIB_ig3d/livecode/contract_aliases.livecodescript"), "UTF-8") after tStub
+create stack "VMapTest"
+set the script of stack "VMapTest" to tStub
+-- in use, as the engine library is in the Game Player: lib_lean's Mesh.* calls reach the stand-ins
+start using stack "VMapTest"
+set the script of card 1 of stack "VMapTest" to textDecode(url ("binfile:/home/igame3d/projects/LIB_DEV/VectorMap/Vibecode3D_Play_VectorMap.livecodescript"), "UTF-8")
+put ck("card compiles", the result, empty) & return after tLog
+put the long id of card 1 of stack "VMapTest" into tS
+set the defaultStack to "VMapTest"
+put empty into tErr
+try
+   dispatch "Stub.NoMouse" to tS
+   dispatch "VMap.TestDay" to tS with "2026-11-29"
+   dispatch "VMap.TestKeys" to tS with "0"
+   dispatch "Game.OnStart" to tS
+catch tE
+   put line 1 of tE into tErr
+end try
+put ck("starts", tErr, empty) & return after tLog
+put value("VMap.State()", tS) into tState
+put ck("23 buildings in 9 blocks", vmWord(tState, "buildings") && vmWord(tState, "blocks"), "23 9") & return after tLog
+put ck("first view ISO, names hidden", vmWord(tState, "view") && vmWord(tState, "names"), "1 false") & return after tLog
+put value("Stub.HUD()", tS) into tHUD
+put ck("title on the HUD", tHUD contains "VECTORMAP 2026-11-29", true) & return after tLog
+-- a click where building LIB_SCREENS / options-menu shows
+put value("VMap.Find(" & quote & "LIB_SCREENS" & quote & "," & quote & "options-menu" & quote & ")", tS) into tN
+put value("VMap.Where(" & tN & ")", tS) into tW
+put "INFO building" && tN && "at" && tW & return after tLog
+if tW is not empty then dispatch "Game.OnClick" to tS with round(item 1 of tW), round(item 2 of tW), 1
+put ck("click picks LIB_SCREENS / options-menu", value("VMap.Picked()", tS) contains ("LIB_SCREENS" & tab & "options-menu"), true) & return after tLog
+-- keys: left + up for 10 frames, then V and L once each (held 3 frames: a press counts once)
+put empty into tErr
+try
+   dispatch "VMap.TestKeys" to tS with "65361,65362"
+   repeat 10
+      dispatch "Game.OnUpdate" to tS
+   end repeat
+   dispatch "VMap.TestKeys" to tS with "118,108"
+   repeat 3
+      dispatch "Game.OnUpdate" to tS
+   end repeat
+   dispatch "VMap.TestKeys" to tS with "0"
+   repeat 100
+      dispatch "Game.OnUpdate" to tS
+   end repeat
+catch tE
+   put line 1 of tE into tErr
+end try
+put ck("plays 113 frames with keys", tErr, empty) & return after tLog
+-- the stand-ins' projection drops points with z < 1 (the near blocks): only the far blocks' labels show here
+put value("Stub.HUD()", tS) into tHUD
+put ck("repo labels on the HUD", tHUD contains "ENGINES" and tHUD contains "XT3D BRIDGE", true) & return after tLog
+put value("VMap.State()", tS) into tState
+put ck("keys: view TOP, names shown, pitch up", vmWord(tState, "view") && vmWord(tState, "names") && (vmWord(tState, "pitch") > 32), "2 true true") & return after tLog
+put "INFO " & tState & return after tLog
+dispatch "Game.OnStop" to tS
+stop using stack "VMapTest"
+delete stack "VMapTest"
+return tLog
+--HANDLERS--
+-- the word after pKey in VMap.State()'s answer ("pick" may be empty, so not by position)
+function vmWord pState, pKey
+   local i
+   repeat with i = 1 to the number of words of pState - 1
+      if word i of pState is pKey then return word i + 1 of pState
+   end repeat
+   return empty
+end vmWord

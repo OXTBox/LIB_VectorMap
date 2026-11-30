@@ -1,4 +1,4 @@
-# VectorMap table, day 2026-11-29, made 2026-11-29 16:55 by LIB_VectorMap/tools/make_vectormap.py (columns: see its header)
+# VectorMap table, day 2026-11-29, made 2026-11-29 17:04 by LIB_VectorMap/tools/make_vectormap.py (columns: see its header)
 # system	concept	feature	kind	footprint	height	glow	colour	beacons	label	commits	lines	last	note
 BLOCKS	LIB_AUDIO	master-volume	library	1	7	0.74	gold		master-volume	1	31	14:59	Music / effects master volume (Audio.SetMaster, Audio.Master, Audio.Loud): each word's...
 BLOCKS	LIB_CONFIG	main	library	7	12	0.72	green		main	1	880	14:27	LIB_CONFIG: settings kept between runs (get / set / folder), t86 11/11 both engines

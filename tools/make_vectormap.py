@@ -3,6 +3,7 @@
 
     python3 -I tools/make_vectormap.py --day 2026-11-29        writes maps/2026-11-29.vmap, prints a summary
     python3 -I tools/make_vectormap.py --day 2026-11-29 --out -  the table on stdout instead
+    python3 -I tools/make_vectormap.py --day 2026-11-29 --until 16:55   only the commits before 16:55
 
 Standard library only. Reads, never writes, everything outside LIB_VectorMap/maps:
   git log --all of every repo under ~/projects (commits whose COMMITTER time, local clock, falls on the day)
@@ -133,10 +134,12 @@ def read_open_issues():
     return opened
 
 
-def day_commits(repo, day):
-    """commits whose committer time (local clock) falls on the day: dicts, newest first"""
+def day_commits(repo, day, until=None):
+    """commits whose committer time (local clock) falls on the day (before HH:MM until, if given): dicts, newest first"""
     start = datetime.strptime(day, "%Y-%m-%d")
     end = start + timedelta(days=1)
+    if until:
+        end = datetime.strptime(day + " " + until, "%Y-%m-%d %H:%M")
     since = (start - timedelta(days=1)).strftime("%Y-%m-%d")
     out = git(repo, "log", "--all", "--since=" + since, "--format=%x1e%H%x1f%P%x1f%ct%x1f%s", "--numstat")
     commits = []
@@ -192,7 +195,7 @@ def merged(repo, branch, main):
     return subprocess.run(["git", "-C", repo, "merge-base", "--is-ancestor", branch, main]).returncode == 0
 
 
-def build(day):
+def build(day, until=None):
     board = read_board()
     titles, next_of = read_tube()
     open_issues = read_open_issues()
@@ -202,7 +205,7 @@ def build(day):
         repo = os.path.join(PROJECTS, name)
         if not os.path.isdir(os.path.join(repo, ".git")):
             continue
-        commits = day_commits(repo, day)
+        commits = day_commits(repo, day, until)
         if not commits:
             continue
         bname = BOARD_ALIAS.get(name, name)
@@ -283,9 +286,10 @@ def summary(day, rows):
 def main():
     ap = argparse.ArgumentParser(description="one session's work as a VectorMap city table")
     ap.add_argument("--day", default=datetime.now().strftime("%Y-%m-%d"), help="YYYY-MM-DD (default today)")
+    ap.add_argument("--until", help="HH:MM: only commits before this time of the day (a session's end)")
     ap.add_argument("--out", help="file to write (default maps/<day>.vmap); - = stdout")
     a = ap.parse_args()
-    rows = build(a.day)
+    rows = build(a.day, a.until)
     text = table_text(a.day, rows)
     if a.out == "-":
         sys.stdout.write(text)
