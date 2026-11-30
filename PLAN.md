@@ -136,3 +136,9 @@ to be wholesome."
 What changes: the VectorMap is a way to SEE the work, not to ORDER it. The spider web where distance decides the Tube
 order is dropped (the Tube keeps the order; its stamp, rev + hash, is in every table). The direction now: every session
 a city like the 29 Nov one, all of them laid out as one big game grid of passages to fly or walk through.
+
+## Owner, 30 Nov 2026: neighbourhoods first, the big map later
+"VectorMap step 2 can wait a few more sessions before we start placing together in a big map, let's build our
+neighborhoods session by session, then we'll have something to put into the map." So: each session can get its
+own neighbourhood (a step-1 style table + city for that day); joining them into one grid of passages (tube
+n-78f67f16, bottom of the Tube) comes after several exist.
