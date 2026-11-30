@@ -126,3 +126,13 @@ colours), xRay later.
   Map's colours, so the card lays out its own blocks and lots and only copies the City Editor's camera (ISO / TOP /
   LOW). Lean (lib_lean) draws every outline. Not measured yet: the frame rate in a real window (the Python engine
   steps at 30 a second, so its "30" says nothing).
+
+## Your word after seeing step 1 (29 Nov 2026, evening)
+
+"We are onto a fun way of perceiving the workflow. I would not say this is the way to organize what we are doing as
+I first imagined. But visualizing all our sessions into a great game grid of adventurous passages is definitely going
+to be wholesome."
+
+What changes: the VectorMap is a way to SEE the work, not to ORDER it. The spider web where distance decides the Tube
+order is dropped (the Tube keeps the order; its stamp, rev + hash, is in every table). The direction now: every session
+a city like the 29 Nov one, all of them laid out as one big game grid of passages to fly or walk through.
