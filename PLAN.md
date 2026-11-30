@@ -113,3 +113,26 @@ What changes in the steps: step 1 makes ONE session's city (a "prefab") first; s
 style per library; the web layout (centre = MCP, distance = Tube order, moving a city changes the Tube) comes
 after the first city looks right. The Vibecode3D card gets the neon look from the start (Lean style edges + glow
 colours), xRay later.
+
+## Progress
+
+- **29 Nov 2026, step 1 built** (branch `prefab-city` in LIB_VectorMap, LIB_DEV, LIB_BAT; waits for your look):
+  the table (`tools/make_vectormap.py`, `maps/2026-11-29.vmap`: 42 commits + 9 merges in 9 repos = 21 buildings +
+  2 "next" lots) and the city card (LIB_DEV/VectorMap, played by `LIB_BAT/play_vectormap.bat`). The one style picked:
+  every building a Lean box (foot, roof, corner posts), width = files, height = commits + lines, beacons = Tube ids /
+  issues named. Blocks ordered by system (ENGINES at the back, SYSTEM in front), 3 lots a row. The spider-web
+  layout and Tube order by distance stay for later, as you said.
+- What step 1 did NOT reuse: LIB_CITY's library. Its buildings are coloured by height band, ours by the Project
+  Map's colours, so the card lays out its own blocks and lots and only copies the City Editor's camera (ISO / TOP /
+  LOW). Lean (lib_lean) draws every outline. Not measured yet: the frame rate in a real window (the Python engine
+  steps at 30 a second, so its "30" says nothing).
+
+## Your word after seeing step 1 (29 Nov 2026, evening)
+
+"We are onto a fun way of perceiving the workflow. I would not say this is the way to organize what we are doing as
+I first imagined. But visualizing all our sessions into a great game grid of adventurous passages is definitely going
+to be wholesome."
+
+What changes: the VectorMap is a way to SEE the work, not to ORDER it. The spider web where distance decides the Tube
+order is dropped (the Tube keeps the order; its stamp, rev + hash, is in every table). The direction now: every session
+a city like the 29 Nov one, all of them laid out as one big game grid of passages to fly or walk through.

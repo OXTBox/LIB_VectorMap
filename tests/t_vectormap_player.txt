@@ -1,0 +1,39 @@
+-- The VectorMap opened the way the owner opens it: Game_Player.exe VectorMap = game_launch's GL.Open, the Game Player's
+-- script and the generated Engine 1 library (no stand-ins). No test day is set: the card finds the newest table itself.
+--   python3 -I ~/projects/OXT-BEYOND/tests/oxt_headless.py --engine both ~/projects/LIB_VectorMap/tests/t_vectormap_player.txt
+local tP, tS, tErr, tN, tState
+global gNoMouse
+put true into gNoMouse
+put "/home/igame3d/projects" into tP
+start using stack (tP & "/LIB_DEV/livecode/game_launch.livecodescript")
+put ck("game_launch loads", the result, empty) & return after tLog
+put ck("Game_Player.exe VectorMap finds LIB_DEV/VectorMap", GL.GameFile(tP, "VectorMap") ends with "/LIB_DEV/VectorMap/Vibecode3D_Play_VectorMap.livecodescript", true) & return after tLog
+put ck("the City Editor is still found", GL.GameFile(tP, "CityEditor") ends with "/LIB_CITY/editor/Vibecode3D_Play_CityEditor.livecodescript", true) & return after tLog
+start using stack (tP & "/LIB_LOADING_SCREEN/livecode/lib_loading.livecodescript")
+Loading.SetFolder tP & "/LIB_VectorMap/tests/_out_player"
+put "Play VectorMap" into tS
+get GL.Open(tP, "VectorMap", false)
+put ck("VectorMap opens", it, empty) & return after tLog
+wait 120 milliseconds with messages
+dispatch "Player.StopTimer" to stack tS
+put 0 into tN
+repeat until not Loading.Busy() or tN > 400
+   wait 15 milliseconds
+   dispatch "Player.Tick" to stack tS
+   dispatch "Player.StopTimer" to stack tS
+   add 1 to tN
+end repeat
+repeat 60 times
+   dispatch "Player.Tick" to stack tS
+   dispatch "Player.StopTimer" to stack tS
+end repeat
+put the uLastError of stack tS into tErr
+put ck("60 frames played, no error", tErr, empty) & return after tLog
+dispatch function "VMap.State" to this card of stack tS
+put the result into tState
+put "INFO " & tState & return after tLog
+put ck("lib_lean in use", "lib_lean" is among the lines of the stacksInUse, true) & return after tLog
+put ck("the newest table found by itself", word 2 of tState, "2026-11-29") & return after tLog
+put ck("23 buildings", word 4 of tState, 23) & return after tLog
+close stack tS
+return tLog
