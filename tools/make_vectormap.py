@@ -10,6 +10,7 @@ Standard library only. Reads, never writes, everything outside LIB_VectorMap/map
   LIB_DEV/ProjectMap/board.txt            the system (zone) of each repo, its next: line
   LIB_DEV/PriorityTube/items.txt, extra_items.txt, claude_sizes.txt   Tube ids and titles
   LIB_SYSTEM/ISSUES/INDEX.md              which issues are still open
+  the Tube's stamp (LIB_DEV/PriorityTube/tools/tube_stamp.py): the table's second line says which Tube it saw
 
 THE TABLE (GAD style: plain text, one tab-separated line a building, "#" lines are comments)
   system     the Project Map zone of the repo: ENGINES, GAMES, BLOCKS, TOOLS, SYSTEM
@@ -257,9 +258,20 @@ def build(day, until=None):
     return rows
 
 
+def tube_stamp_words():
+    """the Priority Tube's stamp when this table was made ("rev 43 · 3f9c2d1a"), from LIB_DEV's tube_stamp.py"""
+    sys.path.insert(0, os.path.join(PROJECTS, "LIB_DEV/PriorityTube/tools"))
+    try:
+        import tube_stamp
+        return tube_stamp.order_stamp() or "no stamp yet"
+    except ImportError:
+        return "unknown"
+
+
 def table_text(day, rows):
     out = ["# VectorMap table, day %s, made %s by LIB_VectorMap/tools/make_vectormap.py (columns: see its header)"
            % (day, datetime.now().strftime("%Y-%m-%d %H:%M")),
+           "# made with the Priority Tube at " + tube_stamp_words(),
            "# " + "\t".join(COLUMNS)]
     for r in rows:
         out.append("\t".join(clean(str(r[c]), 200) for c in COLUMNS))
