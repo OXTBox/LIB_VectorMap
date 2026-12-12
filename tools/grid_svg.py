@@ -15,8 +15,8 @@ rows = [l.split("\t") for l in open(SRC, encoding="utf-8").read().splitlines() i
 days = [r for r in rows if r[0] == "day"]
 x0 = min(float(r[4]) for r in days); x1 = max(float(r[6]) for r in days)
 z0 = min(float(r[5]) for r in days); z1 = max(float(r[7]) for r in days)
-pad = 3000
-W = 1600
+pad = 1500
+W = 4000
 k = W / (x1 - x0 + 2 * pad)
 H = int((z1 - z0 + 2 * pad) * k)
 
@@ -37,24 +37,21 @@ for r in days:
                % (px(a), pz(d), (c - a) * k, (d - b) * k, col))
     svg.append('<text x="%.1f" y="%.1f" fill="%s" font-family="monospace" font-size="10">%s</text>'
                % (px(a) + 3, pz(d) + 11, col, r[9]))
+grid = next(r for r in rows if r[0] == "grid")
+letter = float(grid[9])
 for r in rows:
-    if r[0] == "road":
-        pts = " ".join("%.1f,%.1f" % (px(float(p.split(",")[0])), pz(float(p.split(",")[1]))) for p in r[6].split())
-        svg.append('<polyline points="%s" fill="none" stroke="%s" stroke-width="0.8" opacity="0.75"/>'
-                   % (pts, ROAD.get(r[2], "#FFFFFF")))
-for r in rows:
-    if r[0] == "block":
-        lots = int(r[6]); bx, bz = float(r[4]), float(r[5])
-        deep = (lots + 2) // 3
-        svg.append('<rect x="%.1f" y="%.1f" width="%.1f" height="%.1f" fill="none" stroke="#3A5A8A" stroke-width="0.5"/>'
-                   % (px(bx), pz(bz + deep * 400), 1200 * k, deep * 400 * k))
-    elif r[0] == "building":
-        x, z, colour = float(r[2]), float(r[3]), r[11]
-        svg.append('<rect x="%.1f" y="%.1f" width="%.1f" height="%.1f" fill="%s"/>'
-                   % (px(x - 120), pz(z + 120), 240 * k, 240 * k, COLOUR.get(colour, "#FFFFFF")))
+    if r[0] == "building":
+        x, z, side, colour = float(r[2]), float(r[3]), float(r[4]), r[12]
+        svg.append('<rect x="%.2f" y="%.2f" width="%.2f" height="%.2f" fill="none" stroke="%s" stroke-width="0.6"/>'
+                   % (px(x - side / 2), pz(z + side / 2), side * k, side * k, COLOUR.get(colour, "#FFFFFF")))
+    elif r[0] == "block":
+        # the repo's label, a letter LETTER wide (monospace: a letter is 0.6 of the font size)
+        name = "XT3D BRIDGE" if r[2] == "xt3D_Raylib_Livecode_Bridge" else r[2].replace("_", " ").upper()
+        svg.append('<text x="%.2f" y="%.2f" fill="#4CFF6A" font-family="monospace" font-size="%.2f">%s</text>'
+                   % (px(float(r[4])), pz(float(r[5])) + letter * k * 1.6, letter * k / 0.6, name))
     elif r[0] == "plot":
         svg.append('<text x="%.1f" y="%.1f" fill="#8FB0E0" font-family="monospace" font-size="8">%s</text>'
-                   % (px(float(r[4])) + 2, pz(float(r[5])) - 2, r[14][11:]))
+                   % (px(float(r[4])) + 2, pz(float(r[7])) - 2, r[14][11:]))
 svg.append("</svg>")
 open(OUT, "w", encoding="utf-8").write("\n".join(svg) + "\n")
 print("wrote", OUT)

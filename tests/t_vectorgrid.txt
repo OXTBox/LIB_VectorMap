@@ -32,7 +32,7 @@ put ck("every session of the table loaded", vgWord(tState, "sessions"), the numb
 put ck("starts on the newest session", vgWord(tState, "focus"), the number of lines of tPlots) & return after tLog
 put ck("calendar: whole weeks of days", vgWord(tState, "days") mod 7, 0) & return after tLog
 put ck("opens on the whole calendar", vgWord(tState, "whole"), "true") & return after tLog
-put ck("roads loaded", vgWord(tState, "roads") > 100, true) & return after tLog
+put ck("buildings loaded with their widths", vgWord(tState, "buildings") > 600, true) & return after tLog
 put value("Stub.HUD()", tS) into tHUD
 put ck("title and session line on the HUD", tHUD contains "VECTORGRID" and tHUD contains "SESSION", true) & return after tLog
 -- N twice, P once: one session on (wraps to 1 from the newest), then back
@@ -81,7 +81,7 @@ put ck("V after W: back on the session, view ISO, names on", vgWord(tState, "who
 -- go to session 10 by the hook: its city drawn (its buildings + the lit blocks)
 dispatch "VGrid.FocusOn" to tS with 10
 put value("VGrid.State()", tS) into tState
-put ck("session 10 drawn", vgWord(tState, "focus") && (vgWord(tState, "drawn") > 1), "10 true") & return after tLog
+put ck("session 10 drawn", vgWord(tState, "focus") && (vgWord(tState, "drawn") >= 1), "10 true") & return after tLog
 put "INFO " & tState & return after tLog
 dispatch "Game.OnStop" to tS
 stop using stack "VGridTest"

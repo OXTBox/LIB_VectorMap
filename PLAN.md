@@ -252,3 +252,17 @@ What that became:
 - It opens on the whole calendar; a click on a session's plot goes there.
 - Seen in the Python engine's pictures: a plot is as big as the biggest city (20 Nov 04:13, 46 repos: the
   "get everything" script touched every repo), so most cities are small in a big plot.
+
+### Your look (12 Dec) and what changed
+"The roads have an interesting aesthetic but they aren't helping convey information, and they are killing the
+frame rate." So:
+- **Roads gone** (table and card).
+- **Neighbourhoods closer**: a plot is 5000 x 4000 (was 10800 x 10800), 600 between plots, 1500 between days; the
+  whole calendar is 122400 x 49000 (was 313200 x 150000).
+- **Buildings further apart, by the name**: a building is at least 3 letters of its repo's label wide (a letter =
+  60 world units); after it a gap as wide as the whole label, so LIB_PUBLIC stands further from its neighbour than
+  LIB_GIF. Rows end at 5000 wide, so the "streets" are only the distances and do not line up. No block outlines.
+- **Labels sized to the layout**: the repo name starts at its first building's front corner, its letters exactly a
+  layout letter wide on the screen, so it fits the gap; gone when a letter is under 4 pixels.
+- Speed headless while turning: 35-37 ms a frame on the busiest session, 26-27 over the whole calendar (with roads:
+  46-55; the day card: 8). Still not measured in a real window.

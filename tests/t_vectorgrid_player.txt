@@ -34,7 +34,7 @@ put the result into tState
 put "INFO " & tState & return after tLog
 put ck("lib_lean in use", "lib_lean" is among the lines of the stacksInUse, true) & return after tLog
 put ck("52 or more sessions", word 2 of tState >= 52, true) & return after tLog
-put ck("the newest session drawn", word 12 of tState, word 2 of tState) & return after tLog
-put ck("its city drawn", word 16 of tState > 1, true) & return after tLog
+put ck("the newest session drawn", word 10 of tState, word 2 of tState) & return after tLog
+put ck("its city drawn", word 14 of tState >= 1, true) & return after tLog
 close stack tS
 return tLog

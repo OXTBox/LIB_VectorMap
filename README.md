@@ -30,15 +30,15 @@ stack "Imagine this as 3D cities" (in `LIB_LLMOUT/Read/LIB_VectorMap/`).
   Run it at the start of every session, so branch names are kept before the branches are deleted. Names of deleted
   branches also come back from merge commits.
 - **The grid:** `python3 -I tools/make_grid.py` writes `maps/grid.vgrid`: a calendar (a column a weekday, a row a week),
-  a day's sessions on 3 x 2 plots in its cell, every city laid out as the day card lays it out, and roads: a repo from
-  one session to the next one it was worked in, along the streets, a lane a repo. `tools/grid_svg.py` draws it from
-  above as `maps/grid_top.svg` (no engine needed).
+  a day's sessions on 3 x 2 plots in its cell. In a city (owner, 12 Dec) a building is at least 3 letters of its repo's
+  label wide and the gap after it is the whole label, so the names can be read; no streets or roads are drawn.
+  `tools/grid_svg.py` draws it from above as `maps/grid_top.svg` (no engine needed).
 - **The card:** `LIB_DEV/VectorMap/Vibecode3D_Play_VectorGrid.livecodescript`; play it with `VectorGrid.exe` here or
   `Game_Player.exe VectorGrid`. N / P next / previous session, W the whole calendar, arrows / + - / V / L as in the day
-  card, click a building for its line or another plot to go there.
+  card, click a building for its line or another plot to go there. The labels are sized to the layout's letters.
 - **Tests:** `tests/t_vectorgrid.txt` (stand-ins, 15 checks) and `tests/t_vectorgrid_player.txt` (real Engine 1, 9
   checks), both engines; `tests/play_grid_hidden.py` (Python engine: clicks, keys, pictures); `tests/check_table.py`
-  now 14 checks (merge names, sessions, every commit in one session); `tests/check_grid.py` (6 checks: a new session moves nothing).
+  now 14 checks (merge names, sessions, every commit in one session); `tests/check_grid.py` (8 checks: a new session moves nothing, the spacing rule).
 
 ## Where it goes next
 
