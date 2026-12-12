@@ -31,6 +31,7 @@ put "INFO " & tState & return after tLog
 put ck("every session of the table loaded", vgWord(tState, "sessions"), the number of lines of tPlots) & return after tLog
 put ck("starts on the newest session", vgWord(tState, "focus"), the number of lines of tPlots) & return after tLog
 put ck("calendar: whole weeks of days", vgWord(tState, "days") mod 7, 0) & return after tLog
+put ck("opens on the whole calendar", vgWord(tState, "whole"), "true") & return after tLog
 put ck("roads loaded", vgWord(tState, "roads") > 100, true) & return after tLog
 put value("Stub.HUD()", tS) into tHUD
 put ck("title and session line on the HUD", tHUD contains "VECTORGRID" and tHUD contains "SESSION", true) & return after tLog

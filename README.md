@@ -36,9 +36,9 @@ stack "Imagine this as 3D cities" (in `LIB_LLMOUT/Read/LIB_VectorMap/`).
 - **The card:** `LIB_DEV/VectorMap/Vibecode3D_Play_VectorGrid.livecodescript`; play it with `VectorGrid.exe` here or
   `Game_Player.exe VectorGrid`. N / P next / previous session, W the whole calendar, arrows / + - / V / L as in the day
   card, click a building for its line or another plot to go there.
-- **Tests:** `tests/t_vectorgrid.txt` (stand-ins, 14 checks) and `tests/t_vectorgrid_player.txt` (real Engine 1, 9
+- **Tests:** `tests/t_vectorgrid.txt` (stand-ins, 15 checks) and `tests/t_vectorgrid_player.txt` (real Engine 1, 9
   checks), both engines; `tests/play_grid_hidden.py` (Python engine: clicks, keys, pictures); `tests/check_table.py`
-  now 14 checks (merge names, sessions, every commit in one session).
+  now 14 checks (merge names, sessions, every commit in one session); `tests/check_grid.py` (6 checks: a new session moves nothing).
 
 ## Where it goes next
 

@@ -8,7 +8,8 @@ The owner's answers of 11 Dec: a neighbourhood is a WORKING SESSION; show them o
 The calendar: a column a weekday (Monday first), a row a week (the first week at the top). Every day is a cell of
 3 x 2 plots, one plot a session of that day in time order (a session belongs to the day it started; 13 Nov has the
 most: 5). Every plot is as big as the biggest city, so a small session stands in the middle of an open plot.
-A day with no session is an empty cell. A new session only fills the next plot: nothing placed ever moves.
+A day with no session is an empty cell. A new session only fills the next plot: nothing placed ever moves
+(the anchor day, the plot size and the lanes are fixed; a lane goes to a repo when it first appears).
 
 A city inside its plot is laid out as the VectorMap card lays out a day (LIB_DEV/VectorMap, VMap.Layout): one
 block a repo, blocks in system order then by name, kLotsAcross lots across, one building a lot.
@@ -44,8 +45,13 @@ LOTS_ACROSS = 3
 SYSTEMS = ["ENGINES", "GAMES", "BLOCKS", "TOOLS", "SYSTEM"]
 # the grid's own
 PLOTS_ACROSS, PLOTS_DEEP = 3, 2
-PLOT_GAP = 1600      # street between two plots of a day
-AVENUE = 4000        # street between two days (and two weeks)
+# fixed for good, so a new session never moves what is placed (a bigger city overflows its plot, it is not resized)
+ANCHOR = "2026-11-09"  # the Monday of the first session's week: the calendar's top left cell stands at x 0, z 0
+PLOT_W = PLOT_D = 10800  # the biggest city so far: 10320 x 10560 (20 Nov 04:13, 46 repos)
+PLOT_GAP = 3600      # street between two plots of a day
+AVENUE = 6000        # street between two days (and two weeks)
+LANE = 50            # a repo's lane in a street: lanes in the order repos first appear, LANES of them, then again
+LANES = 60
 
 
 def lc_round(x):
@@ -120,11 +126,13 @@ def build():
         end = head.split(" - ")[1].split(")")[0] if " - " in head else ""
         blocks, w, d = city_layout(rows)
         sessions.append({"id": sid, "start": start, "end": end, "rows": rows, "blocks": blocks, "w": w, "d": d})
-    plot_w = max(s["w"] for s in sessions)
-    plot_d = max(s["d"] for s in sessions)
+    plot_w, plot_d = PLOT_W, PLOT_D
+    for s in sessions:
+        if s["w"] > plot_w or s["d"] > plot_d:
+            print("note: %s (%dx%d) overflows its plot (%dx%d)" % (s["id"], s["w"], s["d"], plot_w, plot_d), file=sys.stderr)
     cell_w = PLOTS_ACROSS * plot_w + (PLOTS_ACROSS - 1) * PLOT_GAP
     cell_d = PLOTS_DEEP * plot_d + (PLOTS_DEEP - 1) * PLOT_GAP
-    first = monday(sessions[0]["start"].date())
+    first = datetime.strptime(ANCHOR, "%Y-%m-%d").date()
     last = sessions[-1]["start"].date()
     weeks = (last - first).days // 7 + 1
     total_w = 7 * cell_w + 6 * AVENUE
@@ -133,8 +141,8 @@ def build():
     def cell_corner(day):
         col = day.weekday()
         row = (day - first).days // 7
-        x0 = col * (cell_w + AVENUE) - total_w / 2
-        z0 = (weeks - 1 - row) * (cell_d + AVENUE) - total_d / 2
+        x0 = col * (cell_w + AVENUE)
+        z0 = -row * (cell_d + AVENUE)          # later weeks further down the map
         return col, row, x0, z0
 
     # plots: a day's sessions in time order, left to right, top row first
@@ -167,24 +175,22 @@ def build():
                 seen[repo] = []
                 order.append(repo)
             seen[repo].append((s, b))
-    roads_by = sorted(order, key=lambda r: (-len(seen[r]), r.lower()))
-    with_roads = [r for r in roads_by if len(seen[r]) > 1]
-    lane_of = {r: i for i, r in enumerate(with_roads)}
-    nl = max(1, len(with_roads))
+    lane_of = {r: i for i, r in enumerate(order)}       # first appearance
+    with_roads = [r for r in order if len(seen[r]) > 1]
     roads = []
     for repo in with_roads:
         lane = lane_of[repo]
-        f = (lane + 0.5) / nl - 0.5          # -0.5 .. 0.5 across the street
+        off = ((lane % LANES) - (LANES - 1) / 2) * LANE   # across the street, from its middle
         for (a, ba), (b, bb) in zip(seen[repo], seen[repo][1:]):
             ax = a["cx"] + ba["x0"] + LOTS_ACROSS * LOT / 2
             bx = b["cx"] + bb["x0"] + LOTS_ACROSS * LOT / 2
             az, bz = a["cz"] + ba["z0"], b["cz"] + bb["z0"]
-            za = a["street"] + f * 0.8 * a["street_w"]
-            zb = b["street"] + f * 0.8 * b["street_w"]
+            za = a["street"] + off
+            zb = b["street"] + off
             if a["prow"] == b["prow"]:
                 pts = [(ax, az), (ax, za), (bx, za), (bx, bz)]
             else:
-                av = a["avenue"] + f * 0.8 * a["avenue_w"]
+                av = a["avenue"] + off
                 pts = [(ax, az), (ax, za), (av, za), (av, zb), (bx, zb), (bx, bz)]
             roads.append((repo, ba["system"] or bb["system"], lane, a["id"], b["id"], pts))
 

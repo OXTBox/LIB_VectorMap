@@ -7,8 +7,8 @@ Opens the xt3d bench host as play_hidden.py does and plays the grid card's file.
   2 a click on a building of the session you are on picks its line
   3 N goes to the next session, a click on another plot goes there
   4 W shows the whole calendar; no script errors
-Pictures in OUT_FOLDER (default xtalk_py/run_files/vectorgrid): grid_session.png, grid_picked.png,
-grid_busy.png (the busiest session), grid_whole.png. Exit 1 when a check fails.
+Pictures in OUT_FOLDER (default xtalk_py/run_files/vectorgrid): grid_open.png, grid_session.png,
+grid_picked.png, grid_busy.png (the busiest session), grid_whole.png. Exit 1 when a check fails.
 """
 import os
 import sys
@@ -69,10 +69,14 @@ print("state:", state)
 check("starts and loads every session", word(state, "sessions") == str(len(plots)), state)
 do("snap " + os.path.join(OUT, "grid_session.png"))
 
-s.rt.message(s.card, "VGrid.FocusOn", [str(busiest)])
+check("opens on the whole calendar", word(state, "whole") == "true", state)
+do("snap " + os.path.join(OUT, "grid_open.png"))
+# from the whole calendar: a click on the busiest session's plot goes there
+xy = [round(float(v)) for v in ev("VGrid.PlotWhere(%d)" % busiest).split(",")]
+do("click %d,%d" % tuple(xy))
 s.frames(3)
 state = ev("VGrid.State()")
-check("goes to the busiest session (%s)" % plots[busiest - 1][1], word(state, "focus") == str(busiest), state)
+check("a click on its plot goes to the busiest session (%s)" % plots[busiest - 1][1], word(state, "focus") == str(busiest), state)
 do("snap " + os.path.join(OUT, "grid_busy.png"))
 n = ev("VGrid.FirstHere()")
 where = ",".join(str(round(float(v))) for v in ev("VGrid.Where(%s)" % n).split(","))
@@ -85,6 +89,10 @@ do("snap " + os.path.join(OUT, "grid_picked.png"))
 tap("n")
 state = ev("VGrid.State()")
 check("N: next session", word(state, "focus") == str(busiest % len(plots) + 1), state)
+tap("p")
+state = ev("VGrid.State()")
+check("P: back again", word(state, "focus") == str(busiest), state)
+tap("n")
 # the plot of the session two on, if it shows on the screen: a click there goes to it
 target = (busiest + 1) % len(plots) + 1
 pw = ev("VGrid.PlotWhere(%d)" % target)

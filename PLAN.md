@@ -243,8 +243,12 @@ What that became:
   (`LIB_DEV/VectorMap/Vibecode3D_Play_VectorGrid.livecodescript`, `VectorGrid.exe`). Roads only, as you said.
 - 52 sessions, 654 buildings, 385 road pieces, 5 weeks. The longest roads: LIB_SYSTEM (37 sessions), LIB_DEV (33),
   LIB_GAMES (28), the xt3d bridge (27), xtalk_py (26).
-- Speed: only the session you are on is drawn in full; every other building is one stick, and the ground, the
-  blocks and the roads are a few big meshes. The Python engine showed 19 to 31 frames a second, but that says
-  little about a real window. **Not measured in OXT-Beyond yet.**
+- Speed, measured headless in Engine 1 while turning (30 frames, no window): the day card 8 ms a frame, the grid
+  55 ms on the busiest session (20 Nov 04:13) and 46 ms over the whole calendar (74-80 before two cuts: block outlines
+  only on the day you are on, shared road points and lines). Of the 46: roads ~8, day cells ~9, sticks ~11, the rest
+  (labels, the session's city) ~18. **Not measured in a real window yet**, where drawing costs more.
+- Stable: the anchor day (Mon 9 Nov), the plot size (10800) and the lanes (by first appearance) are fixed, so a new
+  session moves nothing already placed (tests/check_grid.py checks it).
+- It opens on the whole calendar; a click on a session's plot goes there.
 - Seen in the Python engine's pictures: a plot is as big as the biggest city (20 Nov 04:13, 46 repos: the
   "get everything" script touched every repo), so most cities are small in a big plot.
