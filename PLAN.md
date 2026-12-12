@@ -142,3 +142,77 @@ a city like the 29 Nov one, all of them laid out as one big game grid of passage
 neighborhoods session by session, then we'll have something to put into the map." So: each session can get its
 own neighbourhood (a step-1 style table + city for that day); joining them into one grid of passages (tube
 n-78f67f16, bottom of the Tube) comes after several exist.
+
+## Step 2 plan: all our sessions as one game grid of passages (tube n-78f67f16, 11-12 Dec 2026)
+
+Plan only, nothing built. Written by Claude (Opus) from your 29 Nov word ("a great game grid of adventurous
+passages") and your 30 Nov word (neighbourhoods first, the big map later).
+
+### Where we stand
+- **One neighbourhood exists**: 29 Nov (`maps/2026-11-29.vmap`, the LIB_DEV/VectorMap card). None was added in
+  the 12 days since. So your 30 Nov condition ("several neighbourhoods first") is not met yet.
+- **What there is to draw from** (counted 11 Dec):
+  - 58 repos, all on OXTBox (none is local-only, so no private repo would enter a map).
+  - 2319 commits on 29 days, 11 Nov to 11 Dec (4 and 5 Dec had none). Busiest day: 18 Nov (243 commits).
+    Quietest: 6 Dec (4 commits).
+  - 147 Claude conversations over the same days, but only 5 saved session logs (two nights) in `~/projects/logs`.
+  - So the **commits are the source**: every day has them. The logs and conversations can add names and
+    words later. They are too few to build on.
+- **Size of each neighbourhood**: the step-1 tool, run on every day today, gives 474 buildings in all. The
+  smallest day has 2 (6 Dec), the largest 47 (20 Nov), and most days have 10 to 30.
+
+### A trap found while counting: old days come out flat
+The tool names a building after the branch its commits were made on. Since we delete branches after every
+merge, the older days now show **one building a repo**, all named "main". 18 Nov had 243 commits but gives only
+29 buildings, and most should have been gold (merged) instead of green. Today's day is fine, but it goes
+flat the moment its branches are merged and deleted.
+- Fix 1 (small): **freeze each day's table that night** (`maps/<day>.vmap`, committed). The 29 Nov table is
+  already frozen, and remaking it today gives the same buildings plus that evening's later commits. Nothing changed.
+- Fix 2 (for the past days): read the **264 merge commits**. A merge's second side holds the branch's commits,
+  and its message usually names it ("Merge game-notes ..."). That gives most old branches back. Branches
+  merged with no merge commit (fast-forward) stay "main".
+
+### What a passage is
+A passage joins two neighbourhoods, and it is made from what the tables already hold:
+- **Thread**: the same concept (repo) worked on two days in a row, or across a gap. It is a road from its block in one
+  neighbourhood to its block in the next. Long-running work (xtalk_py, LIB_GIF) becomes a long avenue you can
+  follow through the weeks.
+- **Branch**: a branch made on one day and merged on a later one. A bridge, gold once merged, hot pink while it waits.
+- **Tube id**: the same bubble (p1-28, x1-16 ...) named in commits of two days. A thin lit cable overhead.
+- **Day to day**: every neighbourhood has a gate to the next day's, so the whole grid can be walked in date order.
+Passages carry no new data. They only show what the commits already say.
+
+### How the neighbourhoods join into one grid
+- **A calendar grid**: a row a week, a column a weekday (Mon..Sun). 11 Nov to 11 Dec fills 5 rows. Every day keeps
+  its cell forever: a new day adds a cell, nothing already placed moves (your rule from 28 Nov).
+- **One cell size for all**: a cell is big enough for the largest day (47 buildings, about 4 x 4 blocks). A
+  small day stands in the middle of its cell with an open plaza round it. A day with no commits (4-5 Dec) is a
+  dark empty cell that a passage crosses without stopping.
+- **Streets between cells** are the passages above. A concept keeps the **same side of its cell** every day
+  (engines at the back, system in front, as in step 1), so a thread runs straight along a row.
+- **Week labels** float over each row ("week of 16 Nov"), day labels over each cell, as the system labels
+  float over a city today.
+
+### Speed (not measured)
+One 23-building city showed 7 fps in one view on 29 Nov (your note), and 474 buildings at once is ~20 times
+that. So the plan draws **only the cell you are in and its neighbours in full**. Far cells are one dim outline
+block each (gCullMode and Lean style already do the hiding and the outlines). Whether that is fast enough is
+untested; the first build step measures it.
+
+### Steps (when you say go)
+1. Freeze-tonight habit + the merge-commit reading (Fix 1 and 2) in `make_vectormap.py`. About 1 hour.
+2. Tables for all 29 days (`maps/`), and a one-page summary for you: buildings a day, the longest threads. About 30 min.
+3. `tools/make_grid.py`: the calendar layout + passages as one plain table (`maps/grid.vgrid`). About 1 hour.
+4. The card: the grid in the VectorMap card, near cells in full, far cells as outlines, fly over it, and the
+   Page keys go day to day. About 3 hours, with a frame-rate measurement in a real window.
+
+### Questions for you (my recommendation with each)
+1. **A neighbourhood = a calendar day, or a working session?** Night runs cross midnight (19-20 Nov).
+   *Recommend: a calendar day.* Every commit has one, and a night run just becomes a passage into the next day.
+2. **Make the neighbourhoods first, as you said 30 Nov, or start the grid now?** *Recommend: make all 29 day tables
+   now (steps 1-2, about 1.5 hours, no 3D work). They come from git, so they need no session by session building, and
+   the old ones get flatter every week we wait.* Then look at two or three of them in the card before the grid (step 3-4).
+3. **Calendar grid (a row a week) or one long line of days?** *Recommend: the calendar grid.* It stays compact,
+   weeks read at a glance, and a line of 29+ cities gets too long to fly.
+4. **Which passages to draw first?** *Recommend: threads (same repo on the next day) only.* Branch bridges and
+   Tube cables come once the threads look right, so the first look is not a tangle.
