@@ -67,8 +67,20 @@ def git(repo, *args):
     return r.stdout if r.returncode == 0 else ""
 
 
+# the maps are public: words the public rules keep out of public files are put plainly (owner's rules: no engine
+# version names, no genre word for his games, no private names)
+PUBLIC_WORDS = [(r"LiveCode 9\.6\.3", "the old engine"), (r"\b9\.6\.3\b", "old engine"),
+                (r"\bshooters\b", "attackers"), (r"\bshooter\b", "attacker"), (r"\bBILL/", "the owner's folder/")]
+
+
+def public(text):
+    for pat, plain in PUBLIC_WORDS:
+        text = re.sub(pat, plain, text, flags=re.I)
+    return text
+
+
 def clean(text, n=90):
-    text = re.sub(r"[\t\r\n]+", " ", text).strip()
+    text = public(re.sub(r"[\t\r\n]+", " ", text).strip())
     return text if len(text) <= n else text[: n - 3].rstrip() + "..."
 
 

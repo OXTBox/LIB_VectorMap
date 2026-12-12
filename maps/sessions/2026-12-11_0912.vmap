@@ -1,4 +1,4 @@
-# VectorMap table, session 2026-12-11_0912 (2026-12-11 09:12 - 2026-12-11 10:13), made 2026-12-11 22:15 by LIB_VectorMap/tools/make_vectormap.py (columns: see its header)
+# VectorMap table, session 2026-12-11_0912 (2026-12-11 09:12 - 2026-12-11 10:13), made 2026-12-11 23:18 by LIB_VectorMap/tools/make_vectormap.py (columns: see its header)
 # made with the Priority Tube at rev 72 · b287a861
 # system	concept	feature	kind	footprint	height	glow	colour	beacons	label	commits	lines	last	note
 TOOLS	LIB_GIF	key-replay	factory	5	17	1.00	gold	f1-18	key-replay	4	409	10:13	gif_log: game_play replay, the owner's own key presses from a Sequential Runner log (ru...

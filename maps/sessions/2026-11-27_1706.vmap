@@ -1,4 +1,4 @@
-# VectorMap table, session 2026-11-27_1706 (2026-11-27 17:06 - 2026-11-27 22:22), made 2026-12-11 22:15 by LIB_VectorMap/tools/make_vectormap.py (columns: see its header)
+# VectorMap table, session 2026-11-27_1706 (2026-11-27 17:06 - 2026-11-27 22:22), made 2026-12-11 23:18 by LIB_VectorMap/tools/make_vectormap.py (columns: see its header)
 # made with the Priority Tube at rev 72 · b287a861
 # system	concept	feature	kind	footprint	height	glow	colour	beacons	label	commits	lines	last	note
 BLOCKS	LIB_ARRAY	main	library	1	4	0.91	green		main	1	2	21:43	get_everything: add LIB_SCREENS and LIB_SHADERS

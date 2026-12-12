@@ -1,4 +1,4 @@
-# VectorMap table, session 2026-11-23_0510 (2026-11-23 05:10 - 2026-11-23 07:31), made 2026-12-11 22:15 by LIB_VectorMap/tools/make_vectormap.py (columns: see its header)
+# VectorMap table, session 2026-11-23_0510 (2026-11-23 05:10 - 2026-11-23 07:31), made 2026-12-11 23:18 by LIB_VectorMap/tools/make_vectormap.py (columns: see its header)
 # made with the Priority Tube at rev 72 · b287a861
 # system	concept	feature	kind	footprint	height	glow	colour	beacons	label	commits	lines	last	note
 TOOLS	LIB_BAT	play-log	factory	2	8	1.00	gold	p1-08	play-log	1	65	07:31	tester_pack.bat: gathers play record + in-game notes on a tester's PC (p1-08)

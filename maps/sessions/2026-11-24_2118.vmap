@@ -1,4 +1,4 @@
-# VectorMap table, session 2026-11-24_2118 (2026-11-24 21:18 - 2026-11-25 03:10), made 2026-12-11 22:15 by LIB_VectorMap/tools/make_vectormap.py (columns: see its header)
+# VectorMap table, session 2026-11-24_2118 (2026-11-24 21:18 - 2026-11-25 03:10), made 2026-12-11 23:18 by LIB_VectorMap/tools/make_vectormap.py (columns: see its header)
 # made with the Priority Tube at rev 72 · b287a861
 # system	concept	feature	kind	footprint	height	glow	colour	beacons	label	commits	lines	last	note
 BLOCKS	LIB_AUDIO	sound-editor	library	6	26	0.53	gold	a1-01,a1-02,a1-04	sound-editor	8	1027	23:12	HANDOFF: install complete

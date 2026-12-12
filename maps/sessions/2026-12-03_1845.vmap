@@ -1,4 +1,4 @@
-# VectorMap table, session 2026-12-03_1845 (2026-12-03 18:45 - 2026-12-03 22:49), made 2026-12-11 22:15 by LIB_VectorMap/tools/make_vectormap.py (columns: see its header)
+# VectorMap table, session 2026-12-03_1845 (2026-12-03 18:45 - 2026-12-03 22:49), made 2026-12-11 23:18 by LIB_VectorMap/tools/make_vectormap.py (columns: see its header)
 # made with the Priority Tube at rev 72 · b287a861
 # system	concept	feature	kind	footprint	height	glow	colour	beacons	label	commits	lines	last	note
 TOOLS	LIB_DEV	night-3dec	factory	5	32	1.00	gold	f1-17,k1-01,k1-02,k1-03,k1-04,m1-01	night-3dec	12	252	22:49	Night handoff 3 Dec: merges, F-key run results, k1-04 (tools not showing)

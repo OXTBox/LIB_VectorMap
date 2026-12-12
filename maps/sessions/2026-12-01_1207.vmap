@@ -1,14 +1,14 @@
-# VectorMap table, session 2026-12-01_1207 (2026-12-01 12:07 - 2026-12-01 21:28), made 2026-12-11 22:15 by LIB_VectorMap/tools/make_vectormap.py (columns: see its header)
+# VectorMap table, session 2026-12-01_1207 (2026-12-01 12:07 - 2026-12-01 21:28), made 2026-12-11 23:18 by LIB_VectorMap/tools/make_vectormap.py (columns: see its header)
 # made with the Priority Tube at rev 72 · b287a861
 # system	concept	feature	kind	footprint	height	glow	colour	beacons	label	commits	lines	last	note
 SYSTEM	LIB_PUBLIC	main	toolshed	1	8	1.00	green		main	1	48	21:28	post: 1 Dec, raylib examples rounds 6 to 10 (183 -> 202)
 SYSTEM	LIB_SYSTEM	main	toolshed	1	7	0.60	green	x1-16	main	2	9	16:10	STATUS: round 7 merged + pushed
 ENGINES	xt3D_Raylib_Livecode_Bridge	master	tower	1	14	1.00	green		master	4	78	21:28	handoff: round 10 merged + pushed (golden 308/308); round 11 plan, audio streams, for 2...
 ENGINES	xt3D_Raylib_Livecode_Bridge	bridge-calls-10	tower	10	12	0.81	gold	x1-16	bridge-calls-10	1	959	18:53	x1-16 round 10: automation events (lists in a fixed table, guarded recording, checked p...
-ENGINES	xt3D_Raylib_Livecode_Bridge	bridge-calls-9	tower	15	17	0.74	gold	x1-16	bridge-calls-9	3	2152	18:03	handoff: round 9 speed in LiveCode 9.6.3 and attack-animation picture
+ENGINES	xt3D_Raylib_Livecode_Bridge	bridge-calls-9	tower	15	17	0.74	gold	x1-16	bridge-calls-9	3	2152	18:03	handoff: round 9 speed in the old engine and attack-animation picture
 ENGINES	xt3D_Raylib_Livecode_Bridge	bridge-calls-8	tower	25	17	0.69	gold	x1-16	bridge-calls-8	2	5879	17:22	round 8: basic_pbr unloads its 7 textures (UnloadModel leaves them); mesh_instancing fr...
 ENGINES	xt3D_Raylib_Livecode_Bridge	bridge-calls-7	tower	19	16	0.59	gold	x1-16	bridge-calls-7	3	873	16:03	skybox: mouse stays free (owner's edit, kept in the part too)
-ENGINES	xt3D_Raylib_Livecode_Bridge	bridge-calls-6	tower	23	18	0.35	gold	x1-16	bridge-calls-6	3	5358	12:45	handoff: round 6 tested by the owner in LiveCode 9.6.3, all 6 work
+ENGINES	xt3D_Raylib_Livecode_Bridge	bridge-calls-6	tower	23	18	0.35	gold	x1-16	bridge-calls-6	3	5358	12:45	handoff: round 6 tested by the owner in the old engine, all 6 work
 ENGINES	xtalk_py	main	tower	1	5	1.00	green		main	1	7	21:26	xt3d golden: round 10 answers from the rebuilt bridge; 308/308
 ENGINES	xtalk_py	bridge-calls-10	tower	3	9	0.81	gold		bridge-calls-10	1	131	18:53	xt3d round 10: Python twins of the automation event helpers; hidden runs read raylib's...
 ENGINES	xtalk_py	bridge-calls-9	tower	3	13	0.80	gold		bridge-calls-9	3	115	18:45	xt3d golden: round 9 answers from the rebuilt bridge; 293/293

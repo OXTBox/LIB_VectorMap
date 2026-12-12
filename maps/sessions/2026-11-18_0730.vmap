@@ -1,4 +1,4 @@
-# VectorMap table, session 2026-11-18_0730 (2026-11-18 07:30 - 2026-11-18 22:33), made 2026-12-11 22:14 by LIB_VectorMap/tools/make_vectormap.py (columns: see its header)
+# VectorMap table, session 2026-11-18_0730 (2026-11-18 07:30 - 2026-11-18 22:33), made 2026-12-11 23:17 by LIB_VectorMap/tools/make_vectormap.py (columns: see its header)
 # made with the Priority Tube at rev 72 · b287a861
 # system	concept	feature	kind	footprint	height	glow	colour	beacons	label	commits	lines	last	note
 TOOLS	LIB_BAT	main	factory	10	10	0.95	green		main	1	306	21:24	LIB_BAT: our batch files and utility scripts, each explained (owner, 18 Nov); audit.sh...

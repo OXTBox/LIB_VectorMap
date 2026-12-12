@@ -1,4 +1,4 @@
-# VectorMap table, session 2026-11-11_0826 (2026-11-11 08:26 - 2026-11-11 09:51), made 2026-12-11 22:14 by LIB_VectorMap/tools/make_vectormap.py (columns: see its header)
+# VectorMap table, session 2026-11-11_0826 (2026-11-11 08:26 - 2026-11-11 09:51), made 2026-12-11 23:16 by LIB_VectorMap/tools/make_vectormap.py (columns: see its header)
 # made with the Priority Tube at rev 72 · b287a861
 # system	concept	feature	kind	footprint	height	glow	colour	beacons	label	commits	lines	last	note
 ENGINES	xt3D_Raylib_Livecode_Bridge	master	tower	75	20	1.00	green		master	2	76355	09:51	Window guards, raylib log file, double-click build, Mixamo animation

@@ -1,4 +1,4 @@
-# VectorMap table, session 2026-11-25_1049 (2026-11-25 10:49 - 2026-11-25 23:20), made 2026-12-11 22:15 by LIB_VectorMap/tools/make_vectormap.py (columns: see its header)
+# VectorMap table, session 2026-11-25_1049 (2026-11-25 10:49 - 2026-11-25 23:20), made 2026-12-11 23:18 by LIB_VectorMap/tools/make_vectormap.py (columns: see its header)
 # made with the Priority Tube at rev 72 · b287a861
 # system	concept	feature	kind	footprint	height	glow	colour	beacons	label	commits	lines	last	note
 TOOLS	LIB_BAT	native-export	factory	2	5	1.00	gold		native-export	1	7	23:15	play_python_export.bat: play a game exported as a Python program (xtalk_py exports)

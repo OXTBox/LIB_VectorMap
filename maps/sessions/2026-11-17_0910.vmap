@@ -1,4 +1,4 @@
-# VectorMap table, session 2026-11-17_0910 (2026-11-17 09:10 - 2026-11-17 14:02), made 2026-12-11 22:14 by LIB_VectorMap/tools/make_vectormap.py (columns: see its header)
+# VectorMap table, session 2026-11-17_0910 (2026-11-17 09:10 - 2026-11-17 14:02), made 2026-12-11 23:17 by LIB_VectorMap/tools/make_vectormap.py (columns: see its header)
 # made with the Priority Tube at rev 72 · b287a861
 # system	concept	feature	kind	footprint	height	glow	colour	beacons	label	commits	lines	last	note
 BLOCKS	LIB_BVH	main	library	2	11	0.38	green		main	1	610	09:43	Harold Lloyd, Safety Last! (1923): captured by the owner, with credit

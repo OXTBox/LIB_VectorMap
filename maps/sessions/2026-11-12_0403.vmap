@@ -1,4 +1,4 @@
-# VectorMap table, session 2026-11-12_0403 (2026-11-12 04:03 - 2026-11-12 05:46), made 2026-12-11 22:14 by LIB_VectorMap/tools/make_vectormap.py (columns: see its header)
+# VectorMap table, session 2026-11-12_0403 (2026-11-12 04:03 - 2026-11-12 05:46), made 2026-12-11 23:16 by LIB_VectorMap/tools/make_vectormap.py (columns: see its header)
 # made with the Priority Tube at rev 72 · b287a861
 # system	concept	feature	kind	footprint	height	glow	colour	beacons	label	commits	lines	last	note
 BLOCKS	LIB_BIT	main	library	1	4	0.55	green		main	1	4	04:40	README: the original tracer/GridDraw scripts now live in xtalk_py/corpus/originals

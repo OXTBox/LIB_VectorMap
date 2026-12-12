@@ -1,4 +1,4 @@
-# VectorMap table, session 2026-12-09_1614 (2026-12-09 16:14 - 2026-12-09 18:26), made 2026-12-11 22:15 by LIB_VectorMap/tools/make_vectormap.py (columns: see its header)
+# VectorMap table, session 2026-12-09_1614 (2026-12-09 16:14 - 2026-12-09 18:26), made 2026-12-11 23:18 by LIB_VectorMap/tools/make_vectormap.py (columns: see its header)
 # made with the Priority Tube at rev 72 · b287a861
 # system	concept	feature	kind	footprint	height	glow	colour	beacons	label	commits	lines	last	note
 TOOLS	LIB_DEV	main	factory	1	7	1.00	green		main	1	30	18:26	Game Player: the user's glow (Screens.Glow -> engine Neon.User), glow panel over the view

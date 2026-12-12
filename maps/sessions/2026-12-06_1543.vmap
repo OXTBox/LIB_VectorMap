@@ -1,4 +1,4 @@
-# VectorMap table, session 2026-12-06_1543 (2026-12-06 15:43 - 2026-12-06 15:51), made 2026-12-11 22:15 by LIB_VectorMap/tools/make_vectormap.py (columns: see its header)
+# VectorMap table, session 2026-12-06_1543 (2026-12-06 15:43 - 2026-12-06 15:51), made 2026-12-11 23:18 by LIB_VectorMap/tools/make_vectormap.py (columns: see its header)
 # made with the Priority Tube at rev 72 · b287a861
 # system	concept	feature	kind	footprint	height	glow	colour	beacons	label	commits	lines	last	note
 TOOLS	LIB_BAT	main	factory	2	9	0.30	green		main	1	172	15:43	forum_post.py: a push is also a post (LIB_PUBLIC/posts to the GitHub forums)

@@ -1,4 +1,4 @@
-# VectorMap table, session 2026-12-10_1639 (2026-12-10 16:39 - 2026-12-10 16:44), made 2026-12-11 22:15 by LIB_VectorMap/tools/make_vectormap.py (columns: see its header)
+# VectorMap table, session 2026-12-10_1639 (2026-12-10 16:39 - 2026-12-10 16:44), made 2026-12-11 23:18 by LIB_VectorMap/tools/make_vectormap.py (columns: see its header)
 # made with the Priority Tube at rev 72 · b287a861
 # system	concept	feature	kind	footprint	height	glow	colour	beacons	label	commits	lines	last	note
 BLOCKS	LIB_CONFIG	glow-per-game	library	3	6	0.30	gold	f1-07	glow-per-game	1	21	16:39	Config.Clear: forget a whole section and its file (f1-07)

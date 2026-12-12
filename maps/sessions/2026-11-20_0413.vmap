@@ -1,4 +1,4 @@
-# VectorMap table, session 2026-11-20_0413 (2026-11-20 04:13 - 2026-11-20 06:31), made 2026-12-11 22:14 by LIB_VectorMap/tools/make_vectormap.py (columns: see its header)
+# VectorMap table, session 2026-11-20_0413 (2026-11-20 04:13 - 2026-11-20 06:31), made 2026-12-11 23:17 by LIB_VectorMap/tools/make_vectormap.py (columns: see its header)
 # made with the Priority Tube at rev 72 · b287a861
 # system	concept	feature	kind	footprint	height	glow	colour	beacons	label	commits	lines	last	note
 BLOCKS	LIB_ARRAY	main	library	3	10	1.00	green		main	2	58	06:31	Get everything: get_everything.sh (all OXTBox projects in one folder, run again to upda...

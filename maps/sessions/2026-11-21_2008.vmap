@@ -1,7 +1,7 @@
-# VectorMap table, session 2026-11-21_2008 (2026-11-21 20:08 - 2026-11-21 23:22), made 2026-12-11 22:15 by LIB_VectorMap/tools/make_vectormap.py (columns: see its header)
+# VectorMap table, session 2026-11-21_2008 (2026-11-21 20:08 - 2026-11-21 23:22), made 2026-12-11 23:17 by LIB_VectorMap/tools/make_vectormap.py (columns: see its header)
 # made with the Priority Tube at rev 72 · b287a861
 # system	concept	feature	kind	footprint	height	glow	colour	beacons	label	commits	lines	last	note
-BLOCKS	LIB_BIT	lean-style	library	9	13	1.00	gold		lean-style	2	530	23:22	BitEditor.livecode rebuilt (9.6.3) with Scene > Lean Style
+BLOCKS	LIB_BIT	lean-style	library	9	13	1.00	gold		lean-style	2	530	23:22	BitEditor.livecode rebuilt (old engine) with Scene > Lean Style
 TOOLS	LIB_DEV	dotmaze-perf	factory	1	5	0.89	gold		dotmaze-perf	1	6	22:51	Game Player: the time a frame takes comes off the 33 ms wait instead of on top (DotMaze...
 TOOLS	LIB_EDITOR	lean-style	factory	1	6	1.00	gold		lean-style	1	20	23:22	E13 Walk The Map: L = Lean style on / off; a map saved lean starts lean
 GAMES	LIB_GAMES	dotmaze-perf	arena	8	17	0.94	gold		dotmaze-perf	3	1553	23:06	DotMazeLean: the lean DotMaze as its own game (30 fps), map saved as text; DotMaze is t...

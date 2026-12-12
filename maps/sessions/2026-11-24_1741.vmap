@@ -1,4 +1,4 @@
-# VectorMap table, session 2026-11-24_1741 (2026-11-24 17:41 - 2026-11-24 18:06), made 2026-12-11 22:15 by LIB_VectorMap/tools/make_vectormap.py (columns: see its header)
+# VectorMap table, session 2026-11-24_1741 (2026-11-24 17:41 - 2026-11-24 18:06), made 2026-12-11 23:18 by LIB_VectorMap/tools/make_vectormap.py (columns: see its header)
 # made with the Priority Tube at rev 72 · b287a861
 # system	concept	feature	kind	footprint	height	glow	colour	beacons	label	commits	lines	last	note
 BLOCKS	LIB_AUDIO	main	library	4	11	0.59	green		main	2	169	18:06	Step 3 (sounds in the games): brief, per-game list, t82 test; handoff
