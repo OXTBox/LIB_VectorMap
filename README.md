@@ -42,8 +42,8 @@ stack "Imagine this as 3D cities" (in `LIB_LLMOUT/Read/LIB_VectorMap/`).
 
 ## Where it goes next
 
-The owner, after step 1: not a way to order the work, but a way to SEE it: all our sessions as one great game
-grid of adventurous passages (PLAN.md).
+The owner, after step 2 (12 Dec): "that's fine for now". Open: the frame rate in a real window, and the same spacing
+in the one-day card. Step 1's direction stays: a way to SEE the work, not to order it.
 
 ## Licence
 
