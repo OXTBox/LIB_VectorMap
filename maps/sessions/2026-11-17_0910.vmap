@@ -1,0 +1,13 @@
+# VectorMap table, session 2026-11-17_0910 (2026-11-17 09:10 - 2026-11-17 14:02), made 2026-12-11 22:14 by LIB_VectorMap/tools/make_vectormap.py (columns: see its header)
+# made with the Priority Tube at rev 72 · b287a861
+# system	concept	feature	kind	footprint	height	glow	colour	beacons	label	commits	lines	last	note
+BLOCKS	LIB_BVH	main	library	2	11	0.38	green		main	1	610	09:43	Harold Lloyd, Safety Last! (1923): captured by the owner, with credit
+TOOLS	LIB_COMFY	main	factory	22	19	0.70	green		main	4	2098	11:57	NOTES.md: everything learned getting the first node-built game working, and how to make...
+TOOLS	LIB_DEV	main	factory	1	8	0.95	green		main	1	59	13:42	Add bash/audit.sh: list every file under a folder by extension, skipping LIB_LLMOUT
+GAMES	LIB_GAD	main	arena	2	4	0.37	green		main	1	3	09:38	Galactica sample save removed (owner, 17 Nov): star names now in LIB_LISTS; fetch a fre...
+GAMES	LIB_GAMES	vector-toss-dangle	arena	3	10	0.42	gold		vector-toss-dangle	2	60	10:01	Vector Toss: the owner's Stamina note for HANG TIME (not built yet)
+BLOCKS	LIB_LISTS	main	library	290	17	0.37	green		main	1	30488	09:38	LIB_LISTS: the MasterLists stack's lists, one file each, catalogued by name; Galactica...
+BLOCKS	LIB_MOCAP	main	library	3	12	0.38	green		main	1	965	09:43	Clip Harold_Lloyd_Safety_Last_1923 (hang for Vector Toss)
+GAMES	LIB_RTS	main	arena	7	13	0.30	green		main	1	2461	09:10	LIB_RTS: the 2008 iGame3D RTS (RNDRTS + RTS_Functions) as an xTalk library and demo stack
+SYSTEM	LIB_SYSTEM	main	toolshed	3	10	1.00	green		main	3	20	14:02	TODO: cellmap v3, engine contract and LIB_USERS plan kept (owner 17 Nov); follow-ups A-...
+SYSTEM	LIB_USERS	main	toolshed	2	10	1.00	green		main	1	228	14:02	LIB_USERS plan (Fable, 16 Nov), kept by the owner 17 Nov with his answers

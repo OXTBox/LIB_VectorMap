@@ -1,0 +1,6 @@
+# VectorMap table, session 2026-12-07_1857 (2026-12-07 18:57 - 2026-12-07 19:00), made 2026-12-11 22:15 by LIB_VectorMap/tools/make_vectormap.py (columns: see its header)
+# made with the Priority Tube at rev 72 · b287a861
+# system	concept	feature	kind	footprint	height	glow	colour	beacons	label	commits	lines	last	note
+TOOLS	LIB_DEV	tools-show	factory	1	4	0.30	gold	k1-04	tools-show	1	2	18:57	Tube k1-04: built, waits for the owner's look
+TOOLS	LIB_GIF	tools-show	factory	3	12	0.33	gold	k1-04	tools-show	3	69	19:00	k1-04: any hidden tool counts as closed again (a second showing is already visible)
+SYSTEM	LIB_SYSTEM	tools-show	toolshed	2	11	0.33	gold	ISSUE0053	tools-show	3	28	19:00	ISSUES 0053: wording

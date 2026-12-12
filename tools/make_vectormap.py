@@ -137,12 +137,22 @@ def read_open_issues():
     return opened
 
 
-def day_commits(repo, day, until=None):
-    """commits whose committer time (local clock) falls on the day (before HH:MM until, if given): dicts, newest first"""
+def day_span(day, until=None):
+    """the day as (start, end) datetimes; end = HH:MM until, if given"""
     start = datetime.strptime(day, "%Y-%m-%d")
     end = start + timedelta(days=1)
     if until:
         end = datetime.strptime(day + " " + until, "%Y-%m-%d %H:%M")
+    return start, end
+
+
+def day_commits(repo, day, until=None):
+    """commits whose committer time (local clock) falls on the day (before HH:MM until, if given): dicts, newest first"""
+    return span_commits(repo, *day_span(day, until))
+
+
+def span_commits(repo, start, end):
+    """commits whose committer time (local clock) is in start <= t < end: dicts, newest first"""
     since = (start - timedelta(days=1)).strftime("%Y-%m-%d")
     out = git(repo, "log", "--all", "--since=" + since, "--format=%x1e%H%x1f%P%x1f%ct%x1f%s", "--numstat")
     commits = []
@@ -177,6 +187,41 @@ def own_commits(repo, branch, main):
     return set(git(repo, "rev-list", span).split())
 
 
+MERGE_NAME = re.compile(r"^(?:Merge|Try-out:)\s+(?:branch\s+)?'?([A-Za-z0-9._/-]+)'?")
+MERGE_PAREN = re.compile(r"\(([A-Za-z0-9._/]+-[A-Za-z0-9._/-]+)\)")
+MERGE_CACHE = {}
+MERGE_AT = {}   # repo -> {branch name: the merge commit that brought it in}
+
+
+def merge_owners(repo):
+    """commit hash -> branch name, read from the merge commits: a merge's second side (what its first parent
+    lacked) is the branch it brought in, named by its message ("Merge game-notes ...", "Merge branch 'x'").
+    The oldest merge that brought a commit in names it. Merges of main into a branch name nothing.
+    This gives back the names of branches deleted after their merge (fast-forwarded ones stay lost)."""
+    if repo in MERGE_CACHE:
+        return MERGE_CACHE[repo]
+    owners = {}
+    out = git(repo, "log", "--all", "--merges", "--reverse", "--format=%H %P%x1f%s")
+    for row in out.splitlines():
+        head, _, subject = row.partition("\x1f")
+        parts = head.split()
+        if len(parts) < 3:
+            continue
+        m = MERGE_NAME.match(subject)
+        if not m or m.group(1) in MAIN_NAMES or m.group(1) in ("into", "remote-tracking"):
+            continue
+        name = m.group(1)
+        if "-" not in name:  # "Merge round 13 (bridge-calls-13): ..." names the branch in brackets
+            p = MERGE_PAREN.search(subject)
+            if p:
+                name = p.group(1)
+        MERGE_AT.setdefault(repo, {}).setdefault(name, parts[0])
+        for h in git(repo, "rev-list", parts[2], "^" + parts[1]).split():
+            owners.setdefault(h, name)
+    MERGE_CACHE[repo] = owners
+    return owners
+
+
 def branch_of(repo, commits):
     """commit hash -> branch name: the side branch the commit was made on (see own_commits),
     the newest such branch when two hold it (a branch made from another's tip), else the main name"""
@@ -187,28 +232,42 @@ def branch_of(repo, commits):
     main_tip = next((t[1] for t in tips if t[0] == main), "")
     side = [(t[0], own_commits(repo, t[0], main)) for t in tips
             if t[0] not in MAIN_NAMES and t[1] != main_tip]
+    from_merges = merge_owners(repo)
     owner = {}
     for c in commits:
         holders = [(len(own), name) for name, own in side if c["hash"] in own]
-        owner[c["hash"]] = min(holders)[1] if holders else main
+        owner[c["hash"]] = min(holders)[1] if holders else from_merges.get(c["hash"], main)
     return owner, main
 
 
 def merged(repo, branch, main):
+    if not git(repo, "rev-parse", "--verify", "--quiet", "refs/heads/" + branch).strip():
+        # known only from a merge commit (the branch was deleted): merged if that merge reached main
+        at = MERGE_AT.get(repo, {}).get(branch)
+        if not at:
+            return False
+        return subprocess.run(["git", "-C", repo, "merge-base", "--is-ancestor", at, main]).returncode == 0
     return subprocess.run(["git", "-C", repo, "merge-base", "--is-ancestor", branch, main]).returncode == 0
 
 
 def build(day, until=None):
+    """one calendar day's table (before HH:MM until, if given)"""
+    return build_span(*day_span(day, until))
+
+
+def build_span(day_start, day_end, with_next=True):
+    """the table of every commit in day_start <= t < day_end (a day, or a working session); with_next: add the
+    board's "next" lots (today's board: right for today only, so frozen past sessions leave them out)"""
     board = read_board()
     titles, next_of = read_tube()
     open_issues = read_open_issues()
     rows = []
-    day_start = datetime.strptime(day, "%Y-%m-%d")
+    length = max(3600.0, (day_end - day_start).total_seconds())
     for name in sorted(os.listdir(PROJECTS), key=str.lower):
         repo = os.path.join(PROJECTS, name)
         if not os.path.isdir(os.path.join(repo, ".git")):
             continue
-        commits = day_commits(repo, day, until)
+        commits = span_commits(repo, day_start, day_end)
         if not commits:
             continue
         bname = BOARD_ALIAS.get(name, name)
@@ -242,13 +301,13 @@ def build(day, until=None):
                 "system": zone, "concept": name, "feature": feat, "kind": KIND[zone],
                 "footprint": max(1, len(files)),
                 "height": max(1, round(len(cs) * 2 + math.log2(1 + lines))),
-                "glow": "%.2f" % (0.30 + 0.70 * (last - day_start).total_seconds() / 86400),
+                "glow": "%.2f" % (0.30 + 0.70 * min(1.0, (last - day_start).total_seconds() / length)),
                 "colour": colour, "beacons": ",".join(tube_ids + ["ISSUE" + i for i in issues]),
                 "label": feat, "commits": len(cs), "lines": lines, "last": last.strftime("%H:%M"),
                 "note": clean(newest["subject"]),
             })
         nxt = (board.get(bname) or {}).get("next") or []
-        if nxt:
+        if nxt and with_next:
             rows.append({
                 "system": zone, "concept": name, "feature": "next", "kind": KIND[zone],
                 "footprint": 1, "height": 1, "glow": "0.30", "colour": "white",
@@ -256,6 +315,53 @@ def build(day, until=None):
                 "note": clean(nxt[0]),
             })
     return rows
+
+
+SESSION_GAP_HOURS = 3   # a quiet spell this long (no commit in any repo) ends a working session (owner 11 Dec: sessions)
+
+
+def repos():
+    return [os.path.join(PROJECTS, n) for n in sorted(os.listdir(PROJECTS), key=str.lower)
+            if os.path.isdir(os.path.join(PROJECTS, n, ".git"))]
+
+
+def find_sessions(gap_hours=SESSION_GAP_HOURS):
+    """the working sessions: every commit of every repo in time order, cut where no commit came for gap_hours.
+    A list of dicts: id (start as YYYY-MM-DD_HHMM), start, end (one second after the last commit), commits"""
+    times = sorted(int(t) for repo in repos() for t in git(repo, "log", "--all", "--format=%ct").split())
+    out, first, prev, n = [], None, None, 0
+    for t in times + [None]:
+        if t is not None and prev is not None and t - prev <= gap_hours * 3600:
+            prev, n = t, n + 1
+            continue
+        if first is not None:
+            start = datetime.fromtimestamp(first)
+            out.append({"id": start.strftime("%Y-%m-%d_%H%M"), "start": start,
+                        "end": datetime.fromtimestamp(prev + 1), "commits": n})
+        first, prev, n = t, t, 1
+    return out
+
+
+def session_path(sid):
+    return os.path.join(HERE, "maps", "sessions", sid + ".vmap")
+
+
+def write_session_index(sessions):
+    """maps/sessions/INDEX.txt: one line a session, frozen or not"""
+    rows = ["# VectorMap working sessions (a quiet spell of %d hours or more ends one), made %s"
+            % (SESSION_GAP_HOURS, datetime.now().strftime("%Y-%m-%d %H:%M")),
+            "# id\tstart\tend\tcommits\tbuildings\trepos\tfrozen"]
+    for se in sessions:
+        path = session_path(se["id"])
+        b = r = 0
+        if os.path.exists(path):
+            lines = [l.split("\t") for l in open(path, encoding="utf-8").read().splitlines() if l and not l.startswith("#")]
+            built = [l for l in lines if len(l) > 2 and l[2] != "next"]
+            b, r = len(built), len(set(l[1] for l in built))
+        rows.append("\t".join([se["id"], se["start"].strftime("%Y-%m-%d %H:%M"), se["end"].strftime("%Y-%m-%d %H:%M"),
+                               str(se["commits"]), str(b), str(r), "yes" if os.path.exists(path) else "no"]))
+    with open(os.path.join(HERE, "maps", "sessions", "INDEX.txt"), "w", encoding="utf-8", newline="\n") as f:
+        f.write("\n".join(rows) + "\n")
 
 
 def tube_stamp_words():
@@ -269,8 +375,8 @@ def tube_stamp_words():
 
 
 def table_text(day, rows):
-    out = ["# VectorMap table, day %s, made %s by LIB_VectorMap/tools/make_vectormap.py (columns: see its header)"
-           % (day, datetime.now().strftime("%Y-%m-%d %H:%M")),
+    out = ["# VectorMap table, %s, made %s by LIB_VectorMap/tools/make_vectormap.py (columns: see its header)"
+           % (day if " " in day else "day " + day, datetime.now().strftime("%Y-%m-%d %H:%M")),
            "# made with the Priority Tube at " + tube_stamp_words(),
            "# " + "\t".join(COLUMNS)]
     for r in rows:
@@ -302,7 +408,15 @@ def main():
     ap.add_argument("--day", default=datetime.now().strftime("%Y-%m-%d"), help="YYYY-MM-DD (default today)")
     ap.add_argument("--until", help="HH:MM: only commits before this time of the day (a session's end)")
     ap.add_argument("--out", help="file to write (default maps/<day>.vmap); - = stdout")
+    ap.add_argument("--sessions", action="store_true", help="list the working sessions (and rewrite maps/sessions/INDEX.txt)")
+    ap.add_argument("--session", help="one working session by its id (YYYY-MM-DD_HHMM, see --sessions)")
+    ap.add_argument("--all-sessions", action="store_true",
+                    help="freeze every finished session not frozen yet as maps/sessions/<id>.vmap")
+    ap.add_argument("--force", action="store_true", help="with --session / --all-sessions: rewrite frozen ones, "
+                    "and include the session still running (its last commit less than the gap ago)")
     a = ap.parse_args()
+    if a.sessions or a.session or a.all_sessions:
+        return sessions_main(a)
     rows = build(a.day, a.until)
     text = table_text(a.day, rows)
     if a.out == "-":
@@ -314,6 +428,41 @@ def main():
         f.write(text)
     print("wrote", os.path.relpath(path, PROJECTS))
     print(summary(a.day, rows))
+
+
+def sessions_main(a):
+    sessions = find_sessions()
+    os.makedirs(os.path.join(HERE, "maps", "sessions"), exist_ok=True)
+    running = datetime.now() - sessions[-1]["end"] < timedelta(hours=SESSION_GAP_HOURS) if sessions else False
+    if a.sessions:
+        for se in sessions:
+            print("%s  %s - %s  %4d commits%s" % (se["id"], se["start"].strftime("%d %b %H:%M"),
+                  se["end"].strftime("%d %b %H:%M"), se["commits"], "  (running)" if running and se is sessions[-1] else ""))
+        print(len(sessions), "sessions")
+    pick = sessions if a.all_sessions else [se for se in sessions if se["id"] == a.session] if a.session else []
+    if a.session and not pick:
+        sys.exit("no session " + a.session + " (see --sessions)")
+    for se in pick:
+        path = session_path(se["id"])
+        if os.path.exists(path) and not a.force:
+            continue
+        if running and se is sessions[-1] and not a.force:
+            print("skipped", se["id"], "(still running: freeze it after a quiet spell, or --force)")
+            continue
+        MERGES[0] = 0
+        rows = build_span(se["start"], se["end"], with_next=False)
+        label = "session %s (%s - %s)" % (se["id"], se["start"].strftime("%Y-%m-%d %H:%M"), se["end"].strftime("%Y-%m-%d %H:%M"))
+        text = table_text(label, rows)
+        if a.out == "-":
+            sys.stdout.write(text)
+            continue
+        with open(path, "w", encoding="utf-8", newline="\n") as f:
+            f.write(text)
+        built = [r for r in rows if r["feature"] != "next"]
+        print("froze %s  %d buildings in %d repos" % (os.path.relpath(path, PROJECTS), len(built),
+                                                     len(set(r["concept"] for r in built))))
+    if a.out != "-":
+        write_session_index(sessions)
 
 
 if __name__ == "__main__":

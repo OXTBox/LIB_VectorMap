@@ -1,0 +1,5 @@
+# VectorMap table, session 2026-11-21_1144 (2026-11-21 11:44 - 2026-11-21 16:54), made 2026-12-11 22:15 by LIB_VectorMap/tools/make_vectormap.py (columns: see its header)
+# made with the Priority Tube at rev 72 · b287a861
+# system	concept	feature	kind	footprint	height	glow	colour	beacons	label	commits	lines	last	note
+SYSTEM	LIB_SYSTEM	main	toolshed	1	5	1.00	green		main	1	5	16:54	STATUS: 21 Nov update (all merged, owner notes answered)
+ENGINES	xtalk_py	census-by-origin	tower	24	26	0.59	gold		census-by-origin	6	17022	13:55	xtalk: separate libraries (engine | game+wrapper) in golden/test, asin/acos; game cases...

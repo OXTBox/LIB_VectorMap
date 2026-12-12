@@ -1,0 +1,9 @@
+# VectorMap table, session 2026-12-03_1845 (2026-12-03 18:45 - 2026-12-03 22:49), made 2026-12-11 22:15 by LIB_VectorMap/tools/make_vectormap.py (columns: see its header)
+# made with the Priority Tube at rev 72 · b287a861
+# system	concept	feature	kind	footprint	height	glow	colour	beacons	label	commits	lines	last	note
+TOOLS	LIB_DEV	night-3dec	factory	5	32	1.00	gold	f1-17,k1-01,k1-02,k1-03,k1-04,m1-01	night-3dec	12	252	22:49	Night handoff 3 Dec: merges, F-key run results, k1-04 (tools not showing)
+TOOLS	LIB_GIF	sequential-runner	factory	12	22	0.95	gold	f1-17,k1-02	sequential-runner	6	906	22:32	Runner GIFs really get made: start ffmpeg with a Windows current folder (SQ.StartWin),...
+BLOCKS	LIB_INPUT	user-keybinds	library	8	14	0.48	gold	k1-01	user-keybinds	2	852	19:47	CATALOGUE: the Sequential Runner is the first app on user keybinds
+BLOCKS	LIB_INPUT	input-test-fixes	library	5	8	0.46	gold		input-test-fixes	1	48	19:42	Input.Profiles: sorted, Default first (the disk's folder order made t48 fail)
+SYSTEM	LIB_PUBLIC	main	toolshed	1	8	1.00	green		main	1	64	22:48	post: Sequential Runner, F11/F12 recording, user keybinds (3 Dec)
+SYSTEM	LIB_SYSTEM	tube-keybinds	toolshed	5	20	0.49	gold	f1-17,k1-01,k1-02,k1-03,ISSUE0052	tube-keybinds	7	69	19:50	STATUS: k1-02 fixes, t48 per branch, k1-03

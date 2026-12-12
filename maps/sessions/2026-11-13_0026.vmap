@@ -1,0 +1,22 @@
+# VectorMap table, session 2026-11-13_0026 (2026-11-13 00:26 - 2026-11-13 01:39), made 2026-12-11 22:14 by LIB_VectorMap/tools/make_vectormap.py (columns: see its header)
+# made with the Priority Tube at rev 72 · b287a861
+# system	concept	feature	kind	footprint	height	glow	colour	beacons	label	commits	lines	last	note
+BLOCKS	LIB_ARRAY	main	library	4	9	0.93	green		main	1	156	01:32	LIB_ARRAY: own repository (the owner's notes)
+BLOCKS	LIB_DATA	main	library	5	11	0.93	green		main	1	488	01:32	LIB_DATA: own repository
+GAMES	LIB_GAD	main	arena	5	11	0.93	green		main	1	382	01:32	LIB_GAD: own repository (our documents; the Galactica source trees stay local, ignored)
+GAMES	LIB_GAMES	thrmnlra	arena	2	6	0.81	gold		thrmnlra	1	13	01:19	Sequencer: {@list:n} puts in a LIB_GENERICA label (the game's words)
+GAMES	LIB_GAMES	spark-review	arena	128	15	0.76	gold		spark-review	1	10819	01:14	igame3D_2008 manifest: prompt v4, .fl not sent, Fluid/Mappers final builds only, drafts...
+BLOCKS	LIB_GENERICA	main	library	63	12	0.81	green		main	1	1124	01:19	LIB_GENERICA: a game's words as plain label files; retheme by editing labels
+BLOCKS	LIB_GLOBALS	main	library	2	5	0.93	green		main	1	9	01:32	LIB_GLOBALS: own repository
+TOOLS	LIB_ig3d	main	factory	4	15	0.93	green		main	1	8088	01:32	LIB_ig3d: own repository
+BLOCKS	LIB_LLMIN	main	library	4	8	0.93	green		main	1	66	01:32	LIB_LLMIN: own repository (its READMEs only; inbox items are never tracked)
+BLOCKS	LIB_LLMOUT	main	library	2	6	0.93	green		main	1	20	01:32	LIB_LLMOUT: own repository (READMEs only; read items stay on disk, untracked)
+BLOCKS	LIB_MOCAP	main	library	1	4	0.90	green		main	1	2	01:29	Read items now go to ~/projects/LIB_LLMOUT/Read/<project>/ (the owner, 2026-11-13)
+SYSTEM	LIB_PUBLIC	main	toolshed	13	11	0.93	green		main	1	422	01:32	LIB_PUBLIC: own repository
+SYSTEM	LIB_SYSTEM	main	toolshed	6	23	1.00	green		main	7	461	01:39	STATUS: harvester nested-group fix and re-harvests; A-10, A-11, A-14 done
+SYSTEM	LIB_USERS	main	toolshed	2	5	0.93	green		main	1	8	01:32	LIB_USERS: own repository (empty so far)
+BLOCKS	LIB_XTJSON	harvester-nested-groups	library	1	7	1.00	gold		harvester-nested-groups	1	42	01:39	LCHarvest2: groups inside groups are harvested again; errors keep their whole chain
+BLOCKS	LIB_XTJSON	main	library	5	15	0.90	green		main	3	594	01:29	Read items now go to ~/projects/LIB_LLMOUT/Read/<project>/ (the owner, 2026-11-13)
+BLOCKS	LIB_XTJSON	xtjson-batch	library	1	2	0.76	gold		xtjson-batch	1	0	01:13	XTJSON batch: custom-data sampling for big stacks, crash retry, outside watchdog
+ENGINES	Vibecode3D	main	tower	103	13	1.00	green		main	1	2243	01:38	XTJSON: re-harvested with the nested-group fix (29 objects in nested groups were missing)
+ENGINES	xtalk_py	main	tower	1	4	0.90	green		main	1	4	01:29	Read items now go to ~/projects/LIB_LLMOUT/Read/<project>/ (the owner, 2026-11-13)

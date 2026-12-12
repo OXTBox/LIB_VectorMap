@@ -1,0 +1,11 @@
+# VectorMap table, session 2026-12-08_1742 (2026-12-08 17:42 - 2026-12-09 00:12), made 2026-12-11 22:15 by LIB_VectorMap/tools/make_vectormap.py (columns: see its header)
+# made with the Priority Tube at rev 72 · b287a861
+# system	concept	feature	kind	footprint	height	glow	colour	beacons	label	commits	lines	last	note
+TOOLS	LIB_DEV	main	factory	2	7	0.75	green	k1-03,k1-04	main	2	10	21:54	Tube k1-03 done (owner: GIF recording works well)
+TOOLS	LIB_DEV	raylib-record	factory	2	5	0.59	gold	k1-03	raylib-record	1	6	20:25	Tube k1-03: built (LIB_GIF raylib-record), waits for his try
+TOOLS	LIB_DEV	tools-show	factory	2	6	0.30	gold	f1-03,k1-04	tools-show	1	12	17:42	Tube: f1-03 done; k1-04 notes from the owner's 7 Dec runs
+TOOLS	LIB_GIF	raylib-record	factory	4	13	0.59	gold	k1-03	raylib-record	2	487	20:22	k1-03: no REC mark in rlgl_standalone (no EndDrawing); a note when the bridge skips pic...
+BLOCKS	LIB_MENU	menu-contrast	library	4	16	1.00	hotpink	m1-01	menu-contrast	3	1013	00:12	m1-01: menus are the system's white list (owner, 9 Dec): only the text colour counts; s...
+SYSTEM	LIB_PUBLIC	main	toolshed	3	10	0.75	green		main	2	45	21:55	POSTED: 2026-12-08_raylib_gif_recording
+SYSTEM	LIB_SYSTEM	main	toolshed	3	11	1.00	red	m1-01,ISSUE0051,ISSUE0053	main	4	9	00:12	ISSUES 0051: owner's answer, menus are the system's white list
+SYSTEM	LIB_SYSTEM	tools-show	toolshed	2	5	0.30	gold	ISSUE0053	tools-show	1	5	17:42	ISSUES 0053: BitEditor seen in a real run, AUDIO to confirm

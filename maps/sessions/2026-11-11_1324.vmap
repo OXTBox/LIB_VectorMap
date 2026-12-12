@@ -1,0 +1,12 @@
+# VectorMap table, session 2026-11-11_1324 (2026-11-11 13:24 - 2026-11-11 20:35), made 2026-12-11 22:14 by LIB_VectorMap/tools/make_vectormap.py (columns: see its header)
+# made with the Priority Tube at rev 72 · b287a861
+# system	concept	feature	kind	footprint	height	glow	colour	beacons	label	commits	lines	last	note
+BLOCKS	LIB_BIT	main	library	5	10	0.63	green		main	1	346	16:48	LIB_BIT: pure 1-bit grid library, tested in real LiveCode
+GAMES	LIB_GAMES	main	arena	9	14	1.00	green		main	1	2906	20:35	LIB_GAMES: Vibecode3D game card scripts (Canyon, Hunter, demo, tests, Face)
+BLOCKS	LIB_MAP	main	library	5	15	0.76	green		main	3	593	18:10	Map.BlockEdges: block outlines as unique line segments, for vector displays
+TOOLS	LIB_MCP	main	factory	20	29	0.77	green		main	9	1511	18:13	Assets: the face card as shown live in the xt3d bench
+BLOCKS	LIB_TRACE	main	library	5	12	0.69	green		main	2	354	17:22	Grid-to-map moved to LIB_MAP (Map.Pieces)
+BLOCKS	LIB_XTJSON	main	library	13	13	0.63	green		main	1	2804	16:46	LIB_XTJSON: harvester, rebuilder, launcher and diff as their own library
+ENGINES	Vibecode3D	main	tower	141	31	1.00	green		main	8	37295	20:35	Play.Face card script moved to LIB_GAMES/Vibecode3D_Games
+ENGINES	xt3D_Raylib_Livecode_Bridge	master	tower	72	65	0.99	green		master	25	32696	20:26	Bench redraws only when something changes; Start_Claude.bat fixed
+ENGINES	xtalk_py	main	tower	8	20	0.64	green		main	4	3002	16:53	Related projects: the library family; ask LiveCode through LIB_MCP

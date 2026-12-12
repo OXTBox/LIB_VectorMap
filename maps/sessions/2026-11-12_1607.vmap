@@ -1,0 +1,14 @@
+# VectorMap table, session 2026-11-12_1607 (2026-11-12 16:07 - 2026-11-12 19:18), made 2026-12-11 22:14 by LIB_VectorMap/tools/make_vectormap.py (columns: see its header)
+# made with the Priority Tube at rev 72 · b287a861
+# system	concept	feature	kind	footprint	height	glow	colour	beacons	label	commits	lines	last	note
+BLOCKS	LIB_BIT	main	library	3	8	0.50	green		main	1	87	17:02	Bit.Maze: seeded perfect maze as a 1-bit grid
+BLOCKS	LIB_BVH	main	library	1016	20	0.95	green		main	1	260149	19:05	LIB_BVH: the BVH motion library, moved out of LIB_MOCAP/input/BVH
+GAMES	LIB_GAMES	thrmnlra	arena	25	18	1.00	gold		thrmnlra	3	3354	19:18	Thrmnlra: the Sarge (wide stick figure, angry grid-face close-ups), heads-up layout, fi...
+GAMES	LIB_GAMES	amazing-couple	arena	3	18	0.96	gold		amazing-couple	4	1027	19:09	Heroes renamed Amazing Couple (Play.Amazing_Couple): foundational third-person-companio...
+GAMES	LIB_GAMES	spark-review	arena	31	13	0.62	gold		spark-review	1	2167	17:34	igame3D_2008 manifest: review 3, prompt v3 and runner fixes for Spark
+GAMES	LIB_GAMES	main	arena	117	17	0.33	green		main	1	23507	16:14	igame3D_2008 manifest: survey, WTF index, Spark runner, drafts so far, review 2
+TOOLS	LIB_MCP	main	factory	2	7	0.30	green		main	1	32	16:07	lcmcp harvest: stack file -> XTJSON folder via LIB_XTJSON
+BLOCKS	LIB_MOCAP	main	library	3088	39	0.97	green		main	10	590631	19:10	README: the idle clip is used in Play.Amazing_Couple
+BLOCKS	LIB_XTJSON	main	library	5	15	0.95	green		main	3	472	19:05	Stack inbox moved to ~/projects/LIB_LLMIN/LIB_XTJSON (analysed stacks: LIB_LLMOUT)
+GAMES	PROMPT_GLAZE	main	arena	5	23	0.97	green		main	6	1725	19:10	PROMPT_GLAZE is the whole game; foundational games stay in LIB_GAMES (Amazing Couple fi...
+ENGINES	xtalk_py	main	tower	6	8	0.95	green		main	1	66	19:05	Inbox moved to ~/projects/LIB_LLMIN/xtalk_py (toCorpus, fromXJSON)

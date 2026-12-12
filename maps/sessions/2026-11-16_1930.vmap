@@ -1,0 +1,11 @@
+# VectorMap table, session 2026-11-16_1930 (2026-11-16 19:30 - 2026-11-16 19:58), made 2026-12-11 22:14 by LIB_VectorMap/tools/make_vectormap.py (columns: see its header)
+# made with the Priority Tube at rev 72 · b287a861
+# system	concept	feature	kind	footprint	height	glow	colour	beacons	label	commits	lines	last	note
+TOOLS	LIB_EDITOR	release-checklist	factory	1	12	0.41	gold		release-checklist	2	307	19:40	RELEASE_CHECKLIST: nothing stated that was not checked (the founding year, Windows vers...
+GAMES	LIB_GAMES	main	arena	2	10	0.30	green		main	1	351	19:30	engine_stubs: exactly the engine contract (LIB_ig3d/ENGINE_CONTRACT.md)
+BLOCKS	LIB_GUI	main	library	3	14	0.62	green		main	3	285	19:57	PLAN: glyph= option noted (1-bit symbols that draw the same in every face)
+TOOLS	LIB_ig3d	release-checklist	factory	1	9	0.42	gold		release-checklist	1	93	19:41	LIB_ig3d README rewritten as the map of the knowledge base: what each file is for and h...
+TOOLS	LIB_ig3d	main	factory	4	12	0.30	green		main	1	1081	19:30	Engine contract: ENGINE_CONTRACT.md, tools/contract_check.py and its test
+BLOCKS	LIB_RAYGUI	main	library	3	12	0.62	green		main	2	272	19:58	PLAN: step 0 wording; note on the theme file's comments and new keys
+BLOCKS	LIB_TOOLBAR	main	library	3	12	0.62	green		main	2	261	19:57	PLAN: say exactly which launcher targets are not settled
+SYSTEM	LIB_USERS	users-title	toolshed	2	12	0.59	gold		users-title	2	220	19:55	PLAN: boundary rule 4 says an app's tools may float in a LIB_TOOLBAR strip (same words...

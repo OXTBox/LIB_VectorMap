@@ -1,0 +1,14 @@
+# VectorMap table, session 2026-11-21_2008 (2026-11-21 20:08 - 2026-11-21 23:22), made 2026-12-11 22:15 by LIB_VectorMap/tools/make_vectormap.py (columns: see its header)
+# made with the Priority Tube at rev 72 · b287a861
+# system	concept	feature	kind	footprint	height	glow	colour	beacons	label	commits	lines	last	note
+BLOCKS	LIB_BIT	lean-style	library	9	13	1.00	gold		lean-style	2	530	23:22	BitEditor.livecode rebuilt (9.6.3) with Scene > Lean Style
+TOOLS	LIB_DEV	dotmaze-perf	factory	1	5	0.89	gold		dotmaze-perf	1	6	22:51	Game Player: the time a frame takes comes off the 33 ms wait instead of on top (DotMaze...
+TOOLS	LIB_EDITOR	lean-style	factory	1	6	1.00	gold		lean-style	1	20	23:22	E13 Walk The Map: L = Lean style on / off; a map saved lean starts lean
+GAMES	LIB_GAMES	dotmaze-perf	arena	8	17	0.94	gold		dotmaze-perf	3	1553	23:06	DotMazeLean: the lean DotMaze as its own game (30 fps), map saved as text; DotMaze is t...
+TOOLS	LIB_ig3d	lean-style	factory	1	3	1.00	gold		lean-style	1	1	23:22	Contract libraries: Lean. (LIB_BIT/livecode/lib_lean.livecodescript)
+BLOCKS	LIB_LLMOUT	sonnet-handoff	library	2	9	0.74	gold		sonnet-handoff	1	131	22:11	Sonnet: handoff notes (DotMaze plan, markerPoints findings), markerpoints test
+BLOCKS	LIB_LLMOUT	sonnet-arcade-files	library	35	14	0.73	gold		sonnet-arcade-files	1	5786	22:07	Sonnet: track the code, cards, tests and ideas (folder re-includes its files)
+BLOCKS	LIB_LLMOUT	sonnet-arcade	library	2	8	0.73	gold		sonnet-arcade	1	84	22:07	Sonnet Arcade: ten lore game ideas, five playable Vibecode3D games, launcher, tests
+TOOLS	LIB_MCP	main	factory	7	10	0.83	green		main	2	88	22:36	Client finds standalone exe directly in standalone/
+SYSTEM	LIB_PUBLIC	main	toolshed	1	3	0.94	green		main	1	1	23:06	Catalog: DotMazeLean (the lean Dot Maze, 30 fps), installed on V:
+ENGINES	xtalk_py	census-by-origin	tower	2	7	0.30	gold		census-by-origin	1	30	20:08	Handoff 21 Nov and the measured one-game-library-per-session fact

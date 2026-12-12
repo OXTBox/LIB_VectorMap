@@ -1,0 +1,4 @@
+# VectorMap table, session 2026-11-13_1718 (2026-11-13 17:18 - 2026-11-13 17:18), made 2026-12-11 22:14 by LIB_VectorMap/tools/make_vectormap.py (columns: see its header)
+# made with the Priority Tube at rev 72 · b287a861
+# system	concept	feature	kind	footprint	height	glow	colour	beacons	label	commits	lines	last	note
+GAMES	LIB_GAMES	thrmnlra	arena	3	8	0.30	gold		thrmnlra	1	56	17:18	Thrmnlra: Return in a focused field now reaches the game (returnInField); answers grow...

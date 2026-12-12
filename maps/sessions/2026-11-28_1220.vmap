@@ -1,0 +1,15 @@
+# VectorMap table, session 2026-11-28_1220 (2026-11-28 12:20 - 2026-11-28 22:03), made 2026-12-11 22:15 by LIB_VectorMap/tools/make_vectormap.py (columns: see its header)
+# made with the Priority Tube at rev 72 · b287a861
+# system	concept	feature	kind	footprint	height	glow	colour	beacons	label	commits	lines	last	note
+TOOLS	LIB_DEV	main	factory	4	18	0.98	green	v1-01,x1-09,x1-11,x1-15,x1-16,x1-17,x1-18,x1-19	main	6	69	21:45	Tube x1-19: built on xtalk_py branch reserved-words
+BLOCKS	LIB_SFX	main	library	1	8	0.62	green		main	2	15	16:49	cacophony demo: File > Open Stack plays it and shows any problem (before: opening did n...
+BLOCKS	LIB_SHADERS	effect-pixels	library	5	10	0.68	gold	x1-09	effect-pixels	2	79	17:40	grow.fs: erode not used (LiveCode grows the shape for the inner effects too, measured 2...
+SYSTEM	LIB_SYSTEM	main	toolshed	10	42	0.99	red	x1-09,x1-16,x1-19,ISSUE0029,ISSUE0031,ISSUE0032,ISSUE0034,ISSUE0035	main	17	216	21:54	STATUS: x1-19 done; ISSUES 0035 (constants to check)
+TOOLS	LIB_VectorMap	main	factory	2	11	0.92	green	v1-01	main	2	122	20:55	PLAN: the owner's 4 answers (session = one game/prefab city first, distance decides Tub...
+ENGINES	xt3D_Raylib_Livecode_Bridge	raylib-examples-6	tower	33	31	0.87	gold	x1-16	raylib-examples-6	9	9809	20:17	x1-16 batch 6: survey tool counts raygui as xTalk work; plan table regenerated, counts...
+ENGINES	xt3D_Raylib_Livecode_Bridge	master	tower	1	7	0.64	green		master	2	10	17:00	RELEASE_PREP: BINDINGS.md pull request raysan5/raylib#6456
+ENGINES	xt3D_Raylib_Livecode_Bridge	raylib-examples	tower	153	71	0.61	gold		raylib-examples	29	6234	16:37	Release README: the repository's new address (OXTBox/raylib-xtalk)
+ENGINES	xtalk_py	reserved-words	tower	12	24	1.00	gold	x1-19,ISSUE0029	reserved-words	5	13906	22:03	Handoff: owner's answers, start tomorrow
+ENGINES	xtalk_py	main	tower	2	17	1.00	green	x1-19	main	5	94	22:03	Handoff: owner's answers, start tomorrow
+ENGINES	xtalk_py	const-names	tower	10	19	0.92	gold	x1-17,x1-18,x1-19,ISSUE0031,ISSUE0032	const-names	6	145	20:55	Handoff 28 Nov late: VectorMap answered, x1-19 dictionary scrape
+ENGINES	xtalk_py	effect-pixels	tower	27	32	0.68	gold	x1-09,x1-16	effect-pixels	11	783	17:40	Handoff 28 Nov night: x1-09 pixels done, branches to merge together, next = x1-16

@@ -1,0 +1,5 @@
+# VectorMap table, session 2026-12-09_2341 (2026-12-09 23:41 - 2026-12-09 23:54), made 2026-12-11 22:15 by LIB_VectorMap/tools/make_vectormap.py (columns: see its header)
+# made with the Priority Tube at rev 72 · b287a861
+# system	concept	feature	kind	footprint	height	glow	colour	beacons	label	commits	lines	last	note
+TOOLS	LIB_DEV	main	factory	4	9	0.45	green	f1-06,f1-07	main	1	110	23:54	Tube: f1-06 done; f1-07 = per-game glow then galleries, at the top; handoff for 10 Dec
+SYSTEM	LIB_PUBLIC	main	toolshed	2	11	0.31	green		main	2	90	23:41	POSTED: neon glow post on the OXTBox forum (discussion 8)

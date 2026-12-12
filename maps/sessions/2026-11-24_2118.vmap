@@ -1,0 +1,14 @@
+# VectorMap table, session 2026-11-24_2118 (2026-11-24 21:18 - 2026-11-25 03:10), made 2026-12-11 22:15 by LIB_VectorMap/tools/make_vectormap.py (columns: see its header)
+# made with the Priority Tube at rev 72 · b287a861
+# system	concept	feature	kind	footprint	height	glow	colour	beacons	label	commits	lines	last	note
+BLOCKS	LIB_AUDIO	sound-editor	library	6	26	0.53	gold	a1-01,a1-02,a1-04	sound-editor	8	1027	23:12	HANDOFF: install complete
+BLOCKS	LIB_AUDIO	comfy-audio	library	2	9	0.34	gold		comfy-audio	1	177	21:39	AUDIO: words follow a game's family and remix source; Save for the whole family; Refres...
+BLOCKS	LIB_AUDIO	main	library	1	5	0.30	green		main	1	6	21:18	HANDOFF: game sounds merged; Comfy plan
+TOOLS	LIB_COMFY	comfy-audio	factory	9	13	0.43	gold		comfy-audio	3	107	22:25	CG.Audio: installed copy seeds the player's Sounds folder from Player/Sounds once
+TOOLS	LIB_COMFY	main	factory	1	7	0.30	green		main	1	43	21:18	AUDIO_HANDOFF: what Comfy games need for the AUDIO sound system (with the rebuild)
+TOOLS	LIB_DEV	main	factory	5	29	1.00	green		main	11	98	03:10	Board: xtalk_py handoff 26 Nov
+SYSTEM	LIB_PUBLIC	audio-install	toolshed	2	13	0.49	gold		audio-install	3	112	22:54	vibeinstall: Comfy build without the Windows x86-64 folder (OXT-Beyond, 64-bit only)
+SYSTEM	LIB_SYSTEM	main	toolshed	2	5	0.64	green	ISSUE0022	main	1	10	00:10	ISSUES 0022: switch case fact was wrong (xtalk_py)
+ENGINES	xtalk_py	main	tower	29	47	1.00	green		main	18	2423	03:10	Handoff for the morning of 26 Nov
+ENGINES	xtalk_py	stack-runtime	tower	26	23	0.64	gold		stack-runtime	6	1882	00:10	Phase 2: writes sandboxed, window loop checked (hidden), any script error to the panel,...
+ENGINES	xtalk_py	translator	tower	18	18	0.58	gold		translator	3	2994	23:38	Translator coverage: 14 LiveCode-answered cases (by ref, matchText, try/finally, loops,...

@@ -1,0 +1,11 @@
+# VectorMap table, session 2026-12-10_1639 (2026-12-10 16:39 - 2026-12-10 16:44), made 2026-12-11 22:15 by LIB_VectorMap/tools/make_vectormap.py (columns: see its header)
+# made with the Priority Tube at rev 72 · b287a861
+# system	concept	feature	kind	footprint	height	glow	colour	beacons	label	commits	lines	last	note
+BLOCKS	LIB_CONFIG	glow-per-game	library	3	6	0.30	gold	f1-07	glow-per-game	1	21	16:39	Config.Clear: forget a whole section and its file (f1-07)
+TOOLS	LIB_DEV	glow-per-game	factory	1	4	0.30	gold	f1-07	glow-per-game	1	4	16:39	Game Player: says which game the Glow panel is for (f1-07)
+TOOLS	LIB_GIF	glow-per-game	factory	1	6	0.30	gold	f1-07	glow-per-game	1	14	16:39	gif_log: recordings use the standard settings, never the person's own (f1-07)
+BLOCKS	LIB_SCREENS	glow-per-game	library	3	13	0.36	gold	f1-07	glow-per-game	2	371	16:44	Glow panel: no THIS GAME ONLY row where no game was named; tests
+SYSTEM	LIB_SYSTEM	glow-per-game	toolshed	4	9	0.36	gold	f1-07,ISSUE0055	glow-per-game	2	40	16:44	ISSUES 0055, 0056: counts
+ENGINES	Vibecode3D	glow-per-game	tower	1	6	0.30	gold	ISSUE0055	glow-per-game	1	11	16:39	Neon.Reset: every game starts with a clean glow state (ISSUES 0055)
+ENGINES	xt3D_Raylib_Livecode_Bridge	glow-per-game	tower	2	6	0.30	gold	f1-07	glow-per-game	1	17	16:39	xRay bench: says which game the Glow panel is for; engine regenerated with Neon.Reset (...
+ENGINES	xtalk_py	glow-per-game	tower	6	10	0.36	gold	ISSUE0056	glow-per-game	2	53	16:44	test: delete file in a real app window

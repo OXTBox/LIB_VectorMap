@@ -1,0 +1,6 @@
+# VectorMap table, session 2026-12-02_0608 (2026-12-02 06:08 - 2026-12-02 06:16), made 2026-12-11 22:15 by LIB_VectorMap/tools/make_vectormap.py (columns: see its header)
+# made with the Priority Tube at rev 72 · b287a861
+# system	concept	feature	kind	footprint	height	glow	colour	beacons	label	commits	lines	last	note
+SYSTEM	LIB_SYSTEM	main	toolshed	4	8	0.39	green	x1-16,ISSUE0040	main	1	49	06:16	ISSUES 0040-0042 (x1-16 round 11): char ranges in xtalk_py, WaitTime with no window, te...
+ENGINES	xt3D_Raylib_Livecode_Bridge	bridge-calls-11	tower	24	14	0.39	gold	x1-16	bridge-calls-11	1	3497	06:15	x1-16 round 11: audio streams; sound made in C for raylib's callbacks (his choice a) +...
+ENGINES	xtalk_py	bridge-calls-11	tower	4	12	0.39	gold		bridge-calls-11	2	334	06:15	LIVECODE_FACTS: binaryEncode "f*" encodes one number in 9.6.3

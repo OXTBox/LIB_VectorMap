@@ -1,0 +1,17 @@
+# VectorMap table, session 2026-11-14_1809 (2026-11-14 18:09 - 2026-11-14 22:39), made 2026-12-11 22:14 by LIB_VectorMap/tools/make_vectormap.py (columns: see its header)
+# made with the Priority Tube at rev 72 · b287a861
+# system	concept	feature	kind	footprint	height	glow	colour	beacons	label	commits	lines	last	note
+BLOCKS	LIB_ARRAY	main	library	1	6	0.99	green		main	1	12	22:36	A-50: README
+BLOCKS	LIB_BIT	main	library	17	17	0.99	green		main	3	2490	22:36	A-50: every tool answers -h / --help with its docstring
+TOOLS	LIB_DEV	main	factory	11	20	0.99	green		main	5	1264	22:36	A-50: every tool answers -h / --help with its docstring; tools/help_audit.py (static RE...
+GAMES	LIB_GAD	main	arena	1	6	0.99	green		main	1	12	22:36	A-50: README
+GAMES	LIB_GAMES	main	arena	5	11	0.99	green		main	2	172	22:36	A-50: every tool answers -h / --help with its docstring
+GAMES	LIB_GAMES	couple-cellmap	arena	2	10	0.65	gold		couple-cellmap	1	243	20:23	Amazing Couple: mazes made ONCE as cellmap v2 files (owner game note 11 14); walls draw...
+GAMES	LIB_GAMES	spark-roadtrip	arena	16	43	0.57	gold		spark-roadtrip	15	6953	19:54	Squad Buggy: side-view buggy over hills, three soldiers and a gunner shoot the nearest...
+BLOCKS	LIB_GLOBALS	main	library	6	15	0.99	green		main	1	10580	22:34	A-35: globals register (GLOBALS.md, globals.json, python/lib_globals.py) from globals_c...
+TOOLS	LIB_ig3d	main	factory	4	16	0.99	green		main	3	914	22:36	A-50: README
+TOOLS	LIB_MCP	main	factory	2	5	0.99	green		main	1	6	22:36	A-50: every tool answers -h / --help with its docstring
+BLOCKS	LIB_MOCAP	main	library	2	5	0.99	green		main	1	6	22:36	A-50: every tool answers -h / --help with its docstring
+SYSTEM	LIB_PUBLIC	main	toolshed	1	6	0.99	green		main	1	12	22:36	A-50: README
+SYSTEM	LIB_SYSTEM	main	toolshed	5	23	1.00	green		main	8	108	22:39	Night work: A-12 rest and inbox tidy done; queue empty
+BLOCKS	LIB_XTJSON	main	library	3	16	1.00	green		main	4	250	22:38	ONE_OFFS: Invaders is AGPL

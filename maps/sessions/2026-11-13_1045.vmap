@@ -1,0 +1,11 @@
+# VectorMap table, session 2026-11-13_1045 (2026-11-13 10:45 - 2026-11-13 13:06), made 2026-12-11 22:14 by LIB_VectorMap/tools/make_vectormap.py (columns: see its header)
+# made with the Priority Tube at rev 72 · b287a861
+# system	concept	feature	kind	footprint	height	glow	colour	beacons	label	commits	lines	last	note
+TOOLS	LIB_BIN	main	factory	8	12	0.49	green		main	2	285	11:24	LIB_BIN: LiveCode servers 7.1.4 (32-bit) and 9.6.3 (64-bit) installed; iGame3D external...
+GAMES	LIB_GAMES	udead	arena	6	16	1.00	gold		udead	1	21170	13:06	uDead: the owner's uDeadGame 2009 as a Vibecode3D vector game
+GAMES	LIB_GAMES	spark-arcade	arena	12	13	1.00	gold		spark-arcade	1	2545	13:06	Twelve arcade games: Spark's concepts and level tables, scripts by Claude
+GAMES	LIB_GAMES	thrmnlra	arena	3	6	0.71	gold		thrmnlra	1	11	12:07	Thrmnlra: pace 70% (kPace), grid at rest 10,40,10; runs unchanged in the xt3d games bench
+TOOLS	LIB_ig3d	igame3d-external	factory	3	12	0.53	gold		igame3d-external	2	288	11:31	A-83 first pass: what to reuse from the iGame3D main UI (19 stacks): browser, inspector...
+TOOLS	LIB_SPARK	main	factory	61	15	1.00	green		main	1	6562	13:06	LIB_SPARK: the arcade games test (prompt, runner, 36 drafts, review) and a README
+SYSTEM	LIB_SYSTEM	main	toolshed	7	22	0.71	green		main	6	1217	12:07	STATUS: weekend handover (LIB_TEST sheet and launchers)
+TOOLS	LIB_TEST	main	factory	11	11	0.74	green		main	2	144	12:13	LIB_TEST: install every LIB_GAMES card into the Vibecode3D standalone (it can't save);...

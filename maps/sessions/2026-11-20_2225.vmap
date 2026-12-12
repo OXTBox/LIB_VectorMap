@@ -1,0 +1,5 @@
+# VectorMap table, session 2026-11-20_2225 (2026-11-20 22:25 - 2026-11-20 22:25), made 2026-12-11 22:14 by LIB_VectorMap/tools/make_vectormap.py (columns: see its header)
+# made with the Priority Tube at rev 72 · b287a861
+# system	concept	feature	kind	footprint	height	glow	colour	beacons	label	commits	lines	last	note
+BLOCKS	LIB_CITY	main	library	3	12	0.30	green		main	1	747	22:25	LIB_CITY: README, licence, ignore file
+BLOCKS	LIB_CITY	city-editor	library	6	13	0.30	gold		city-editor	1	2837	22:25	LIB_CITY: city library, City Editor card, tests, a sample city

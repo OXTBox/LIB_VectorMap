@@ -1,0 +1,4 @@
+# VectorMap table, session 2026-12-11_1321 (2026-12-11 13:21 - 2026-12-11 13:21), made 2026-12-11 22:15 by LIB_VectorMap/tools/make_vectormap.py (columns: see its header)
+# made with the Priority Tube at rev 72 · b287a861
+# system	concept	feature	kind	footprint	height	glow	colour	beacons	label	commits	lines	last	note
+TOOLS	LIB_GIF	key-replay	factory	3	9	0.30	gold		key-replay	1	116	13:21	replay for every game: settings, a control run, Sonnet Rain's recording by its right name

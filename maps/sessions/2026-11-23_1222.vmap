@@ -1,0 +1,42 @@
+# VectorMap table, session 2026-11-23_1222 (2026-11-23 12:22 - 2026-11-24 00:01), made 2026-12-11 22:15 by LIB_VectorMap/tools/make_vectormap.py (columns: see its header)
+# made with the Priority Tube at rev 72 · b287a861
+# system	concept	feature	kind	footprint	height	glow	colour	beacons	label	commits	lines	last	note
+BLOCKS	LIB_ARRAY	main	library	1	6	0.97	green		main	2	4	23:32	get_everything: add LIB_AUDIO
+BLOCKS	LIB_AUDIO	audio-window	library	4	13	1.00	gold		audio-window	2	465	00:01	HANDOFF: step 5 done, owner: works
+BLOCKS	LIB_AUDIO	main	library	10	29	0.97	green		main	9	1687	23:32	HANDOFF: LIB_AUDIO on GitHub
+TOOLS	LIB_BAT	main	factory	1	7	0.97	green		main	2	8	23:32	get_everything: add LIB_AUDIO
+BLOCKS	LIB_BIT	main	library	4	7	0.35	green	n-15396035	main	1	40	13:16	Lean style: water=off leaves the water's diagonal marks out (n-15396035)
+TOOLS	LIB_COMFY	squadbuggy-wreck-knob	factory	4	6	0.61	gold	p1-18	squadbuggy-wreck-knob	1	18	17:30	Squad Buggy remix: "wreck" knob on the Terrain node (kWreck, p1-18)
+TOOLS	LIB_DEV	audio-window	factory	1	7	1.00	gold		audio-window	1	25	23:56	Game Player: ... > Sounds... pauses and opens the AUDIO window on the game (LIB_AUDIO s...
+TOOLS	LIB_DEV	sound-kit	factory	3	12	0.95	gold	p1-09,ISSUE0013	sound-kit	3	78	23:07	Tube NEXT: AUDIO live run heard
+TOOLS	LIB_DEV	main	factory	11	66	0.74	green	n-d241ef1c,p1-05,p1-06,p1-14,p1-18,p1-22,p1-24,p1-25,p1-28,p1-29,p1-33,ISSUE0020	main	28	998	19:38	Tube items: p1-33 gone (done)
+TOOLS	LIB_EDITOR	lean-cards	factory	7	9	0.44	gold	n-7ce789eb	lean-cards	1	139	14:44	Lean style in E05, E06, E08, E09, E11, E12: a map saved lean draws lean, as E13 does (n...
+TOOLS	LIB_EDITOR	main	factory	1	5	0.35	green	n-15396035	main	1	5	13:16	Lean style: water=off leaves the water's diagonal marks out (n-15396035)
+GAMES	LIB_GAD	main	arena	1	5	0.46	green	ISSUE0017	main	1	5	15:06	Genetic Anomaly: empty arrowKey so arrows never reach card navigation (ISSUES 0017)
+GAMES	LIB_GAMES	main	arena	5	13	0.74	green	p1-06,ISSUE0020	main	4	26	19:37	Corridor Lab README: owner's first look, the jitter note
+GAMES	LIB_GAMES	corridor-lab	arena	2	14	0.70	gold		corridor-lab	2	1185	19:05	Corridor Lab: HUD above the host's label, gun higher; real-window speed in README
+GAMES	LIB_GAMES	squadbuggy-view	arena	1	12	0.67	gold	p1-18	squadbuggy-view	2	197	18:27	Squad Buggy: G / right button lobs a grenade to the ground under the reticle, ahead or...
+GAMES	LIB_GAMES	bigball-rain	arena	1	12	0.65	gold	p1-15	bigball-rain	2	322	18:08	Big Ball of Vectors: the HAZARDS rain, not the agents (owner: agents on the board, harm...
+GAMES	LIB_GAMES	coneprobe3d	arena	2	12	0.62	gold	p1-29	coneprobe3d	1	1239	17:37	Cone Probe 3D (p1-29): Probe vs Cone in third person with a LIB_POWERBAR bar
+GAMES	LIB_GAMES	eagle-dive	arena	2	12	0.61	gold	p1-32	eagle-dive	1	863	17:35	Eagle Dive (p1-32): new game, an eagle over wire hills and lakes diving for fish
+GAMES	LIB_GAMES	bouncerally-spin	arena	1	9	0.61	gold	p1-16	bouncerally-spin	1	117	17:34	Bounce Rally: cars never overlap, hit cars spin out one way and leave the screen (p1-16)
+GAMES	LIB_GAMES	lantern-ladders	arena	2	12	0.61	gold	p1-31	lantern-ladders	1	730	17:32	Lantern and Ladders (p1-31): new game, climb a dark tower by ladders; torch trial
+GAMES	LIB_GAMES	interceptor-heli	arena	1	10	0.61	gold	p1-21	interceptor-heli	1	191	17:27	Interceptor Run: helicopter flies straight down with a turret; cars on water sink (p1-21)
+GAMES	LIB_GAMES	deepdive-prefs	arena	1	10	0.61	gold	p1-19	deepdive-prefs	1	220	17:27	Deep Dive: P = pause / preferences, sliders for most air and danger (p1-19)
+GAMES	LIB_GAMES	probecone-pulse	arena	1	10	0.60	gold	p1-23	probecone-pulse	1	181	17:25	Probe vs Cone: energy pulse ring between shield cubes; no unreachable javelin (p1-23)
+GAMES	LIB_GAMES	gridsprint-open	arena	1	9	0.60	gold	p1-20	gridsprint-open	1	151	17:25	Grid Sprint: wide open grid, little traffic, low hills (p1-20)
+GAMES	LIB_GAMES	shaft-run	arena	1	7	0.60	gold	p1-24	shaft-run	1	40	17:25	Shaft Descent: Shift = run (1.7x speed, 2x air) - p1-24, play test 0001
+GAMES	LIB_GAMES	stackdown-sway	arena	1	12	0.59	gold	p1-25	stackdown-sway	3	50	17:07	Stack Down sway: the well turns about its own middle (camera on an arc round it), 6 deg...
+GAMES	LIB_GAMES	tabletop-grid	arena	1	9	0.57	gold	p1-14	tabletop-grid	1	114	16:53	Tabletop Racers: grid start on every table: pull up to the line, rivals pull up, 3 2 1...
+GAMES	LIB_GAMES	meadow-marsh	arena	2	13	0.51	gold	p1-28	meadow-marsh	1	1949	15:57	Meadow Marsh, first playable: Dead Days' world on rolling hills, uDead's orders, mana a...
+GAMES	LIB_GAMES	light-trail-fps	arena	1	9	0.51	gold	p1-22	light-trail-fps	1	106	15:54	Light Trail Arena: trails drawn as a few chunk objects, the open run as one line (p1-22)
+GAMES	LIB_GAMES	dotmaze-lean-walls	arena	1	8	0.40	gold		dotmaze-lean-walls	1	79	14:06	DotMazeLean: walls by the shared Lean.Walls (lib_lean) instead of its own copy
+SYSTEM	LIB_PUBLIC	main	toolshed	1	8	0.74	green		main	1	49	19:38	posts: community update, work since the first push (20-23 Nov)
+SYSTEM	LIB_PUBLIC	library-numbers	toolshed	4	8	0.40	gold	p1-07,p1-26	library-numbers	2	18	14:00	Installer takes the Library from launcher/build/Vibecode3D Library (64-bit only, no Win...
+SYSTEM	LIB_PUBLIC	dot-maze-name	toolshed	3	6	0.37	gold	p1-26	dot-maze-name	1	19	13:30	p1-26: the lean Dot Maze takes the name, the original is Dot Maze Original and listed last
+BLOCKS	LIB_RAYCAST	main	library	5	16	0.74	green		main	3	1342	19:39	LICENSE (GPL-3.0) and Licence section
+BLOCKS	LIB_SFX	sound-kit	library	54	10	0.77	gold	p1-09,ISSUE0013	sound-kit	1	281	20:08	Sound and music back in the games (p1-09, ISSUES 0013): engine finds sounds in the game...
+SYSTEM	LIB_SYSTEM	main	toolshed	8	27	0.77	red	ISSUE0011,ISSUE0013,ISSUE0017,ISSUE0019,ISSUE0020	main	10	104	20:08	ISSUES 0013 fixed on branches sound-kit
+GAMES	LIB_TTRPG	world-panel	arena	9	16	0.48	gold		world-panel	3	1043	15:21	NEXT: owner's Verbose note; Studio parked in a bottom-of-tube review bubble
+ENGINES	Vibecode3D	sound-kit	tower	1	11	0.94	gold	p1-09,ISSUE0013	sound-kit	2	173	23:01	LIB_AUDIO step 4: Game Player opens the hidden AUDIO stack and chooses the game before...
+ENGINES	xt3D_Raylib_Livecode_Bridge	sound-kit	tower	1	11	0.94	gold	p1-09,ISSUE0013	sound-kit	2	173	23:01	LIB_AUDIO step 4: Game Player opens the hidden AUDIO stack and chooses the game before...

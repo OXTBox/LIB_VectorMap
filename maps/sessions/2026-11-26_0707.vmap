@@ -1,0 +1,28 @@
+# VectorMap table, session 2026-11-26_0707 (2026-11-26 07:07 - 2026-11-27 01:56), made 2026-12-11 22:15 by LIB_VectorMap/tools/make_vectormap.py (columns: see its header)
+# made with the Priority Tube at rev 72 · b287a861
+# system	concept	feature	kind	footprint	height	glow	colour	beacons	label	commits	lines	last	note
+BLOCKS	LIB_ARRAY	main	library	1	4	0.96	green		main	1	2	00:52	get_everything: LIB_FACE
+TOOLS	LIB_DEV	main	factory	6	45	0.99	green	g1-01,g1-05,g1-06,g1-07,g1-08,g1-09,s1-01,s1-02,x1-00,x1-02,x1-08,x1-09,x1-10	main	19	149	01:42	Tube: x1-02 done (Library Play through game_player + window shows once, merged 27 Nov)
+TOOLS	LIB_DEV	tube-auto-reload	factory	6	16	0.72	gold	x1-00,x1-01,x1-03	tube-auto-reload	3	909	18:18	Tube: x1-03 (GPU drawing) sized 20 min (the live self-reload test)
+BLOCKS	LIB_FACE	main	library	40	59	0.96	green		main	23	6997	00:48	Face Studio: look settings label beside slider (eight fit for mesh)
+GAMES	LIB_GAMES	udead-grid-dots	arena	3	15	0.31	gold		udead-grid-dots	3	401	07:26	uDead dots: a targeted person's dot on the ground at their feet, not over the head (own...
+BLOCKS	LIB_MENU	open-in-terminal-defaults	library	3	6	0.48	gold		open-in-terminal-defaults	1	11	11:53	Open in: Terminal here (pushd: opens in a \\wsl$ folder) and WSL bash here are default...
+BLOCKS	LIB_SCREENS	main	library	3	18	1.00	green		main	4	765	01:56	LIB_SCREENS: README and GPL-3.0 license
+BLOCKS	LIB_SHADERS	main	library	2	7	0.60	green		main	1	26	15:16	LIB_SHADERS: set up (README, PLAN); work waits for the Python window scale
+SYSTEM	LIB_SYSTEM	main	toolshed	1	3	0.90	green		main	1	1	23:12	LIB_ALPHA map: LIB_FACE
+ENGINES	xt3D_Raylib_Livecode_Bridge	raylib-examples	tower	16	15	0.70	gold		raylib-examples	2	2507	17:51	Plan table lists the rlgl calls each example needs, by name
+ENGINES	xt3D_Raylib_Livecode_Bridge	master	tower	2	10	0.60	green		master	1	215	15:16	Reference: raylib first-person camera example (owner's inbox 26 Nov)
+ENGINES	xtalk_py	main	tower	4	22	0.99	green	x1-01,x1-03	main	7	234	01:43	Handoff: window-show-once merged and pushed; next x1-03
+ENGINES	xtalk_py	window-show-once	tower	3	15	0.99	gold	x1-03	window-show-once	4	107	01:36	Handoff: window-show-once placement fixed, owner: perfect
+ENGINES	xtalk_py	speed-2	tower	6	19	0.89	gold		speed-2	5	390	23:04	Speed: native RenderMeshInto, the common way (the installed games through game_player,...
+ENGINES	xtalk_py	play-window	tower	6	15	0.89	gold	g1-01,g1-02,g1-03	play-window	4	157	23:02	LIVECODE_FACTS: keys and focus behind g1-02 (from the Dictionary; the standalone could...
+ENGINES	xtalk_py	library-play	tower	6	9	0.88	gold	x1-02	library-play	1	110	22:39	x1-02 step 2: create stack, the openStacks, quit; the Library's Play runs the installed...
+ENGINES	xtalk_py	game-libs	tower	5	8	0.88	gold	g1-06	game-libs	1	57	22:38	g1-06: a missing function says can't find function (not unknown property); specialFolde...
+ENGINES	xtalk_py	game-speed	tower	9	16	0.85	gold		game-speed	4	275	21:50	Handoff: game-speed status
+ENGINES	xtalk_py	library-python	tower	6	9	0.72	gold	x1-02	library-python	1	151	18:29	Vibecode3D Library in Python, step 1 (x1-02): reads the V: install; window follows the...
+ENGINES	xtalk_py	window-scale	tower	3	16	0.69	gold	x1-00	window-scale	4	227	17:34	Handoff: owner checked the window scale
+ENGINES	xtalk_py	priority-tube	tower	8	16	0.52	gold		priority-tube	4	210	13:06	Window: right and middle presses reach the stack (mouseDown/mouseUp 3 and 2)
+ENGINES	xtalk_py	idle-cpu	tower	4	10	0.49	gold		idle-cpu	1	189	12:14	Idle window: Project Map at 0% CPU when nothing happens (was 205%)
+ENGINES	xtalk_py	games-survey	tower	16	40	0.47	gold		games-survey	15	881	11:39	shell(): fill in %NAME% from Windows' settings before cmd.exe (it got the command in a...
+ENGINES	xtalk_py	script-behaviors	tower	9	17	0.37	gold		script-behaviors	4	482	08:57	GAMES_SURVEY: Behaviors section (59 ok, Thrmnlra no longer black)
+ENGINES	xtalk_py	native-export	tower	2	16	0.31	gold		native-export	4	216	07:26	udead_dots_check: person dots at the feet

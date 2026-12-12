@@ -1,0 +1,10 @@
+# VectorMap table, session 2026-11-28_0541 (2026-11-28 05:41 - 2026-11-28 09:13), made 2026-12-11 22:15 by LIB_VectorMap/tools/make_vectormap.py (columns: see its header)
+# made with the Priority Tube at rev 72 · b287a861
+# system	concept	feature	kind	footprint	height	glow	colour	beacons	label	commits	lines	last	note
+TOOLS	LIB_DEV	main	factory	1	11	0.77	green	x1-09,x1-16	main	4	10	08:04	Tube notes: 75 built
+SYSTEM	LIB_SYSTEM	main	toolshed	5	20	0.98	red	x1-09,x1-16,ISSUE0028,ISSUE0029	main	7	84	09:08	STATUS: x1-16 batch 3, 106 built
+ENGINES	xt3D_Raylib_Livecode_Bridge	raylib-examples	tower	227	75	1.00	gold	x1-16	raylib-examples	30	28564	09:13	Plan: batch 3 done but the gamepad (106 built)
+ENGINES	xtalk_py	raylib-examples-py	tower	2	27	1.00	gold	x1-16,ISSUE0029	raylib-examples-py	10	101	09:13	Handoff: batch 3 checks after the advisor, stale numbers fixed
+ENGINES	xtalk_py	effect-pixels	tower	8	36	1.00	gold	x1-16,ISSUE0029	effect-pixels	13	772	09:13	Handoff: batch 3 checks after the advisor, stale numbers fixed
+ENGINES	xtalk_py	main	tower	1	9	0.47	green	x1-09	main	2	23	06:32	Handoff: effect-rules merged
+ENGINES	xtalk_py	effect-rules	tower	5	9	0.30	gold	x1-09	effect-rules	1	148	05:41	x1-09 step 2: graphic effects follow LiveCode's measured rules

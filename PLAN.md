@@ -216,3 +216,24 @@ untested; the first build step measures it.
    weeks read at a glance, and a line of 29+ cities gets too long to fly.
 4. **Which passages to draw first?** *Recommend: threads (same repo on the next day) only.* Branch bridges and
    Tube cables come once the threads look right, so the first look is not a tangle.
+
+### Your answers (11 Dec, night)
+1. **A working session**, not a calendar day.
+2. **Make all the maps now.**
+3. **Let's see the calendar approach.**
+4. **Roads first.**
+
+What that became:
+- **A working session = a run of commits (any repo) with no quiet spell of 3 hours or more.** My choice of 3 hours.
+  2 hours would give 69 sessions and 4 hours 44. With 3 hours there are 53 sessions from 11 Nov to 11 Dec:
+  1 to 5 a day, some crossing midnight (26 Nov 07:07 to 27 Nov 01:56), the shortest 1 commit, the longest 20 hours.
+  So "all 29 maps" became 53 session maps.
+- `tools/make_vectormap.py --sessions` lists them, `--all-sessions` freezes every finished one not frozen yet
+  (`maps/sessions/<start>.vmap` + `INDEX.txt`), `--session ID` one. The session still running is skipped.
+  **Habit: run `--all-sessions` at the start of each session** so yesterday's names are kept before its branches go.
+- Branch names come back from merge commits ("Merge game-notes ...", "Merge round 13 (bridge-calls-13)").
+  18 Nov now has 46 buildings instead of 29 "main" ones.
+- Every commit is in exactly one session (checked: 2056 commits, the same as in all the repos).
+- Known limits: a past map's red (open issue) uses today's issue list. A pink (waits for your look) stays pink
+  in a frozen map after a later merge. The header's Tube stamp is the one on the day the map was frozen.
+  Past maps have no white "next" lots: today's board does not say what was next back then.

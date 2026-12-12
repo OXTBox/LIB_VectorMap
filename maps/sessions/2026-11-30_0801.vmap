@@ -1,0 +1,9 @@
+# VectorMap table, session 2026-11-30_0801 (2026-11-30 08:01 - 2026-11-30 13:21), made 2026-12-11 22:15 by LIB_VectorMap/tools/make_vectormap.py (columns: see its header)
+# made with the Priority Tube at rev 72 · b287a861
+# system	concept	feature	kind	footprint	height	glow	colour	beacons	label	commits	lines	last	note
+TOOLS	LIB_DEV	script-launcher	factory	4	14	1.00	gold	t1-02	script-launcher	3	296	13:21	Script_Launcher: as an exe its script goes in FRONT (advisor review)
+TOOLS	LIB_DEV	main	factory	12	19	0.80	green	c1-01	main	6	140	11:50	Handoff/STATUS: pushed 30 Nov midday
+GAMES	LIB_GAMES	sonnet-arcade	arena	34	14	0.68	gold		sonnet-arcade	1	5756	10:54	Sonnet Arcade moved in from LIB_LLMOUT/Sonnet (owner 30 Nov): six cards in Vibecode3D_G...
+BLOCKS	LIB_LLMOUT	main	library	41	7	0.79	green		main	1	26	11:44	Sonnet folder retired to OLD_Sonnet_keepsake (owner 30 Nov): the arcade moved to LIB_GA...
+SYSTEM	LIB_SYSTEM	main	toolshed	1	7	0.80	green		main	2	8	11:50	Handoff/STATUS: pushed 30 Nov midday
+TOOLS	LIB_VectorMap	main	factory	2	7	0.80	green		main	2	6	11:49	VectorMap.exe: fresh copy of the Renameable launcher (owner 30 Nov; reads its own name,...

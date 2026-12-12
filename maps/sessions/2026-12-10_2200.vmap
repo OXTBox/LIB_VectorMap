@@ -1,0 +1,6 @@
+# VectorMap table, session 2026-12-10_2200 (2026-12-10 22:00 - 2026-12-10 22:01), made 2026-12-11 22:15 by LIB_VectorMap/tools/make_vectormap.py (columns: see its header)
+# made with the Priority Tube at rev 72 · b287a861
+# system	concept	feature	kind	footprint	height	glow	colour	beacons	label	commits	lines	last	note
+TOOLS	LIB_DEV	glow-per-game	factory	5	8	0.30	gold	f1-07,f1-18	glow-per-game	1	62	22:00	Tube: f1-07 done; f1-18 Re-create xt3d Neon Gifs at the top; handoff for 11 Dec
+SYSTEM	LIB_PUBLIC	main	toolshed	2	10	0.31	green		main	2	49	22:01	POSTED: 10 Dec post
+SYSTEM	LIB_SYSTEM	glow-per-game	toolshed	4	6	0.30	gold	f1-07,ISSUE0055	glow-per-game	1	15	22:00	STATUS, ISSUES 0055 0056: f1-07 merged

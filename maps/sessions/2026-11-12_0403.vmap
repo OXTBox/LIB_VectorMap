@@ -1,0 +1,9 @@
+# VectorMap table, session 2026-11-12_0403 (2026-11-12 04:03 - 2026-11-12 05:46), made 2026-12-11 22:14 by LIB_VectorMap/tools/make_vectormap.py (columns: see its header)
+# made with the Priority Tube at rev 72 · b287a861
+# system	concept	feature	kind	footprint	height	glow	colour	beacons	label	commits	lines	last	note
+BLOCKS	LIB_BIT	main	library	1	4	0.55	green		main	1	4	04:40	README: the original tracer/GridDraw scripts now live in xtalk_py/corpus/originals
+GAMES	LIB_GAMES	main	arena	5	20	1.00	green		main	4	4270	05:46	Antack: one ant per missile; one anti-ant missile destroys it
+TOOLS	LIB_MCP	main	factory	1	6	0.30	green		main	1	12	04:03	Reload cancels the target stack's queued messages first, so the old copy can't stay in...
+BLOCKS	LIB_TRACE	main	library	1	4	0.55	green		main	1	2	04:40	README: the original tracer/GridDraw scripts now live in xtalk_py/corpus/originals
+ENGINES	xt3D_Raylib_Livecode_Bridge	master	tower	13	17	0.47	green		master	2	9817	04:28	Benches show their window when they open (a standalone build opened one hidden)
+ENGINES	xtalk_py	main	tower	49	29	1.00	green		main	7	29751	05:46	Corpus: refresh Antack (one ant per missile)
