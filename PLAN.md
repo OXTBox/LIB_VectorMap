@@ -237,3 +237,14 @@ What that became:
 - Known limits: a past map's red (open issue) uses today's issue list. A pink (waits for your look) stays pink
   in a frozen map after a later merge. The header's Tube stamp is the one on the day the map was frozen.
   Past maps have no white "next" lots: today's board does not say what was next back then.
+
+### Built (11 Dec, night; branch `grid-plan` in LIB_VectorMap and LIB_DEV, waits for your look)
+- Steps 1 to 4 of the plan above: the sessions frozen, the grid table (`tools/make_grid.py`), the card
+  (`LIB_DEV/VectorMap/Vibecode3D_Play_VectorGrid.livecodescript`, `VectorGrid.exe`). Roads only, as you said.
+- 52 sessions, 654 buildings, 385 road pieces, 5 weeks. The longest roads: LIB_SYSTEM (37 sessions), LIB_DEV (33),
+  LIB_GAMES (28), the xt3d bridge (27), xtalk_py (26).
+- Speed: only the session you are on is drawn in full; every other building is one stick, and the ground, the
+  blocks and the roads are a few big meshes. The Python engine showed 19 to 31 frames a second, but that says
+  little about a real window. **Not measured in OXT-Beyond yet.**
+- Seen in the Python engine's pictures: a plot is as big as the biggest city (20 Nov 04:13, 46 repos: the
+  "get everything" script touched every repo), so most cities are small in a big plot.

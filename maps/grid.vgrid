@@ -1,0 +1,1571 @@
+# VectorMap grid, made 2026-12-11 22:17 by LIB_VectorMap/tools/make_grid.py from maps/sessions (kinds: see its header)
+grid	10320	10560	34160	22720	5	2026-11-09	52	654	385
+day	2026-11-09	0	0	-131560	42080	-97400	64800	0	MON 09 NOV
+day	2026-11-10	1	0	-93400	42080	-59240	64800	0	TUE 10 NOV
+day	2026-11-11	2	0	-55240	42080	-21080	64800	2	WED 11 NOV
+day	2026-11-12	3	0	-17080	42080	17080	64800	2	THU 12 NOV
+day	2026-11-13	4	0	21080	42080	55240	64800	5	FRI 13 NOV
+day	2026-11-14	5	0	59240	42080	93400	64800	2	SAT 14 NOV
+day	2026-11-15	6	0	97400	42080	131560	64800	1	SUN 15 NOV
+day	2026-11-16	0	1	-131560	15360	-97400	38080	2	MON 16 NOV
+day	2026-11-17	1	1	-93400	15360	-59240	38080	2	TUE 17 NOV
+day	2026-11-18	2	1	-55240	15360	-21080	38080	1	WED 18 NOV
+day	2026-11-19	3	1	-17080	15360	17080	38080	2	THU 19 NOV
+day	2026-11-20	4	1	21080	15360	55240	38080	3	FRI 20 NOV
+day	2026-11-21	5	1	59240	15360	93400	38080	2	SAT 21 NOV
+day	2026-11-22	6	1	97400	15360	131560	38080	2	SUN 22 NOV
+day	2026-11-23	0	2	-131560	-11360	-97400	11360	2	MON 23 NOV
+day	2026-11-24	1	2	-93400	-11360	-59240	11360	2	TUE 24 NOV
+day	2026-11-25	2	2	-55240	-11360	-21080	11360	1	WED 25 NOV
+day	2026-11-26	3	2	-17080	-11360	17080	11360	1	THU 26 NOV
+day	2026-11-27	4	2	21080	-11360	55240	11360	1	FRI 27 NOV
+day	2026-11-28	5	2	59240	-11360	93400	11360	2	SAT 28 NOV
+day	2026-11-29	6	2	97400	-11360	131560	11360	1	SUN 29 NOV
+day	2026-11-30	0	3	-131560	-38080	-97400	-15360	2	MON 30 NOV
+day	2026-12-01	1	3	-93400	-38080	-59240	-15360	1	TUE 01 DEC
+day	2026-12-02	2	3	-55240	-38080	-21080	-15360	2	WED 02 DEC
+day	2026-12-03	3	3	-17080	-38080	17080	-15360	2	THU 03 DEC
+day	2026-12-04	4	3	21080	-38080	55240	-15360	0	FRI 04 DEC
+day	2026-12-05	5	3	59240	-38080	93400	-15360	0	SAT 05 DEC
+day	2026-12-06	6	3	97400	-38080	131560	-15360	1	SUN 06 DEC
+day	2026-12-07	0	4	-131560	-64800	-97400	-42080	1	MON 07 DEC
+day	2026-12-08	1	4	-93400	-64800	-59240	-42080	1	TUE 08 DEC
+day	2026-12-09	2	4	-55240	-64800	-21080	-42080	2	WED 09 DEC
+day	2026-12-10	3	4	-17080	-64800	17080	-42080	2	THU 10 DEC
+day	2026-12-11	4	4	21080	-64800	55240	-42080	2	FRI 11 DEC
+day	2026-12-12	5	4	59240	-64800	93400	-42080	0	SAT 12 DEC
+day	2026-12-13	6	4	97400	-64800	131560	-42080	0	SUN 13 DEC
+plot	2026-11-11_0826	2026-11-11	0	-55240	54240	-44920	64800	-50080	59520	2	1	1	20	2026-11-11 08:26	2026-11-11 09:51
+block	2026-11-11_0826	xt3D_Raylib_Livecode_Bridge	ENGINES	-50680	59320	1
+building	2026-11-11_0826	-50480	59520	ENGINES	xt3D_Raylib_Livecode_Bridge	master	tower	75	20	1.00	green		master	2	76355	09:51	Window guards, raylib log file, double-click build, Mixamo animation
+plot	2026-11-11_1324	2026-11-11	1	-43320	54240	-33000	64800	-38160	59520	54	9	9	65	2026-11-11 13:24	2026-11-11 20:35
+block	2026-11-11_1324	LIB_BIT	BLOCKS	-38760	59320	1
+block	2026-11-11_1324	LIB_GAMES	GAMES	-40280	59320	1
+block	2026-11-11_1324	LIB_MAP	BLOCKS	-37240	59320	1
+block	2026-11-11_1324	LIB_MCP	TOOLS	-37240	58600	1
+block	2026-11-11_1324	LIB_TRACE	BLOCKS	-40280	58600	1
+block	2026-11-11_1324	LIB_XTJSON	BLOCKS	-38760	58600	1
+block	2026-11-11_1324	Vibecode3D	ENGINES	-40280	60040	1
+block	2026-11-11_1324	xt3D_Raylib_Livecode_Bridge	ENGINES	-38760	60040	1
+block	2026-11-11_1324	xtalk_py	ENGINES	-37240	60040	1
+building	2026-11-11_1324	-38560	59520	BLOCKS	LIB_BIT	main	library	5	10	0.63	green		main	1	346	16:48	LIB_BIT: pure 1-bit grid library, tested in real LiveCode
+building	2026-11-11_1324	-40080	59520	GAMES	LIB_GAMES	main	arena	9	14	1.00	green		main	1	2906	20:35	LIB_GAMES: Vibecode3D game card scripts (Canyon, Hunter, demo, tests, Face)
+building	2026-11-11_1324	-37040	59520	BLOCKS	LIB_MAP	main	library	5	15	0.76	green		main	3	593	18:10	Map.BlockEdges: block outlines as unique line segments, for vector displays
+building	2026-11-11_1324	-37040	58800	TOOLS	LIB_MCP	main	factory	20	29	0.77	green		main	9	1511	18:13	Assets: the face card as shown live in the xt3d bench
+building	2026-11-11_1324	-40080	58800	BLOCKS	LIB_TRACE	main	library	5	12	0.69	green		main	2	354	17:22	Grid-to-map moved to LIB_MAP (Map.Pieces)
+building	2026-11-11_1324	-38560	58800	BLOCKS	LIB_XTJSON	main	library	13	13	0.63	green		main	1	2804	16:46	LIB_XTJSON: harvester, rebuilder, launcher and diff as their own library
+building	2026-11-11_1324	-40080	60240	ENGINES	Vibecode3D	main	tower	141	31	1.00	green		main	8	37295	20:35	Play.Face card script moved to LIB_GAMES/Vibecode3D_Games
+building	2026-11-11_1324	-38560	60240	ENGINES	xt3D_Raylib_Livecode_Bridge	master	tower	72	65	0.99	green		master	25	32696	20:26	Bench redraws only when something changes; Start_Claude.bat fixed
+building	2026-11-11_1324	-37040	60240	ENGINES	xtalk_py	main	tower	8	20	0.64	green		main	4	3002	16:53	Related projects: the library family; ask LiveCode through LIB_MCP
+plot	2026-11-12_0403	2026-11-12	0	-17080	54240	-6760	64800	-11920	59520	16	6	6	29	2026-11-12 04:03	2026-11-12 05:46
+block	2026-11-12_0403	LIB_BIT	BLOCKS	-14040	58960	1
+block	2026-11-12_0403	LIB_GAMES	GAMES	-11000	59680	1
+block	2026-11-12_0403	LIB_MCP	TOOLS	-11000	58960	1
+block	2026-11-12_0403	LIB_TRACE	BLOCKS	-12520	58960	1
+block	2026-11-12_0403	xt3D_Raylib_Livecode_Bridge	ENGINES	-14040	59680	1
+block	2026-11-12_0403	xtalk_py	ENGINES	-12520	59680	1
+building	2026-11-12_0403	-13840	59160	BLOCKS	LIB_BIT	main	library	1	4	0.55	green		main	1	4	04:40	README: the original tracer/GridDraw scripts now live in xtalk_py/corpus/originals
+building	2026-11-12_0403	-10800	59880	GAMES	LIB_GAMES	main	arena	5	20	1.00	green		main	4	4270	05:46	Antack: one ant per missile; one anti-ant missile destroys it
+building	2026-11-12_0403	-10800	59160	TOOLS	LIB_MCP	main	factory	1	6	0.30	green		main	1	12	04:03	Reload cancels the target stack's queued messages first, so the old copy can't stay in...
+building	2026-11-12_0403	-12320	59160	BLOCKS	LIB_TRACE	main	library	1	4	0.55	green		main	1	2	04:40	README: the original tracer/GridDraw scripts now live in xtalk_py/corpus/originals
+building	2026-11-12_0403	-13840	59880	ENGINES	xt3D_Raylib_Livecode_Bridge	master	tower	13	17	0.47	green		master	2	9817	04:28	Benches show their window when they open (a standalone build opened one hidden)
+building	2026-11-12_0403	-12320	59880	ENGINES	xtalk_py	main	tower	49	29	1.00	green		main	7	29751	05:46	Corpus: refresh Antack (one ant per missile)
+plot	2026-11-12_1607	2026-11-12	1	-5160	54240	5160	64800	0	59520	32	11	8	39	2026-11-12 16:07	2026-11-12 19:18
+block	2026-11-12_1607	LIB_BIT	BLOCKS	-2120	59120	1
+block	2026-11-12_1607	LIB_BVH	BLOCKS	-600	59120	1
+block	2026-11-12_1607	LIB_GAMES	GAMES	-600	60240	4
+block	2026-11-12_1607	LIB_MCP	TOOLS	-600	58000	1
+block	2026-11-12_1607	LIB_MOCAP	BLOCKS	920	59120	1
+block	2026-11-12_1607	LIB_XTJSON	BLOCKS	-2120	58000	1
+block	2026-11-12_1607	PROMPT_GLAZE	GAMES	920	60240	1
+block	2026-11-12_1607	xtalk_py	ENGINES	-2120	60240	1
+building	2026-11-12_1607	-1920	59320	BLOCKS	LIB_BIT	main	library	3	8	0.50	green		main	1	87	17:02	Bit.Maze: seeded perfect maze as a 1-bit grid
+building	2026-11-12_1607	-400	59320	BLOCKS	LIB_BVH	main	library	1016	20	0.95	green		main	1	260149	19:05	LIB_BVH: the BVH motion library, moved out of LIB_MOCAP/input/BVH
+building	2026-11-12_1607	-400	60440	GAMES	LIB_GAMES	thrmnlra	arena	25	18	1.00	gold		thrmnlra	3	3354	19:18	Thrmnlra: the Sarge (wide stick figure, angry grid-face close-ups), heads-up layout, fi...
+building	2026-11-12_1607	0	60440	GAMES	LIB_GAMES	amazing-couple	arena	3	18	0.96	gold		amazing-couple	4	1027	19:09	Heroes renamed Amazing Couple (Play.Amazing_Couple): foundational third-person-companio...
+building	2026-11-12_1607	400	60440	GAMES	LIB_GAMES	spark-review	arena	31	13	0.62	gold		spark-review	1	2167	17:34	igame3D_2008 manifest: review 3, prompt v3 and runner fixes for Spark
+building	2026-11-12_1607	-400	60840	GAMES	LIB_GAMES	main	arena	117	17	0.33	green		main	1	23507	16:14	igame3D_2008 manifest: survey, WTF index, Spark runner, drafts so far, review 2
+building	2026-11-12_1607	-400	58200	TOOLS	LIB_MCP	main	factory	2	7	0.30	green		main	1	32	16:07	lcmcp harvest: stack file -> XTJSON folder via LIB_XTJSON
+building	2026-11-12_1607	1120	59320	BLOCKS	LIB_MOCAP	main	library	3088	39	0.97	green		main	10	590631	19:10	README: the idle clip is used in Play.Amazing_Couple
+building	2026-11-12_1607	-1920	58200	BLOCKS	LIB_XTJSON	main	library	5	15	0.95	green		main	3	472	19:05	Stack inbox moved to ~/projects/LIB_LLMIN/LIB_XTJSON (analysed stacks: LIB_LLMOUT)
+building	2026-11-12_1607	1120	60440	GAMES	PROMPT_GLAZE	main	arena	5	23	0.97	green		main	6	1725	19:10	PROMPT_GLAZE is the whole game; foundational games stay in LIB_GAMES (Amazing Couple fi...
+building	2026-11-12_1607	-1920	60440	ENGINES	xtalk_py	main	tower	6	8	0.95	green		main	1	66	19:05	Inbox moved to ~/projects/LIB_LLMIN/xtalk_py (toCorpus, fromXJSON)
+plot	2026-11-13_0026	2026-11-13	0	21080	54240	31400	64800	26240	59520	27	19	16	23	2026-11-13 00:26	2026-11-13 01:39
+block	2026-11-13_0026	LIB_ARRAY	BLOCKS	23360	59680	1
+block	2026-11-13_0026	LIB_DATA	BLOCKS	24880	59680	1
+block	2026-11-13_0026	LIB_GAD	GAMES	26400	60400	1
+block	2026-11-13_0026	LIB_GAMES	GAMES	27920	60400	2
+block	2026-11-13_0026	LIB_GENERICA	BLOCKS	26400	59680	1
+block	2026-11-13_0026	LIB_GLOBALS	BLOCKS	27920	59680	1
+block	2026-11-13_0026	LIB_LLMIN	BLOCKS	23360	58960	1
+block	2026-11-13_0026	LIB_LLMOUT	BLOCKS	24880	58960	1
+block	2026-11-13_0026	LIB_MOCAP	BLOCKS	26400	58960	1
+block	2026-11-13_0026	LIB_PUBLIC	SYSTEM	24880	58240	1
+block	2026-11-13_0026	LIB_SYSTEM	SYSTEM	26400	58240	1
+block	2026-11-13_0026	LIB_USERS	SYSTEM	27920	58240	1
+block	2026-11-13_0026	LIB_XTJSON	BLOCKS	27920	58960	3
+block	2026-11-13_0026	LIB_ig3d	TOOLS	23360	58240	1
+block	2026-11-13_0026	Vibecode3D	ENGINES	23360	60400	1
+block	2026-11-13_0026	xtalk_py	ENGINES	24880	60400	1
+building	2026-11-13_0026	23560	59880	BLOCKS	LIB_ARRAY	main	library	4	9	0.93	green		main	1	156	01:32	LIB_ARRAY: own repository (the owner's notes)
+building	2026-11-13_0026	25080	59880	BLOCKS	LIB_DATA	main	library	5	11	0.93	green		main	1	488	01:32	LIB_DATA: own repository
+building	2026-11-13_0026	26600	60600	GAMES	LIB_GAD	main	arena	5	11	0.93	green		main	1	382	01:32	LIB_GAD: own repository (our documents; the Galactica source trees stay local, ignored)
+building	2026-11-13_0026	28120	60600	GAMES	LIB_GAMES	thrmnlra	arena	2	6	0.81	gold		thrmnlra	1	13	01:19	Sequencer: {@list:n} puts in a LIB_GENERICA label (the game's words)
+building	2026-11-13_0026	28520	60600	GAMES	LIB_GAMES	spark-review	arena	128	15	0.76	gold		spark-review	1	10819	01:14	igame3D_2008 manifest: prompt v4, .fl not sent, Fluid/Mappers final builds only, drafts...
+building	2026-11-13_0026	26600	59880	BLOCKS	LIB_GENERICA	main	library	63	12	0.81	green		main	1	1124	01:19	LIB_GENERICA: a game's words as plain label files; retheme by editing labels
+building	2026-11-13_0026	28120	59880	BLOCKS	LIB_GLOBALS	main	library	2	5	0.93	green		main	1	9	01:32	LIB_GLOBALS: own repository
+building	2026-11-13_0026	23560	58440	TOOLS	LIB_ig3d	main	factory	4	15	0.93	green		main	1	8088	01:32	LIB_ig3d: own repository
+building	2026-11-13_0026	23560	59160	BLOCKS	LIB_LLMIN	main	library	4	8	0.93	green		main	1	66	01:32	LIB_LLMIN: own repository (its READMEs only; inbox items are never tracked)
+building	2026-11-13_0026	25080	59160	BLOCKS	LIB_LLMOUT	main	library	2	6	0.93	green		main	1	20	01:32	LIB_LLMOUT: own repository (READMEs only; read items stay on disk, untracked)
+building	2026-11-13_0026	26600	59160	BLOCKS	LIB_MOCAP	main	library	1	4	0.90	green		main	1	2	01:29	Read items now go to ~/projects/LIB_LLMOUT/Read/<project>/ (the owner, 2026-11-13)
+building	2026-11-13_0026	25080	58440	SYSTEM	LIB_PUBLIC	main	toolshed	13	11	0.93	green		main	1	422	01:32	LIB_PUBLIC: own repository
+building	2026-11-13_0026	26600	58440	SYSTEM	LIB_SYSTEM	main	toolshed	6	23	1.00	green		main	7	461	01:39	STATUS: harvester nested-group fix and re-harvests; A-10, A-11, A-14 done
+building	2026-11-13_0026	28120	58440	SYSTEM	LIB_USERS	main	toolshed	2	5	0.93	green		main	1	8	01:32	LIB_USERS: own repository (empty so far)
+building	2026-11-13_0026	28120	59160	BLOCKS	LIB_XTJSON	harvester-nested-groups	library	1	7	1.00	gold		harvester-nested-groups	1	42	01:39	LCHarvest2: groups inside groups are harvested again; errors keep their whole chain
+building	2026-11-13_0026	28520	59160	BLOCKS	LIB_XTJSON	main	library	5	15	0.90	green		main	3	594	01:29	Read items now go to ~/projects/LIB_LLMOUT/Read/<project>/ (the owner, 2026-11-13)
+building	2026-11-13_0026	28920	59160	BLOCKS	LIB_XTJSON	xtjson-batch	library	1	2	0.76	gold		xtjson-batch	1	0	01:13	XTJSON batch: custom-data sampling for big stacks, crash retry, outside watchdog
+building	2026-11-13_0026	23560	60600	ENGINES	Vibecode3D	main	tower	103	13	1.00	green		main	1	2243	01:38	XTJSON: re-harvested with the nested-group fix (29 objects in nested groups were missing)
+building	2026-11-13_0026	25080	60600	ENGINES	xtalk_py	main	tower	1	4	0.90	green		main	1	4	01:29	Read items now go to ~/projects/LIB_LLMOUT/Read/<project>/ (the owner, 2026-11-13)
+plot	2026-11-13_0544	2026-11-13	1	33000	54240	43320	64800	38160	59520	7	4	4	20	2026-11-13 05:44	2026-11-13 05:50
+block	2026-11-13_0544	LIB_GENERICA	BLOCKS	36800	59680	1
+block	2026-11-13_0544	LIB_SCRIPTBLOCKS	BLOCKS	38320	59680	1
+block	2026-11-13_0544	LIB_SYSTEM	SYSTEM	38320	58960	1
+block	2026-11-13_0544	LIB_XTJSON	BLOCKS	36800	58960	1
+building	2026-11-13_0544	37000	59880	BLOCKS	LIB_GENERICA	main	library	76	20	0.37	green		main	3	15899	05:50	Data/Example regenerated by LIB_SCRIPTBLOCKS/tools/harvest_blocks.py
+building	2026-11-13_0544	38520	59880	BLOCKS	LIB_SCRIPTBLOCKS	main	library	5	11	0.37	green		main	1	531	05:50	LIB_SCRIPTBLOCKS: harvest, manage and export script blocks (GAD's palette as its own lib)
+building	2026-11-13_0544	38520	59160	SYSTEM	LIB_SYSTEM	main	toolshed	5	11	0.37	green		main	2	152	05:50	LIB_SCRIPTBLOCKS in the map; provenance tool; STATUS and TODO for the SUPER_IMPORTANT n...
+building	2026-11-13_0544	37000	59160	BLOCKS	LIB_XTJSON	main	library	4	7	0.35	green		main	1	26	05:48	XTJSON batch: harvester kept as text (owner's rename), fresh harvester every run, Retry...
+plot	2026-11-13_1045	2026-11-13	2	44920	54240	55240	64800	50080	59520	16	8	6	22	2026-11-13 10:45	2026-11-13 13:06
+block	2026-11-13_1045	LIB_BIN	TOOLS	49480	59680	1
+block	2026-11-13_1045	LIB_GAMES	GAMES	47960	59680	3
+block	2026-11-13_1045	LIB_SPARK	TOOLS	51000	59680	1
+block	2026-11-13_1045	LIB_SYSTEM	SYSTEM	51000	58960	1
+block	2026-11-13_1045	LIB_TEST	TOOLS	47960	58960	1
+block	2026-11-13_1045	LIB_ig3d	TOOLS	49480	58960	1
+building	2026-11-13_1045	49680	59880	TOOLS	LIB_BIN	main	factory	8	12	0.49	green		main	2	285	11:24	LIB_BIN: LiveCode servers 7.1.4 (32-bit) and 9.6.3 (64-bit) installed; iGame3D external...
+building	2026-11-13_1045	48160	59880	GAMES	LIB_GAMES	udead	arena	6	16	1.00	gold		udead	1	21170	13:06	uDead: the owner's uDeadGame 2009 as a Vibecode3D vector game
+building	2026-11-13_1045	48560	59880	GAMES	LIB_GAMES	spark-arcade	arena	12	13	1.00	gold		spark-arcade	1	2545	13:06	Twelve arcade games: Spark's concepts and level tables, scripts by Claude
+building	2026-11-13_1045	48960	59880	GAMES	LIB_GAMES	thrmnlra	arena	3	6	0.71	gold		thrmnlra	1	11	12:07	Thrmnlra: pace 70% (kPace), grid at rest 10,40,10; runs unchanged in the xt3d games bench
+building	2026-11-13_1045	49680	59160	TOOLS	LIB_ig3d	igame3d-external	factory	3	12	0.53	gold		igame3d-external	2	288	11:31	A-83 first pass: what to reuse from the iGame3D main UI (19 stacks): browser, inspector...
+building	2026-11-13_1045	51200	59880	TOOLS	LIB_SPARK	main	factory	61	15	1.00	green		main	1	6562	13:06	LIB_SPARK: the arcade games test (prompt, runner, 36 drafts, review) and a README
+building	2026-11-13_1045	51200	59160	SYSTEM	LIB_SYSTEM	main	toolshed	7	22	0.71	green		main	6	1217	12:07	STATUS: weekend handover (LIB_TEST sheet and launchers)
+building	2026-11-13_1045	48160	59160	TOOLS	LIB_TEST	main	factory	11	11	0.74	green		main	2	144	12:13	LIB_TEST: install every LIB_GAMES card into the Vibecode3D standalone (it can't save);...
+plot	2026-11-13_1718	2026-11-13	3	21080	42080	31400	52640	26240	47360	1	1	1	8	2026-11-13 17:18	2026-11-13 17:18
+block	2026-11-13_1718	LIB_GAMES	GAMES	25640	47160	1
+building	2026-11-13_1718	25840	47360	GAMES	LIB_GAMES	thrmnlra	arena	3	8	0.30	gold		thrmnlra	1	56	17:18	Thrmnlra: Return in a focused field now reaches the game (returnInField); answers grow...
+plot	2026-11-13_2212	2026-11-13	4	33000	42080	43320	52640	38160	47360	45	19	11	30	2026-11-13 22:12	2026-11-14 00:46
+block	2026-11-13_2212	LIB_BIN	TOOLS	35280	46760	1
+block	2026-11-13_2212	LIB_BUILD	TOOLS	36800	46760	1
+block	2026-11-13_2212	LIB_GAMES	GAMES	36800	48280	9
+block	2026-11-13_2212	LIB_GENERICA	BLOCKS	38320	48280	1
+block	2026-11-13_2212	LIB_SPARK	TOOLS	38320	46760	1
+block	2026-11-13_2212	LIB_SYSTEM	SYSTEM	38320	45240	1
+block	2026-11-13_2212	LIB_TEST	TOOLS	39840	46760	1
+block	2026-11-13_2212	LIB_UPBGE	TOOLS	35280	45240	1
+block	2026-11-13_2212	LIB_XTJSON	BLOCKS	39840	48280	1
+block	2026-11-13_2212	LIB_ig3d	TOOLS	36800	45240	1
+block	2026-11-13_2212	xt3D_Raylib_Livecode_Bridge	ENGINES	35280	48280	1
+building	2026-11-13_2212	35480	46960	TOOLS	LIB_BIN	main	factory	3	9	0.72	green		main	2	23	23:44	MANIFEST: UPBGE 0.50 (headless template dumps for LIB_UPBGE), at C:\LIB_BIN\upbge-0.50
+building	2026-11-13_2212	37000	46960	TOOLS	LIB_BUILD	main	factory	3	9	0.31	green		main	1	153	22:14	LIB_BUILD: parts list and a one-button collector for a portable xt3d bench + Vibecode3D...
+building	2026-11-13_2212	37000	48480	GAMES	LIB_GAMES	thrmnlra	arena	1	4	0.99	gold		thrmnlra	1	3	00:45	Thrmnlra: typing never lost to a focused menu button (the owner: 'the input breaks')
+building	2026-11-13_2212	37400	48480	GAMES	LIB_GAMES	game-notes	arena	1	14	0.97	gold		game-notes	3	312	00:40	Game notes box = the in-game command line: /next /back /play <name> /games
+building	2026-11-13_2212	37800	48480	GAMES	LIB_GAMES	amazing-couple	arena	171	20	0.92	gold		amazing-couple	3	14671	00:28	HUDs below the engine's top bars (Face, Hunter, demos, Canyon, Amazing Couple, BatDuel)...
+building	2026-11-13_2212	37000	48880	GAMES	LIB_GAMES	spark-arcade	arena	31	30	0.92	gold		spark-arcade	9	3653	00:28	HUDs below the engine's top bars (the owner: the three-dot menu got stuck under City Sh...
+building	2026-11-13_2212	37400	48880	GAMES	LIB_GAMES	upbge-demos	arena	1	10	0.74	gold		upbge-demos	1	313	23:48	Trench Run: the first UPBGE example remade (TrenchRun_Torus_IV, LIB_UPBGE/specs)
+building	2026-11-13_2212	37800	48880	GAMES	LIB_GAMES	no-mouse-tests	arena	1	5	0.54	gold		no-mouse-tests	1	6	23:04	Hunter: gNoMouse = true never locks or moves the mouse (AI tests leave the owner's mous...
+building	2026-11-13_2212	37000	49280	GAMES	LIB_GAMES	udead-feedback	arena	1	12	0.54	gold		udead-feedback	2	313	23:04	uDead: shooters stop to reload, carry 2 magazines, fetch ammo from crates; gNoMouse for...
+building	2026-11-13_2212	37400	49280	GAMES	LIB_GAMES	genetic-anomaly	arena	1	11	0.43	gold		genetic-anomaly	1	662	22:41	Genetic Anomaly prototype: the big map, point plotting, stick figures with escalating r...
+building	2026-11-13_2212	37800	49280	GAMES	LIB_GAMES	ig3d-ui-remake	arena	1	15	0.35	gold		ig3d-ui-remake	3	518	22:23	Ig3dEditor: Library menu = the filesLibrary browser remade; 2008 .wtf models load as Vi...
+building	2026-11-13_2212	38520	48480	BLOCKS	LIB_GENERICA	main	library	30	10	0.43	green		main	1	314	22:41	generic_array_data: the base theme (the most generic word for everything); genetic_anom...
+building	2026-11-13_2212	37000	45440	TOOLS	LIB_ig3d	igame3d-external	factory	1	9	0.35	gold		igame3d-external	2	37	22:23	MAIN_UI_REUSE: menus and the library browser done; next steps
+building	2026-11-13_2212	38520	46960	TOOLS	LIB_SPARK	arcade-round2	factory	29	14	1.00	gold		arcade-round2	2	784	00:46	Spark game designs: one button (START_SPARK_GAME_DESIGNS.bat) for the ideas in LIB_LLMI...
+building	2026-11-13_2212	38520	45440	SYSTEM	LIB_SYSTEM	main	toolshed	6	21	0.98	green		main	6	446	00:41	STATUS: late 13-14 Nov work; the plan for next time is in Next_Steps_With_Claude
+building	2026-11-13_2212	40040	46960	TOOLS	LIB_TEST	main	factory	2	10	0.95	green		main	3	20	00:36	Installer: with two VibeCode3D windows open, say so plainly instead of 'bad or missing...
+building	2026-11-13_2212	35480	45440	TOOLS	LIB_UPBGE	main	factory	25	16	0.74	green		main	2	4791	23:48	README: Trench Run made
+building	2026-11-13_2212	40040	48480	BLOCKS	LIB_XTJSON	harvester-nested-groups	library	4	7	0.39	gold		harvester-nested-groups	1	26	22:33	Harvester renamed by the owner to LCHarvest2_livecodescript.txt; batch tools accept eit...
+building	2026-11-13_2212	35480	48480	ENGINES	xt3D_Raylib_Livecode_Bridge	master	tower	1	6	0.89	green		master	1	21	00:22	Games bench: loads LIB_GAMES/tools/GameNotes when a game starts (` or F2: a note to LIB...
+plot	2026-11-14_0743	2026-11-14	0	59240	54240	69560	64800	64400	59520	46	12	11	43	2026-11-14 07:43	2026-11-14 13:07
+block	2026-11-14_0743	LIB_BIT	BLOCKS	63040	59320	1
+block	2026-11-14_0743	LIB_DEV	TOOLS	66080	59320	1
+block	2026-11-14_0743	LIB_EDITOR	TOOLS	61520	58600	1
+block	2026-11-14_0743	LIB_GAMES	GAMES	66080	60040	2
+block	2026-11-14_0743	LIB_HOWTO	GAMES	61520	59320	1
+block	2026-11-14_0743	LIB_SPARK	TOOLS	63040	58600	1
+block	2026-11-14_0743	LIB_SYSTEM	SYSTEM	64560	58600	1
+block	2026-11-14_0743	LIB_THEME	BLOCKS	64560	59320	1
+block	2026-11-14_0743	Vibecode3D	ENGINES	61520	60040	1
+block	2026-11-14_0743	xt3D_Raylib_Livecode_Bridge	ENGINES	63040	60040	1
+block	2026-11-14_0743	xtalk_py	ENGINES	64560	60040	1
+building	2026-11-14_0743	63240	59520	BLOCKS	LIB_BIT	main	library	24	43	0.99	green		main	15	7626	13:01	CELLMAP_V2: Heights tab opens on glyphs (owner's decision); Blocks optional
+building	2026-11-14_0743	66280	59520	TOOLS	LIB_DEV	main	factory	11	23	0.88	green		main	7	564	12:10	Launcher fixed: Status_Browser.livecode was missing (renamed to the owner's gui_For_edi...
+building	2026-11-14_0743	61720	58800	TOOLS	LIB_EDITOR	main	factory	9	16	1.00	green		main	3	1126	13:05	tests read the engine stand-ins from LIB_GAMES/tools (spark-arcade is merged)
+building	2026-11-14_0743	66280	60240	GAMES	LIB_GAMES	main	arena	1	5	1.00	green		main	1	5	13:05	Ig3dEditor: the working folder's newer copy (5 lines past the ig3d-ui-remake branch), k...
+building	2026-11-14_0743	66680	60240	GAMES	LIB_GAMES	couple-ball	arena	1	12	0.69	gold		couple-ball	2	311	10:44	Amazing Couple: kick and hold the ball (owner's review); the first maze's ball waits ri...
+building	2026-11-14_0743	61720	59520	GAMES	LIB_HOWTO	main	arena	7	8	0.36	green		main	1	82	08:12	LIB_HOWTO: started (README, CLAUDE.md, PLAN.md from LIB_SPARK/howto)
+building	2026-11-14_0743	63240	58800	TOOLS	LIB_SPARK	howto-outline	factory	12	24	0.57	gold		howto-outline	6	4238	09:46	howto: the finished outline (18 topics, every engine call checked against the engine so...
+building	2026-11-14_0743	64760	58800	SYSTEM	LIB_SYSTEM	main	toolshed	5	24	1.00	green		main	7	936	13:07	STATUS: merges done on the owner's word (all but LIB_BIT 1bit-to-3d); Spark's 14 new de...
+building	2026-11-14_0743	64760	59520	BLOCKS	LIB_THEME	main	library	5	10	0.69	green		main	1	199	10:45	LIB_THEME: dark/light themes as text, lib_theme (Begin/End template resets, ApplyStack...
+building	2026-11-14_0743	61720	60240	ENGINES	Vibecode3D	main	tower	109	16	0.99	green		main	1	19815	13:04	XTJSON harvest and xtjson_rebuilder.livecode leave this repository (the owner's clean-u...
+building	2026-11-14_0743	63240	60240	ENGINES	xt3D_Raylib_Livecode_Bridge	master	tower	6	13	1.00	green		master	1	1612	13:05	ForClaude/ClaudeRead leaves this repository (inputs live in LIB_LLMIN / LIB_LLMOUT now)...
+building	2026-11-14_0743	64760	60240	ENGINES	xtalk_py	main	tower	1	5	0.78	green		main	1	8	11:26	corpus lib_bit: Bit.ToPBM spaces (LiveCode needs them)
+plot	2026-11-14_1809	2026-11-14	1	71160	54240	81480	64800	76320	59520	47	14	12	43	2026-11-14 18:09	2026-11-14 22:39
+block	2026-11-14_1809	LIB_ARRAY	BLOCKS	76480	60040	1
+block	2026-11-14_1809	LIB_BIT	BLOCKS	78000	60040	1
+block	2026-11-14_1809	LIB_DEV	TOOLS	78000	59320	1
+block	2026-11-14_1809	LIB_GAD	GAMES	73440	60040	1
+block	2026-11-14_1809	LIB_GAMES	GAMES	74960	60040	3
+block	2026-11-14_1809	LIB_GLOBALS	BLOCKS	73440	59320	1
+block	2026-11-14_1809	LIB_MCP	TOOLS	73440	58600	1
+block	2026-11-14_1809	LIB_MOCAP	BLOCKS	74960	59320	1
+block	2026-11-14_1809	LIB_PUBLIC	SYSTEM	76480	58600	1
+block	2026-11-14_1809	LIB_SYSTEM	SYSTEM	78000	58600	1
+block	2026-11-14_1809	LIB_XTJSON	BLOCKS	76480	59320	1
+block	2026-11-14_1809	LIB_ig3d	TOOLS	74960	58600	1
+building	2026-11-14_1809	76680	60240	BLOCKS	LIB_ARRAY	main	library	1	6	0.99	green		main	1	12	22:36	A-50: README
+building	2026-11-14_1809	78200	60240	BLOCKS	LIB_BIT	main	library	17	17	0.99	green		main	3	2490	22:36	A-50: every tool answers -h / --help with its docstring
+building	2026-11-14_1809	78200	59520	TOOLS	LIB_DEV	main	factory	11	20	0.99	green		main	5	1264	22:36	A-50: every tool answers -h / --help with its docstring; tools/help_audit.py (static RE...
+building	2026-11-14_1809	73640	60240	GAMES	LIB_GAD	main	arena	1	6	0.99	green		main	1	12	22:36	A-50: README
+building	2026-11-14_1809	75160	60240	GAMES	LIB_GAMES	main	arena	5	11	0.99	green		main	2	172	22:36	A-50: every tool answers -h / --help with its docstring
+building	2026-11-14_1809	75560	60240	GAMES	LIB_GAMES	couple-cellmap	arena	2	10	0.65	gold		couple-cellmap	1	243	20:23	Amazing Couple: mazes made ONCE as cellmap v2 files (owner game note 11 14); walls draw...
+building	2026-11-14_1809	75960	60240	GAMES	LIB_GAMES	spark-roadtrip	arena	16	43	0.57	gold		spark-roadtrip	15	6953	19:54	Squad Buggy: side-view buggy over hills, three soldiers and a gunner shoot the nearest...
+building	2026-11-14_1809	73640	59520	BLOCKS	LIB_GLOBALS	main	library	6	15	0.99	green		main	1	10580	22:34	A-35: globals register (GLOBALS.md, globals.json, python/lib_globals.py) from globals_c...
+building	2026-11-14_1809	75160	58800	TOOLS	LIB_ig3d	main	factory	4	16	0.99	green		main	3	914	22:36	A-50: README
+building	2026-11-14_1809	73640	58800	TOOLS	LIB_MCP	main	factory	2	5	0.99	green		main	1	6	22:36	A-50: every tool answers -h / --help with its docstring
+building	2026-11-14_1809	75160	59520	BLOCKS	LIB_MOCAP	main	library	2	5	0.99	green		main	1	6	22:36	A-50: every tool answers -h / --help with its docstring
+building	2026-11-14_1809	76680	58800	SYSTEM	LIB_PUBLIC	main	toolshed	1	6	0.99	green		main	1	12	22:36	A-50: README
+building	2026-11-14_1809	78200	58800	SYSTEM	LIB_SYSTEM	main	toolshed	5	23	1.00	green		main	8	108	22:39	Night work: A-12 rest and inbox tidy done; queue empty
+building	2026-11-14_1809	76680	59520	BLOCKS	LIB_XTJSON	main	library	3	16	1.00	green		main	4	250	22:38	ONE_OFFS: Invaders is AGPL
+plot	2026-11-15_0311	2026-11-15	0	97400	54240	107720	64800	102560	59520	135	33	23	69	2026-11-15 03:11	2026-11-15 23:00
+block	2026-11-15_0311	LIB_BIT	BLOCKS	98920	60240	1
+block	2026-11-15_0311	LIB_BVH	BLOCKS	100440	60240	1
+block	2026-11-15_0311	LIB_DATA	BLOCKS	101960	60240	1
+block	2026-11-15_0311	LIB_DEV	TOOLS	98920	58000	1
+block	2026-11-15_0311	LIB_GAMES	GAMES	103480	61360	6
+block	2026-11-15_0311	LIB_GENERICA	BLOCKS	103480	60240	1
+block	2026-11-15_0311	LIB_GLOBALS	BLOCKS	105000	60240	1
+block	2026-11-15_0311	LIB_MAP	BLOCKS	98920	59120	1
+block	2026-11-15_0311	LIB_MCP	TOOLS	100440	58000	1
+block	2026-11-15_0311	LIB_MOCAP	BLOCKS	100440	59120	2
+block	2026-11-15_0311	LIB_PUBLIC	SYSTEM	98920	56880	1
+block	2026-11-15_0311	LIB_SCRIPTBLOCKS	BLOCKS	101960	59120	1
+block	2026-11-15_0311	LIB_SPARK	TOOLS	101960	58000	1
+block	2026-11-15_0311	LIB_SYSTEM	SYSTEM	100440	56880	1
+block	2026-11-15_0311	LIB_TEST	TOOLS	103480	58000	1
+block	2026-11-15_0311	LIB_THEME	BLOCKS	103480	59120	1
+block	2026-11-15_0311	LIB_TTRPG	GAMES	105000	61360	2
+block	2026-11-15_0311	LIB_USERS	SYSTEM	101960	56880	1
+block	2026-11-15_0311	LIB_XTJSON	BLOCKS	105000	59120	1
+block	2026-11-15_0311	LIB_ig3d	TOOLS	105000	58000	2
+block	2026-11-15_0311	Vibecode3D	ENGINES	98920	61360	1
+block	2026-11-15_0311	xt3D_Raylib_Livecode_Bridge	ENGINES	100440	61360	3
+block	2026-11-15_0311	xtalk_py	ENGINES	101960	61360	1
+building	2026-11-15_0311	99120	60440	BLOCKS	LIB_BIT	biteditor-feedback	library	12	15	0.52	gold		biteditor-feedback	2	1722	09:18	BitEditor: paint in the 3D preview with the left button (CellMap.Pick, LiveCode and Pyt...
+building	2026-11-15_0311	100640	60440	BLOCKS	LIB_BVH	main	library	59	15	0.35	green		main	1	6647	04:44	iGame3D_DeadDays: 58 BVH from the 2008 DeadDays models (LIB_MOCAP/tools/wtf_anim.py, A-85)
+building	2026-11-15_0311	102160	60440	BLOCKS	LIB_DATA	data-forwarding	library	2	9	0.99	gold		data-forwarding	1	111	22:48	Data.SetRoot leaves a forwarding line (Moved to: <folder>) in the default Documents/Dat...
+building	2026-11-15_0311	99120	58200	TOOLS	LIB_DEV	main	factory	8	20	0.68	green		main	6	353	13:50	Game Player: GL.LoadSkin puts a game's active skin (Skins/<Game>/ACTIVE.txt) into gV3DS...
+building	2026-11-15_0311	103680	61560	GAMES	LIB_GAMES	vector-toss	arena	3	29	0.99	gold		vector-toss	9	2447	22:39	VectorToss: Game.FindFile order (install/LAYOUT.md 5.1) in VT.FindFile: the script's ow...
+building	2026-11-15_0311	104080	61560	GAMES	LIB_GAMES	spark-roadtrip	arena	6	27	0.99	gold		spark-roadtrip	8	1798	22:36	SquadBuggy: owner's note of 15 Nov 8:16 PM, 'things in two directions at once'. Buildin...
+building	2026-11-15_0311	104480	61560	GAMES	LIB_GAMES	game-tell	arena	1	9	0.97	gold		game-tell	1	142	22:16	GameNotes: every note is a tell for the AI, its own file in the player's Data folder: D...
+building	2026-11-15_0311	103680	61960	GAMES	LIB_GAMES	fresh-math	arena	2	12	0.97	gold		fresh-math	1	830	22:02	Antack Fresh: self-sustaining Antack, every terrain, hill and camera made from formulas...
+building	2026-11-15_0311	104080	61960	GAMES	LIB_GAMES	main	arena	3	15	0.68	green		main	3	453	13:50	Ig3dEditor: Window > Inspector, Edit > Replace With Model..., drag a Library model onto...
+building	2026-11-15_0311	104480	61960	GAMES	LIB_GAMES	couple-cellmap	arena	2	10	0.32	gold		couple-cellmap	2	88	03:40	Amazing Couple: the first ball rests on the floor until a hero touches it; Q / E kick i...
+building	2026-11-15_0311	103680	60440	BLOCKS	LIB_GENERICA	main	library	1	8	0.32	green		main	1	56	03:37	A-50: one test that runs without LiveCode (tests/run_tests.py)
+building	2026-11-15_0311	105200	60440	BLOCKS	LIB_GLOBALS	main	library	7	22	0.37	green		main	5	4532	05:05	The owner's answers to Fable's skipped globals (gGlobalList, gEditorState, gGridSize, t...
+building	2026-11-15_0311	105200	58200	TOOLS	LIB_ig3d	v3d-editor-tools	factory	3	12	0.68	gold		v3d-editor-tools	1	917	13:50	Vibecode3D editor tools: Inspector (A-84: pages; Animation = clip preview, In/Out clipp...
+building	2026-11-15_0311	105600	58200	TOOLS	LIB_ig3d	main	factory	2	11	0.67	green		main	2	93	13:37	A-88: the game design document outline from GameOverViewData's tabs, explained, with Ve...
+building	2026-11-15_0311	99120	59320	BLOCKS	LIB_MAP	main	library	2	10	0.32	green		main	1	191	03:39	Hexes_but_bad_Offsets: the three faults and their fix (docs/HEX_OFFSETS.md); python/hex...
+building	2026-11-15_0311	100640	58200	TOOLS	LIB_MCP	main	factory	3	11	0.39	green		main	2	151	05:46	compile_headless.py: compile-check LiveCode scripts with the 9.6.3 server in WSL, no wi...
+building	2026-11-15_0311	100640	59320	BLOCKS	LIB_MOCAP	anim-list	library	1	8	0.68	gold		anim-list	1	48	13:50	anim_list: read a game's Animation List (the Inspector writes it) and its In-Out frames...
+building	2026-11-15_0311	101040	59320	BLOCKS	LIB_MOCAP	main	library	2	12	0.35	green		main	2	311	04:44	A-85: wtf_anim.py, the animations inside iGame3D .wtf models (each with its own rig) as...
+building	2026-11-15_0311	99120	57080	SYSTEM	LIB_PUBLIC	vibe-install	toolshed	11	21	1.00	gold		vibe-install	5	2662	23:00	install: Game.FindFile and LAYOUT 5.2-5.4/5.10 in the model. vibeinstall.py installs th...
+building	2026-11-15_0311	102160	59320	BLOCKS	LIB_SCRIPTBLOCKS	main	library	1	8	0.32	green		main	1	60	03:37	A-50: one test that runs without LiveCode (tests/run_tests.py)
+building	2026-11-15_0311	102160	58200	TOOLS	LIB_SPARK	main	factory	377	52	0.39	green		main	19	12159	05:43	Entities round 2: recipes use y = height above the ground (the tool flips to the engine...
+building	2026-11-15_0311	100640	57080	SYSTEM	LIB_SYSTEM	main	toolshed	8	69	0.68	green		main	30	434	13:51	TODO: A-84, A-86, A-87 done (not yet seen on screen)
+building	2026-11-15_0311	103680	58200	TOOLS	LIB_TEST	ttrpg-studio-1	factory	2	10	0.58	gold		ttrpg-studio-1	3	18	11:12	LIB_TEST: TTRPG Studio rebuilt
+building	2026-11-15_0311	103680	59320	BLOCKS	LIB_THEME	theme-studio	library	4	15	0.67	gold		theme-studio	3	425	13:36	Theme Studio: the theme menu readable in OXT-Beyond dark mode (option menus draw dark t...
+building	2026-11-15_0311	105200	61560	GAMES	LIB_TTRPG	ttrpg-studio-1	arena	37	46	0.66	gold		ttrpg-studio-1	17	5432	13:22	NEXT: player client notes and the owner's ideas (scene strip, companions)
+building	2026-11-15_0311	105600	61560	GAMES	LIB_TTRPG	main	arena	2	7	0.41	green		main	1	35	06:26	LIB_TTRPG: TTRPG Studio, first commit
+building	2026-11-15_0311	102160	57080	SYSTEM	LIB_USERS	vibe-install	toolshed	3	8	0.91	gold		vibe-install	1	48	20:20	personas: twelve made-up players with real habits and machine quirks, for the install e...
+building	2026-11-15_0311	105200	59320	BLOCKS	LIB_XTJSON	main	library	1	7	0.32	green		main	1	40	03:37	A-50: one test that runs without LiveCode (tests/run_tests.py)
+building	2026-11-15_0311	99120	61560	ENGINES	Vibecode3D	clear-names	tower	1	7	0.39	gold		clear-names	1	38	05:39	Engine: tArray renamed to what it holds, per handler (owner 2026-11-15: clear names for...
+building	2026-11-15_0311	100640	61560	ENGINES	xt3D_Raylib_Livecode_Bridge	vector-toss-font	tower	2	6	0.73	gold		vector-toss-font	1	20	15:16	HUD font: ? , and ' glyphs (VectorText.Init override) for Vector Toss banter; engine re...
+building	2026-11-15_0311	101040	61560	ENGINES	xt3D_Raylib_Livecode_Bridge	editor-hooks	tower	2	10	0.67	gold		editor-hooks	1	198	13:47	Editor hooks for the Vibecode3D editor (A-86/A-87): Engine.ScreenToFloor (drop point),...
+building	2026-11-15_0311	101440	61560	ENGINES	xt3D_Raylib_Livecode_Bridge	master	tower	1	8	0.32	green		master	1	51	03:37	A-50: one test that runs without LiveCode (tests/run_tests.py)
+building	2026-11-15_0311	102160	61560	ENGINES	xtalk_py	main	tower	1	7	0.32	green		main	1	38	03:37	A-50: one test that runs without LiveCode (tests/run_tests.py)
+plot	2026-11-16_0536	2026-11-16	0	-131560	27520	-121240	38080	-126400	32800	67	25	18	37	2026-11-16 05:36	2026-11-16 16:08
+block	2026-11-16_0536	LIB_BIT	BLOCKS	-130040	32960	1
+block	2026-11-16_0536	LIB_BUILD	TOOLS	-130040	32240	1
+block	2026-11-16_0536	LIB_BVH	BLOCKS	-128520	32960	1
+block	2026-11-16_0536	LIB_DATA	BLOCKS	-127000	32960	1
+block	2026-11-16_0536	LIB_DEV	TOOLS	-128520	32240	3
+block	2026-11-16_0536	LIB_EDITOR	TOOLS	-127000	32240	2
+block	2026-11-16_0536	LIB_GAD	GAMES	-127000	33680	1
+block	2026-11-16_0536	LIB_GAMES	GAMES	-125480	33680	3
+block	2026-11-16_0536	LIB_MCP	TOOLS	-125480	32240	1
+block	2026-11-16_0536	LIB_MOCAP	BLOCKS	-125480	32960	1
+block	2026-11-16_0536	LIB_PUBLIC	SYSTEM	-130040	31520	2
+block	2026-11-16_0536	LIB_SPARK	TOOLS	-123960	32240	2
+block	2026-11-16_0536	LIB_SYSTEM	SYSTEM	-128520	31520	1
+block	2026-11-16_0536	LIB_THEME	BLOCKS	-123960	32960	1
+block	2026-11-16_0536	LIB_TTRPG	GAMES	-123960	33680	1
+block	2026-11-16_0536	LIB_USERS	SYSTEM	-127000	31520	1
+block	2026-11-16_0536	Vibecode3D	ENGINES	-130040	33680	1
+block	2026-11-16_0536	xt3D_Raylib_Livecode_Bridge	ENGINES	-128520	33680	1
+building	2026-11-16_0536	-129840	33160	BLOCKS	LIB_BIT	main	library	18	15	1.00	green		main	2	1621	16:08	cellmap v3: slopes, stacked maps, map packs (design, readers, walker, example, tests)
+building	2026-11-16_0536	-129840	32440	TOOLS	LIB_BUILD	main	factory	2	4	0.97	green		main	1	3	15:41	The owner's build stack (14 Nov); the build folders themselves are ignored
+building	2026-11-16_0536	-128320	33160	BLOCKS	LIB_BVH	main	library	1002	20	0.53	green		main	1	228419	09:08	Remove the iGame3D BVH sources no game uses (owner 16 Nov: remove the iGame3D assets; k...
+building	2026-11-16_0536	-126800	33160	BLOCKS	LIB_DATA	main	library	1	4	0.97	green		main	1	3	15:40	The owner's Images folder note
+building	2026-11-16_0536	-128320	32440	TOOLS	LIB_DEV	main	factory	3	2	0.97	green		main	1	0	15:38	The owner's quality-of-life changes to the browser stacks (scaleFactor and more): GAME_...
+building	2026-11-16_0536	-127920	32440	TOOLS	LIB_DEV	window-shape	factory	2	13	0.96	gold		window-shape	2	492	15:30	WindowShape: Shape.FromControl moves a control of the stack to its top left first, so d...
+building	2026-11-16_0536	-127520	32440	TOOLS	LIB_DEV	player-at-rest	factory	1	12	0.93	gold		player-at-rest	3	45	15:03	game_player: gV3DTickMS, a game's own frame time (the editor's View > Frame Rate)
+building	2026-11-16_0536	-126800	32440	TOOLS	LIB_EDITOR	ig3d-editor-standalone	factory	38	33	0.96	gold		ig3d-editor-standalone	10	9984	15:30	iGame3D XT drag preview: outline from a 6-wide line, the wire drawn 3 wide inside it, l...
+building	2026-11-16_0536	-126400	32440	TOOLS	LIB_EDITOR	main	factory	276	17	0.53	green		main	1	39078	09:05	iGame3D XT moves home (owner 16 Nov: a tool, not a game): the editor as it works today...
+building	2026-11-16_0536	-126800	33880	GAMES	LIB_GAD	main	arena	29	14	0.53	green		main	1	4356	09:05	GeneticAnomaly moves home: the prototype from LIB_GAMES (ga-turns, with the Game.FindFi...
+building	2026-11-16_0536	-125280	33880	GAMES	LIB_GAMES	main	arena	1678	37	0.97	green		main	8	2500478	15:39	The owner's Simple_Test1 skins (ACTIVE, alt1, alt1b)
+building	2026-11-16_0536	-124880	33880	GAMES	LIB_GAMES	deaddays	arena	1	12	0.57	gold		deaddays	1	858	09:37	DeadDays: the owner's 2008 iGame3D story (best story) remade as a third-person shooter...
+building	2026-11-16_0536	-124480	33880	GAMES	LIB_GAMES	install-findfile	arena	5	9	0.53	gold		install-findfile	1	149	09:06	Game.FindFile (install/LAYOUT.md 5.1) in Antack, uDead, Thrmnlra, Face, Amazing_Couple,...
+building	2026-11-16_0536	-125280	32440	TOOLS	LIB_MCP	main	factory	1	5	0.97	green		main	1	6	15:41	The owner's headless_lmStudio.bat
+building	2026-11-16_0536	-125280	33160	BLOCKS	LIB_MOCAP	main	library	1870	17	0.53	green		main	1	27901	09:08	Remove the iGame3D clips no game uses (owner 16 Nov: remove the iGame3D assets; kept: r...
+building	2026-11-16_0536	-129840	31720	SYSTEM	LIB_PUBLIC	main	toolshed	2	8	0.97	green		main	1	60	15:43	vibeinstall after the merges (16 Nov): every source is main; the 17 betas listed by nam...
+building	2026-11-16_0536	-129440	31720	SYSTEM	LIB_PUBLIC	vibe-install	toolshed	5	33	0.90	gold		vibe-install	13	162	14:39	launcher: the stack saved visible again (the last save kept it hidden: no window), rebuilt
+building	2026-11-16_0536	-123760	32440	TOOLS	LIB_SPARK	main	factory	19	12	0.97	green		main	1	736	15:41	Spark's first LIB_HOWTO outlines (14 Nov), kept beside the newer howto/out
+building	2026-11-16_0536	-123360	32440	TOOLS	LIB_SPARK	spark-designs-v2	factory	213	24	0.97	gold		spark-designs-v2	6	5710	15:41	Spark's output: the latest arcade ideas (16 Nov 10:38) and the LIB_HOWTO outlines in ho...
+building	2026-11-16_0536	-128320	31720	SYSTEM	LIB_SYSTEM	main	toolshed	8	20	0.97	green		main	6	343	15:41	The night of 15-16 Nov: the owner's prompt and the work report
+building	2026-11-16_0536	-123760	33160	BLOCKS	LIB_THEME	main	library	1	4	0.97	green		main	1	4	15:40	The owner's dark theme (15 Nov)
+building	2026-11-16_0536	-123760	33880	GAMES	LIB_TTRPG	ttrpg-studio-1	arena	1	2	0.97	gold		ttrpg-studio-1	1	0	15:41	The owner's TTRPG_Player_Client stack
+building	2026-11-16_0536	-126800	31720	SYSTEM	LIB_USERS	main	toolshed	2	4	0.97	green		main	1	3	15:40	The owner's changes: .gitignore keeps BILL/ private; Vibe/About_vibe.txt
+building	2026-11-16_0536	-129840	33880	ENGINES	Vibecode3D	main	tower	5	2	0.97	green		main	1	0	15:40	The owner's clean-up: old stack and script into Archive/ (with the bug report and WHAT_...
+building	2026-11-16_0536	-128320	33880	ENGINES	xt3D_Raylib_Livecode_Bridge	master	tower	5	6	0.97	green		master	1	15	15:41	The owner's bench stacks and start_claude_LITE.bat, the rebuilt extension; build output...
+plot	2026-11-16_1930	2026-11-16	1	-119640	27520	-109320	38080	-114480	32800	14	8	7	14	2026-11-16 19:30	2026-11-16 19:58
+block	2026-11-16_1930	LIB_EDITOR	TOOLS	-115080	32600	1
+block	2026-11-16_1930	LIB_GAMES	GAMES	-116600	33320	1
+block	2026-11-16_1930	LIB_GUI	BLOCKS	-115080	33320	1
+block	2026-11-16_1930	LIB_RAYGUI	BLOCKS	-113560	33320	1
+block	2026-11-16_1930	LIB_TOOLBAR	BLOCKS	-116600	32600	1
+block	2026-11-16_1930	LIB_USERS	SYSTEM	-116600	31880	1
+block	2026-11-16_1930	LIB_ig3d	TOOLS	-113560	32600	2
+building	2026-11-16_1930	-114880	32800	TOOLS	LIB_EDITOR	release-checklist	factory	1	12	0.41	gold		release-checklist	2	307	19:40	RELEASE_CHECKLIST: nothing stated that was not checked (the founding year, Windows vers...
+building	2026-11-16_1930	-116400	33520	GAMES	LIB_GAMES	main	arena	2	10	0.30	green		main	1	351	19:30	engine_stubs: exactly the engine contract (LIB_ig3d/ENGINE_CONTRACT.md)
+building	2026-11-16_1930	-114880	33520	BLOCKS	LIB_GUI	main	library	3	14	0.62	green		main	3	285	19:57	PLAN: glyph= option noted (1-bit symbols that draw the same in every face)
+building	2026-11-16_1930	-113360	32800	TOOLS	LIB_ig3d	release-checklist	factory	1	9	0.42	gold		release-checklist	1	93	19:41	LIB_ig3d README rewritten as the map of the knowledge base: what each file is for and h...
+building	2026-11-16_1930	-112960	32800	TOOLS	LIB_ig3d	main	factory	4	12	0.30	green		main	1	1081	19:30	Engine contract: ENGINE_CONTRACT.md, tools/contract_check.py and its test
+building	2026-11-16_1930	-113360	33520	BLOCKS	LIB_RAYGUI	main	library	3	12	0.62	green		main	2	272	19:58	PLAN: step 0 wording; note on the theme file's comments and new keys
+building	2026-11-16_1930	-116400	32800	BLOCKS	LIB_TOOLBAR	main	library	3	12	0.62	green		main	2	261	19:57	PLAN: say exactly which launcher targets are not settled
+building	2026-11-16_1930	-116400	32080	SYSTEM	LIB_USERS	users-title	toolshed	2	12	0.59	gold		users-title	2	220	19:55	PLAN: boundary rule 4 says an app's tools may float in a LIB_TOOLBAR strip (same words...
+plot	2026-11-17_0910	2026-11-17	0	-93400	27520	-83080	38080	-88240	32800	16	10	10	19	2026-11-17 09:10	2026-11-17 14:02
+block	2026-11-17_0910	LIB_BVH	BLOCKS	-86560	33320	1
+block	2026-11-17_0910	LIB_COMFY	TOOLS	-88080	32600	1
+block	2026-11-17_0910	LIB_DEV	TOOLS	-86560	32600	1
+block	2026-11-17_0910	LIB_GAD	GAMES	-91120	33320	1
+block	2026-11-17_0910	LIB_GAMES	GAMES	-89600	33320	1
+block	2026-11-17_0910	LIB_LISTS	BLOCKS	-91120	32600	1
+block	2026-11-17_0910	LIB_MOCAP	BLOCKS	-89600	32600	1
+block	2026-11-17_0910	LIB_RTS	GAMES	-88080	33320	1
+block	2026-11-17_0910	LIB_SYSTEM	SYSTEM	-91120	31880	1
+block	2026-11-17_0910	LIB_USERS	SYSTEM	-89600	31880	1
+building	2026-11-17_0910	-86360	33520	BLOCKS	LIB_BVH	main	library	2	11	0.38	green		main	1	610	09:43	Harold Lloyd, Safety Last! (1923): captured by the owner, with credit
+building	2026-11-17_0910	-87880	32800	TOOLS	LIB_COMFY	main	factory	22	19	0.70	green		main	4	2098	11:57	NOTES.md: everything learned getting the first node-built game working, and how to make...
+building	2026-11-17_0910	-86360	32800	TOOLS	LIB_DEV	main	factory	1	8	0.95	green		main	1	59	13:42	Add bash/audit.sh: list every file under a folder by extension, skipping LIB_LLMOUT
+building	2026-11-17_0910	-90920	33520	GAMES	LIB_GAD	main	arena	2	4	0.37	green		main	1	3	09:38	Galactica sample save removed (owner, 17 Nov): star names now in LIB_LISTS; fetch a fre...
+building	2026-11-17_0910	-89400	33520	GAMES	LIB_GAMES	vector-toss-dangle	arena	3	10	0.42	gold		vector-toss-dangle	2	60	10:01	Vector Toss: the owner's Stamina note for HANG TIME (not built yet)
+building	2026-11-17_0910	-90920	32800	BLOCKS	LIB_LISTS	main	library	290	17	0.37	green		main	1	30488	09:38	LIB_LISTS: the MasterLists stack's lists, one file each, catalogued by name; Galactica...
+building	2026-11-17_0910	-89400	32800	BLOCKS	LIB_MOCAP	main	library	3	12	0.38	green		main	1	965	09:43	Clip Harold_Lloyd_Safety_Last_1923 (hang for Vector Toss)
+building	2026-11-17_0910	-87880	33520	GAMES	LIB_RTS	main	arena	7	13	0.30	green		main	1	2461	09:10	LIB_RTS: the 2008 iGame3D RTS (RNDRTS + RTS_Functions) as an xTalk library and demo stack
+building	2026-11-17_0910	-90920	32080	SYSTEM	LIB_SYSTEM	main	toolshed	3	10	1.00	green		main	3	20	14:02	TODO: cellmap v3, engine contract and LIB_USERS plan kept (owner 17 Nov); follow-ups A-...
+building	2026-11-17_0910	-89400	32080	SYSTEM	LIB_USERS	main	toolshed	2	10	1.00	green		main	1	228	14:02	LIB_USERS plan (Fable, 16 Nov), kept by the owner 17 Nov with his answers
+plot	2026-11-17_1845	2026-11-17	1	-81480	27520	-71160	38080	-76320	32800	158	24	18	115	2026-11-17 18:45	2026-11-18 03:19
+block	2026-11-17_1845	LIB_BIT	BLOCKS	-79960	32960	1
+block	2026-11-17_1845	LIB_BUILD	TOOLS	-78440	32240	1
+block	2026-11-17_1845	LIB_COMFY	TOOLS	-76920	32240	1
+block	2026-11-17_1845	LIB_DEV	TOOLS	-75400	32240	3
+block	2026-11-17_1845	LIB_EDITOR	TOOLS	-73880	32240	3
+block	2026-11-17_1845	LIB_GAD	GAMES	-78440	33680	1
+block	2026-11-17_1845	LIB_GAMES	GAMES	-76920	33680	2
+block	2026-11-17_1845	LIB_GUI	BLOCKS	-78440	32960	1
+block	2026-11-17_1845	LIB_INPUT	BLOCKS	-76920	32960	1
+block	2026-11-17_1845	LIB_MENU	BLOCKS	-75400	32960	2
+block	2026-11-17_1845	LIB_RTS	GAMES	-75400	33680	1
+block	2026-11-17_1845	LIB_SCRIPTBLOCKS	BLOCKS	-73880	32960	1
+block	2026-11-17_1845	LIB_SFX	BLOCKS	-79960	32240	1
+block	2026-11-17_1845	LIB_SYSTEM	SYSTEM	-78440	31520	1
+block	2026-11-17_1845	LIB_TTRPG	GAMES	-73880	33680	1
+block	2026-11-17_1845	LIB_USERS	SYSTEM	-76920	31520	1
+block	2026-11-17_1845	LIB_ig3d	TOOLS	-79960	31520	1
+block	2026-11-17_1845	xt3D_Raylib_Livecode_Bridge	ENGINES	-79960	33680	1
+building	2026-11-17_1845	-79760	33160	BLOCKS	LIB_BIT	cellmap-v3-checker	library	8	16	0.84	gold		cellmap-v3-checker	3	1184	01:21	cellmap v3: the E12 checker (A-92 5): CellMap.Check / CheckPack and check() / check_pack()
+building	2026-11-17_1845	-78240	32440	TOOLS	LIB_BUILD	users-title	factory	1	3	0.61	gold		users-title	1	1	22:33	Window titles: ask Users.Title (LIB_USERS) when in use, else "FOR OWNER | ..."
+building	2026-11-17_1845	-76720	32440	TOOLS	LIB_COMFY	main	factory	37	29	1.00	green		main	8	9194	03:19	Genre kit: Rock Blaster (Blaster Ship, Rock Field, Saucer, Rock Rules); autopilots that...
+building	2026-11-17_1845	-75200	32440	TOOLS	LIB_DEV	on-git-or-not	factory	28	87	0.92	gold		on-git-or-not	37	7169	02:17	Project Map: contract-calls merged
+building	2026-11-17_1845	-74800	32440	TOOLS	LIB_DEV	main	factory	5	20	0.91	green		main	6	213	02:14	Game Player says gV3DEdition XT (and no optional parts) before Vibe.Begin, for Engine.I...
+building	2026-11-17_1845	-74400	32440	TOOLS	LIB_DEV	project-map	factory	9	24	0.39	gold		project-map	6	3180	19:50	Project Map: red blockers take feedback and file paths for Claude (MAP_NOTES.txt)
+building	2026-11-17_1845	-73680	32440	TOOLS	LIB_EDITOR	main	factory	1	8	0.94	green		main	1	50	02:39	Rename Day: Ig3dEditor takes the new names (28 places); Engine.SetCam turned round to C...
+building	2026-11-17_1845	-73280	32440	TOOLS	LIB_EDITOR	editor-cards	factory	12	19	0.72	gold		editor-cards	4	1487	23:53	E06 a door that rises: the door's ceiling goes up 4 hu a step while the hero is near, C...
+building	2026-11-17_1845	-72880	32440	TOOLS	LIB_EDITOR	cellmap-v3-followups	factory	2	10	0.70	gold		cellmap-v3-followups	1	331	23:41	E13 walks the map pack two_rooms (A-92 2)
+building	2026-11-17_1845	-78240	33880	GAMES	LIB_GAD	main	arena	1	6	0.94	green		main	1	15	02:39	Rename Day: GeneticAnomaly takes the new names (7 places); both Engine.SetCam lines tur...
+building	2026-11-17_1845	-76720	33880	GAMES	LIB_GAMES	main	arena	50	115	0.95	green		main	52	2645	02:40	Rename Day: ComfyPong2102167373 takes the new names (7 places); made by LIB_COMFY: its...
+building	2026-11-17_1845	-76320	33880	GAMES	LIB_GAMES	vector-toss-dangle	arena	1	7	0.71	gold		vector-toss-dangle	1	26	23:43	Block City Hustle: SPACE at the ringing booth answers it; cars never parked at a booth;...
+building	2026-11-17_1845	-78240	33160	BLOCKS	LIB_GUI	gui-step1	library	7	19	0.72	gold		gui-step1	4	2131	23:51	LIB_GUI Gui.FromStack: read a hand-laid window out of a stack into a .gui file
+building	2026-11-17_1845	-79760	31720	TOOLS	LIB_ig3d	main	factory	13	33	0.93	green		main	11	2037	02:27	rename_day.py: moves a game to the Rename Day names in code only; Engine.SetCam lines t...
+building	2026-11-17_1845	-76720	33160	BLOCKS	LIB_INPUT	main	library	12	17	0.90	green		main	3	1957	02:06	NEXT: merged to main, the owner's yes
+building	2026-11-17_1845	-75200	33160	BLOCKS	LIB_MENU	menu-steps	library	4	15	0.82	gold		menu-steps	3	647	01:09	LIB_MENU: Minimize, the third line of every menu's ending
+building	2026-11-17_1845	-74800	33160	BLOCKS	LIB_MENU	main	library	3	13	0.64	green		main	3	114	22:56	PLAN: the 2013 Default/Menus set (default list, registry + reset, folder-filled Wizard...
+building	2026-11-17_1845	-75200	33880	GAMES	LIB_RTS	users-title	arena	1	5	0.61	gold		users-title	1	5	22:33	Window titles: ask Users.Title (LIB_USERS) when in use, else "FOR OWNER | ..."
+building	2026-11-17_1845	-73680	33160	BLOCKS	LIB_SCRIPTBLOCKS	users-title	library	1	3	0.61	gold		users-title	1	1	22:33	Window titles: ask Users.Title (LIB_USERS) when in use, else "FOR OWNER | ..."
+building	2026-11-17_1845	-79760	32440	BLOCKS	LIB_SFX	main	library	13	15	0.89	green		main	2	2510	02:01	LIB_SFX with xt3d: several sounds at once through raylib's mixer (8 presets together, o...
+building	2026-11-17_1845	-78240	31720	SYSTEM	LIB_SYSTEM	main	toolshed	3	13	0.88	green		main	4	23	01:50	LIB_ALPHA map: LIB_SFX (owner, 18 Nov: "LIB_SFX goes in, it's important")
+building	2026-11-17_1845	-73680	33880	GAMES	LIB_TTRPG	users-title	arena	1	5	0.61	gold		users-title	1	5	22:33	Window titles: ask Users.Title (LIB_USERS) when in use, else "FOR OWNER | ..."
+building	2026-11-17_1845	-76720	31720	SYSTEM	LIB_USERS	users-title	toolshed	3	12	0.61	gold		users-title	2	245	22:33	TITLES_TO_MOVE, NEXT: the ten hand-made titles moved to Users.TitleStack
+building	2026-11-17_1845	-79760	33880	ENGINES	xt3D_Raylib_Livecode_Bridge	master	tower	3	13	0.91	green		master	2	441	02:14	make_vibe_xt3d.py appends LIB_ig3d's contract_calls after the overrides (same replace r...
+plot	2026-11-18_0730	2026-11-18	0	-55240	27520	-44920	38080	-50080	32800	132	42	27	43	2026-11-18 07:30	2026-11-18 22:33
+block	2026-11-18_0730	LIB_BAT	TOOLS	-46880	32400	1
+block	2026-11-18_0730	LIB_BIT	BLOCKS	-52960	33520	2
+block	2026-11-18_0730	LIB_COMFY	TOOLS	-54480	31280	2
+block	2026-11-18_0730	LIB_DATA	BLOCKS	-51440	33520	1
+block	2026-11-18_0730	LIB_DEV	TOOLS	-52960	31280	3
+block	2026-11-18_0730	LIB_EDITOR	TOOLS	-51440	31280	3
+block	2026-11-18_0730	LIB_GAD	GAMES	-49920	34640	1
+block	2026-11-18_0730	LIB_GAMES	GAMES	-48400	34640	2
+block	2026-11-18_0730	LIB_GENERICA	BLOCKS	-49920	33520	1
+block	2026-11-18_0730	LIB_GUI	BLOCKS	-48400	33520	2
+block	2026-11-18_0730	LIB_LLMOUT	BLOCKS	-46880	33520	1
+block	2026-11-18_0730	LIB_MCP	TOOLS	-49920	31280	1
+block	2026-11-18_0730	LIB_MENU	BLOCKS	-54480	32400	4
+block	2026-11-18_0730	LIB_MOCAP	BLOCKS	-52960	32400	1
+block	2026-11-18_0730	LIB_PORTS	BLOCKS	-51440	32400	1
+block	2026-11-18_0730	LIB_PUBLIC	SYSTEM	-54480	30160	1
+block	2026-11-18_0730	LIB_RTS	GAMES	-46880	34640	1
+block	2026-11-18_0730	LIB_SCRIPTBLOCKS	BLOCKS	-49920	32400	1
+block	2026-11-18_0730	LIB_SPARK	TOOLS	-48400	31280	1
+block	2026-11-18_0730	LIB_SYSTEM	SYSTEM	-52960	30160	1
+block	2026-11-18_0730	LIB_TTRPG	GAMES	-54480	33520	1
+block	2026-11-18_0730	LIB_UNICODE	BLOCKS	-48400	32400	1
+block	2026-11-18_0730	LIB_USERS	SYSTEM	-51440	30160	2
+block	2026-11-18_0730	LIB_ig3d	TOOLS	-46880	31280	2
+block	2026-11-18_0730	Vibecode3D	ENGINES	-54480	34640	2
+block	2026-11-18_0730	xt3D_Raylib_Livecode_Bridge	ENGINES	-52960	34640	2
+block	2026-11-18_0730	xtalk_py	ENGINES	-51440	34640	1
+building	2026-11-18_0730	-46680	32600	TOOLS	LIB_BAT	main	factory	10	10	0.95	green		main	1	306	21:24	LIB_BAT: our batch files and utility scripts, each explained (owner, 18 Nov); audit.sh...
+building	2026-11-18_0730	-52760	33720	BLOCKS	LIB_BIT	main	library	2	6	0.93	green		main	1	13	21:07	fonts: the owner's Keep Thoughts BitFontMaker2 font (illustration characters for games)
+building	2026-11-18_0730	-52360	33720	BLOCKS	LIB_BIT	cellmap-v3-slope-tool	library	12	16	0.88	gold		cellmap-v3-slope-tool	3	1416	20:01	Heights: colour bands (green from 255, blue from 510) and From Floor / From Ceiling cel...
+building	2026-11-18_0730	-54280	31480	TOOLS	LIB_COMFY	comfy-remix	factory	18	20	0.97	gold		comfy-remix	4	4001	21:51	Player: Comfy Games, a stand-alone player for LIB_COMFY/games (owner, 18 Nov): the Vibe...
+building	2026-11-18_0730	-53880	31480	TOOLS	LIB_COMFY	main	factory	45	22	0.38	green		main	4	15243	09:12	PLAN_STANDALONE: the owner's direction (keep Comfy games apart, isolated genre system,...
+building	2026-11-18_0730	-51240	33720	BLOCKS	LIB_DATA	data-menus	library	3	7	0.66	gold		data-menus	1	28	15:10	A Menus kind: Menus/<game or app>/ holds menu item lists, Menus/<game or app>/Functions...
+building	2026-11-18_0730	-52760	31480	TOOLS	LIB_DEV	main	factory	13	37	0.97	green		main	14	527	21:51	Project Map: Comfy Games player done
+building	2026-11-18_0730	-52360	31480	TOOLS	LIB_DEV	editor-library-menu	factory	5	24	0.82	gold		editor-library-menu	7	732	18:42	Project Map: rebuilt map_data
+building	2026-11-18_0730	-51960	31480	TOOLS	LIB_DEV	on-git-or-not	factory	17	43	0.76	gold		on-git-or-not	16	1533	17:18	Board, tube and map data; game player LIB_INPUT hookup; WSL bug hunt note; ignore short...
+building	2026-11-18_0730	-51240	31480	TOOLS	LIB_EDITOR	editor-cards	factory	24	32	1.00	gold		editor-cards	10	3150	22:30	E14 Stacked maps: cards_lower's [stack] line lays cards_upper over it at base 120; Read...
+building	2026-11-18_0730	-50840	31480	TOOLS	LIB_EDITOR	heights-floor-ceiling	factory	2	5	0.88	gold		heights-floor-ceiling	1	5	20:01	E13 test: the cloud is at 265 hu now (green band); E04 roof comment
+building	2026-11-18_0730	-50440	31480	TOOLS	LIB_EDITOR	editor-library-menu	factory	2	17	0.83	gold		editor-library-menu	4	390	18:48	Menu titles pop their menu on mouseUp, not mouseDown (owner: the popup closed as soon a...
+building	2026-11-18_0730	-49720	34840	GAMES	LIB_GAD	gad-battles	arena	9	29	0.54	gold		gad-battles	9	1955	12:45	GAD battles: a Base sent onto your own unit/squad takes that spot (or the X it stands o...
+building	2026-11-18_0730	-48200	34840	GAMES	LIB_GAMES	main	arena	25	25	0.76	green		main	5	29822	17:20	Test leftovers out of git: ZZ_ animations, _tmp_ stacks
+building	2026-11-18_0730	-47800	34840	GAMES	LIB_GAMES	rename-day-last4	arena	5	16	0.76	gold		rename-day-last4	3	1183	17:18	Keep ComfyPong2/3 in poor_quality; ZZ_InspectorTest animations
+building	2026-11-18_0730	-49720	33720	BLOCKS	LIB_GENERICA	main	library	16	14	0.95	green		main	2	969	21:25	Data/Example: Scott Rossi's nine ball (physics by Jim Hurley): 10 object scripts, and i...
+building	2026-11-18_0730	-48200	33720	BLOCKS	LIB_GUI	main	library	1	3	0.95	green		main	1	1	21:23	PLAN: the Builder draws from the centre too (Scott Rossi's Epicenterizer, in the corpus)
+building	2026-11-18_0730	-47800	33720	BLOCKS	LIB_GUI	gui-step1	library	5	10	0.47	gold		gui-step1	1	261	11:13	LIB_GUI: popup kind (right-click menus)
+building	2026-11-18_0730	-46680	31480	TOOLS	LIB_ig3d	data-menus	factory	1	3	0.66	gold		data-menus	1	1	15:10	DATA_FOLDER.md: the Menus kind (Menus/<game or app>/ + Functions/), LIB_DATA branch dat...
+building	2026-11-18_0730	-46280	31480	TOOLS	LIB_ig3d	main	factory	4	8	0.30	green		main	1	54	07:30	Entity.SetColor pId, pColor (the owner: no textures, so colour is how a game marks thin...
+building	2026-11-18_0730	-46680	33720	BLOCKS	LIB_LLMOUT	main	library	1	4	0.76	green		main	1	3	17:18	Ignore Read/ (passing items, third-party copies)
+building	2026-11-18_0730	-49720	31480	TOOLS	LIB_MCP	main	factory	2	7	0.37	green		main	1	41	09:04	DevServer.Start looks before it listens (LIB_PORTS rule 2): when another process listen...
+building	2026-11-18_0730	-54280	32600	BLOCKS	LIB_MENU	editor-library-menu	library	5	14	0.83	gold		editor-library-menu	3	323	18:48	Menu titles pop their menu on mouseUp, not mouseDown (owner: the popup closed as soon a...
+building	2026-11-18_0730	-53880	32600	BLOCKS	LIB_MENU	main	library	1	7	0.76	green		main	2	8	17:24	NEXT: owner's note on Explore here (50+ scripts in one folder), for later
+building	2026-11-18_0730	-53480	32600	BLOCKS	LIB_MENU	menu-folders	library	5	10	0.75	gold		menu-folders	1	239	17:11	LIB_MENU step 0: menus per game or app
+building	2026-11-18_0730	-54280	33000	BLOCKS	LIB_MENU	menu-steps	library	1	6	0.51	gold		menu-steps	1	14	12:05	NEXT: owner's answers (menu folders per game/app with Functions callbacks; game popup m...
+building	2026-11-18_0730	-52760	32600	BLOCKS	LIB_MOCAP	main	library	3	7	0.93	green		main	1	33	21:07	LIB_MOCAP: Video_To_Mocap_Curious_Look_Around (owner's second MoCapAnything capture: lo...
+building	2026-11-18_0730	-51240	32600	BLOCKS	LIB_PORTS	main	library	8	15	0.37	green		main	3	607	09:06	The Ports window (Ports.oxtstack, script in livecode/ports_window.livecodescript): ever...
+building	2026-11-18_0730	-54280	30360	SYSTEM	LIB_PUBLIC	main	toolshed	4	12	0.90	green		main	3	89	20:23	Promote 14 approved games out of beta (owner's game notes, 18 Nov); vibeinstall promote...
+building	2026-11-18_0730	-46680	34840	GAMES	LIB_RTS	rts-demo-guard	arena	2	7	0.82	gold		rts-demo-guard	1	30	18:42	RTS_Demo: Demo.PX/PZ draw a bad value at 0 and write its caller to GAME_NOTES (owner's...
+building	2026-11-18_0730	-49720	32600	BLOCKS	LIB_SCRIPTBLOCKS	main	library	1	8	0.95	green		main	1	68	21:25	harvest_blocks: a second harvest keeps the other stacks' sections in a block file, and...
+building	2026-11-18_0730	-48200	31480	TOOLS	LIB_SPARK	main	factory	1	4	0.47	green		main	1	3	11:08	arcade REVIEW: owner's note (18 Nov): run these when there is free time outside applica...
+building	2026-11-18_0730	-52760	30360	SYSTEM	LIB_SYSTEM	main	toolshed	21	32	0.83	red	ISSUE0004,ISSUE0005,ISSUE0006,ISSUE0007	main	10	3729	18:59	ISSUES 0007: lc_editor_test rebuilds the real BitEditor stack
+building	2026-11-18_0730	-54280	33720	GAMES	LIB_TTRPG	main	arena	1	5	0.48	green		main	1	6	11:17	OPUS_BUILD step 9: nouns and roles go to LIB_LISTS, referenced by LIB_GENERICA (owner,...
+building	2026-11-18_0730	-48200	32600	BLOCKS	LIB_UNICODE	main	library	3	11	0.93	green		main	2	105	21:07	Clashes settled by the owner: gear = Tools menu, pencil = Editor; candidates for the iG...
+building	2026-11-18_0730	-51240	30360	SYSTEM	LIB_USERS	main	toolshed	2	9	0.46	green		main	2	34	11:02	Users.Title: a built (stand-alone) app gets no driver head, just its words (owner, 18 N...
+building	2026-11-18_0730	-50840	30360	SYSTEM	LIB_USERS	users-title	toolshed	3	9	0.44	gold		users-title	1	93	10:35	Owner's PLAN answers (18 Nov): titles say the role (FOR OWNER), never a name; Users.Tag...
+building	2026-11-18_0730	-54280	34840	ENGINES	Vibecode3D	culling-settings	tower	4	14	1.00	gold		culling-settings	2	1082	22:33	Hiding demo card: a tower, a wall and 34 other things, the camera circling; keys 0 1 2...
+building	2026-11-18_0730	-53880	34840	ENGINES	Vibecode3D	main	tower	1	4	0.76	green		main	1	3	17:18	Ignore the self-link Vibecode3D/Vibecode3D
+building	2026-11-18_0730	-52760	34840	ENGINES	xt3D_Raylib_Livecode_Bridge	culling-settings	tower	1	11	1.00	gold		culling-settings	1	547	22:33	Engine library made again from the Vibecode3D source with the hiding switch (gCullMode,...
+building	2026-11-18_0730	-52360	34840	ENGINES	xt3D_Raylib_Livecode_Bridge	master	tower	4	12	0.76	green		master	3	66	17:18	Ignore Python caches
+building	2026-11-18_0730	-51240	34840	ENGINES	xtalk_py	main	tower	21	14	0.95	green		main	1	3167	21:23	corpus: Scott Rossi's Epicenterizer (draw from centre, 2008) in reference/; corpus_sync...
+plot	2026-11-19_0310	2026-11-19	0	-17080	27520	-6760	38080	-11920	32800	15	7	7	18	2026-11-19 03:10	2026-11-19 05:34
+block	2026-11-19_0310	LIB_DEV	TOOLS	-11000	32600	1
+block	2026-11-19_0310	LIB_GAMES	GAMES	-11000	33320	1
+block	2026-11-19_0310	LIB_GLOBALS	BLOCKS	-14040	32600	1
+block	2026-11-19_0310	LIB_SYSTEM	SYSTEM	-14040	31880	1
+block	2026-11-19_0310	LIB_UNICODE	BLOCKS	-12520	32600	1
+block	2026-11-19_0310	Vibecode3D	ENGINES	-14040	33320	1
+block	2026-11-19_0310	xt3D_Raylib_Livecode_Bridge	ENGINES	-12520	33320	1
+building	2026-11-19_0310	-10800	32800	TOOLS	LIB_DEV	main	factory	4	10	1.00	green		main	3	18	05:34	Priority Tube NEXT: LIB_UNICODE library done
+building	2026-11-19_0310	-10800	33520	GAMES	LIB_GAMES	occlusion-culling	arena	2	15	0.97	gold		occlusion-culling	2	2857	05:27	uDead_CullTest: the hiding test kept as its own game (a reference); uDead itself stays...
+building	2026-11-19_0310	-13840	32800	BLOCKS	LIB_GLOBALS	main	library	1	4	0.77	green		main	1	4	04:47	PURPOSES: gCullMode and gCullDefault (Vibecode3D hiding switches)
+building	2026-11-19_0310	-13840	32080	SYSTEM	LIB_SYSTEM	main	toolshed	6	9	0.94	green		main	1	117	05:22	Issues: 0012 Settings menu in play (Hunter), parked for the Vibecode player day; 0008 0...
+building	2026-11-19_0310	-12320	32800	BLOCKS	LIB_UNICODE	main	library	6	10	1.00	green		main	1	349	05:33	lib_unicode.livecodescript: Unicode.Char/Meaning/Procedure/Build/Check from REGISTRY.ts...
+building	2026-11-19_0310	-13840	33520	ENGINES	Vibecode3D	culling-settings	tower	6	16	0.77	gold		culling-settings	3	1148	04:46	Hiding as an option: gCullDefault (the Settings choice, off unless picked) and the Cull...
+building	2026-11-19_0310	-12320	33520	ENGINES	xt3D_Raylib_Livecode_Bridge	culling-settings	tower	3	18	0.77	gold		culling-settings	4	807	04:47	Hiding as an option in the Game Player and xRay: engine library made again from Vibecod...
+plot	2026-11-19_0846	2026-11-19	1	-5160	27520	5160	38080	0	32800	82	29	15	50	2026-11-19 08:46	2026-11-19 23:42
+block	2026-11-19_0846	LIB_BAT	TOOLS	-2880	31440	1
+block	2026-11-19_0846	LIB_BIT	BLOCKS	-2880	32960	1
+block	2026-11-19_0846	LIB_COMFY	TOOLS	-1360	31440	2
+block	2026-11-19_0846	LIB_DEV	TOOLS	160	31440	3
+block	2026-11-19_0846	LIB_EDITOR	TOOLS	1680	31440	1
+block	2026-11-19_0846	LIB_GAMES	GAMES	-1360	34480	7
+block	2026-11-19_0846	LIB_HOWTO	GAMES	160	34480	2
+block	2026-11-19_0846	LIB_MENU	BLOCKS	-1360	32960	1
+block	2026-11-19_0846	LIB_MOCAP	BLOCKS	160	32960	1
+block	2026-11-19_0846	LIB_PUBLIC	SYSTEM	-1360	29920	2
+block	2026-11-19_0846	LIB_SPARK	TOOLS	-2880	29920	2
+block	2026-11-19_0846	LIB_SYSTEM	SYSTEM	160	29920	1
+block	2026-11-19_0846	LIB_TTRPG	GAMES	1680	34480	1
+block	2026-11-19_0846	LIB_UNICODE	BLOCKS	1680	32960	2
+block	2026-11-19_0846	xt3D_Raylib_Livecode_Bridge	ENGINES	-2880	34480	2
+building	2026-11-19_0846	-2680	31640	TOOLS	LIB_BAT	main	factory	3	7	0.77	green		main	1	43	18:42	desk_shortcut.sh + save_session_log.sh (shortcuts to try, session logs for the owner)
+building	2026-11-19_0846	-2680	33160	BLOCKS	LIB_BIT	cellmap-v3-slope-tool	library	8	21	0.71	gold		cellmap-v3-slope-tool	5	1738	17:30	BitEditor: Slope gets its own tab (compass, Ramp, Join), 3D preview hiding
+building	2026-11-19_0846	-1160	31640	TOOLS	LIB_COMFY	comfy-photon-ball	factory	12	14	1.00	gold		comfy-photon-ball	2	1443	23:40	Photon dangerous: title PHOTON BALL DANGEROUS; NOTES (what the nodes do, checks, hooks,...
+building	2026-11-19_0846	-760	31640	TOOLS	LIB_COMFY	comfy-games-app	factory	18	18	0.98	gold		comfy-games-app	4	1313	23:21	NOTES: the cmd quote trap is handled, not yet seen
+building	2026-11-19_0846	360	31640	TOOLS	LIB_DEV	project-map-open-in	factory	2	10	0.97	gold		project-map-open-in	2	59	23:09	Project Map stack reloaded with the Open in script
+building	2026-11-19_0846	760	31640	TOOLS	LIB_DEV	main	factory	6	50	0.96	green	n-9e136064,n-9e665fa2,n-cde3c9de	main	20	1082	22:51	Photon Ball plan; NEXT.md start-here after the clear
+building	2026-11-19_0846	1160	31640	TOOLS	LIB_DEV	howto-player	factory	1	6	0.58	gold		howto-player	1	17	14:38	Game Player: Player.Halt ends the game but keeps the window, with a message (for the LI...
+building	2026-11-19_0846	1880	31640	TOOLS	LIB_EDITOR	cards-heights	factory	3	6	0.30	gold		cards-heights	1	19	08:47	Cards on the heights format: the yard's doors are From Ceiling under top 101 (no green)...
+building	2026-11-19_0846	-1160	34680	GAMES	LIB_GAMES	photon-ball	arena	5	18	0.99	gold		photon-ball	3	3285	23:27	Photon Ball: hooks for ComfyUI's dangerous mode: kMatchRules / kMatchOffMS / kMatchOnMS...
+building	2026-11-19_0846	-760	34680	GAMES	LIB_GAMES	bank-shot-bounce	arena	3	12	0.82	gold		bank-shot-bounce	1	1049	19:52	Bank Shot Bounce: the owner's billiards idea, Spark's concept, Jim Hurley's table physics
+building	2026-11-19_0846	-360	34680	GAMES	LIB_GAMES	nine-ball	arena	3	12	0.81	gold		nine-ball	1	817	19:42	Nine Ball: Scott Rossi's nine ball with Jim Hurley's table physics, for Vibecode3D and...
+building	2026-11-19_0846	-1160	35080	GAMES	LIB_GAMES	thrmnlra-redesign	arena	16	13	0.80	gold		thrmnlra-redesign	1	2001	19:29	Thrmnlra redesign from the owner's notes of 13 Nov: the LAUNCH trap on the Map (Sarge:...
+building	2026-11-19_0846	-760	35080	GAMES	LIB_GAMES	notes-16nov	arena	3	11	0.79	gold		notes-16nov	1	385	19:09	Owner's game notes of 16 Nov: GridSprint, InterceptorRun, DeadDays
+building	2026-11-19_0846	-360	35080	GAMES	LIB_GAMES	deaddays-lloyd-take	arena	2	10	0.78	gold		deaddays-lloyd-take	1	315	18:58	DeadDays: Harold Lloyd's climb, hang and recover at the temple step. The altar now stan...
+building	2026-11-19_0846	-1160	35480	GAMES	LIB_GAMES	vector-toss-stamina	arena	4	11	0.77	gold		vector-toss-stamina	1	463	18:49	Vector Toss: stamina rules of 17 Nov (HANG TIME). Shared PROMPT & GLAZE stamina store P...
+building	2026-11-19_0846	360	34680	GAMES	LIB_HOWTO	main	arena	2	4	0.58	green		main	1	2	14:44	HOWTO.oxtstack: the stable HOWTO stack (owner watched it being made, 19 Nov); README sa...
+building	2026-11-19_0846	760	34680	GAMES	LIB_HOWTO	howto-stack	arena	193	38	0.58	gold		howto-stack	13	5325	14:38	HOWTO stack: picking a step or Stop ends the games but keeps both windows where they ar...
+building	2026-11-19_0846	-1160	33160	BLOCKS	LIB_MENU	menu-open-in	library	11	14	0.97	gold		menu-open-in	2	860	23:09	Open in joins the ending of every menu about a file (owner: yes); paths any way round;...
+building	2026-11-19_0846	360	33160	BLOCKS	LIB_MOCAP	deaddays-lloyd-take	library	4	12	0.78	gold		deaddays-lloyd-take	1	952	18:57	Harold Lloyd take: keep the stick clip (Vector Toss and DeadDays use it), notes on the...
+building	2026-11-19_0846	-1160	30120	SYSTEM	LIB_PUBLIC	comfy-games-app	toolshed	2	9	0.98	gold		comfy-games-app	1	115	23:20	vibeinstall: comfygames / comfyverify, the Comfy Games app on its own folder (kept apar...
+building	2026-11-19_0846	-760	30120	SYSTEM	LIB_PUBLIC	try-20nov-night	toolshed	2	6	0.98	gold		try-20nov-night	1	15	23:15	Photon Ball as a beta (LIB_GAMES branch photon-ball): BETA_BRANCHES lists a beta that l...
+building	2026-11-19_0846	-2680	30120	TOOLS	LIB_SPARK	bank-shot-bounce	factory	5	9	0.81	gold		bank-shot-bounce	1	104	19:45	Spark: Bank Shot Bounce concept and levels (owner's billiards idea)
+building	2026-11-19_0846	-2280	30120	TOOLS	LIB_SPARK	howto-steps	factory	4	12	0.36	gold		howto-steps	2	233	10:07	Spark howto: outline notes from topics 03-18 (catch game, Catch.State, help above the s...
+building	2026-11-19_0846	360	30120	SYSTEM	LIB_SYSTEM	main	toolshed	5	16	0.74	green	ISSUE0013,ISSUE0014	main	5	66	18:06	ISSUES 0014: pI is the constant pi (found porting the TTRPG world code)
+building	2026-11-19_0846	1880	34680	GAMES	LIB_TTRPG	ttrpg-world-code	arena	14	16	0.75	gold		ttrpg-world-code	2	4458	18:26	NEXT: owner tried the world; Raon NPC model parked with its plan
+building	2026-11-19_0846	1880	33160	BLOCKS	LIB_UNICODE	comfy-games-app	library	1	4	0.98	gold		comfy-games-app	1	2	23:20	Registry: ✦ ✧ rating stars (Comfy Games); ★ already means latest files to review
+building	2026-11-19_0846	2280	33160	BLOCKS	LIB_UNICODE	main	library	13	18	0.67	green		main	3	3402	16:36	Picker drops into the xt3d window (games bench, view-only): its raylib camera is the en...
+building	2026-11-19_0846	-2680	34680	ENGINES	xt3D_Raylib_Livecode_Bridge	e13-xt3d-bench	tower	4	9	0.77	gold		e13-xt3d-bench	1	173	18:51	Games bench: Editor button lists LIB_EDITOR's example cards and plays them (E13 Walk Th...
+building	2026-11-19_0846	-2280	34680	ENGINES	xt3D_Raylib_Livecode_Bridge	howto-xt3d	tower	1	13	0.57	gold		howto-xt3d	3	143	14:31	Games bench view-only: a normal window with a title bar (owner: floating game windows b...
+plot	2026-11-20_0413	2026-11-20	0	21080	27520	31400	38080	26240	32800	54	47	46	17	2026-11-20 04:13	2026-11-20 06:31
+block	2026-11-20_0413	LIB_ARRAY	BLOCKS	24120	34040	1
+block	2026-11-20_0413	LIB_BAT	TOOLS	27160	31880	1
+block	2026-11-20_0413	LIB_BIN	TOOLS	28680	31880	1
+block	2026-11-20_0413	LIB_BIT	BLOCKS	25640	34040	1
+block	2026-11-20_0413	LIB_BUILD	TOOLS	30200	31880	1
+block	2026-11-20_0413	LIB_BVH	BLOCKS	27160	34040	1
+block	2026-11-20_0413	LIB_COMFY	TOOLS	21080	31160	2
+block	2026-11-20_0413	LIB_DATA	BLOCKS	28680	34040	1
+block	2026-11-20_0413	LIB_DEV	TOOLS	22600	31160	1
+block	2026-11-20_0413	LIB_EDITOR	TOOLS	24120	31160	1
+block	2026-11-20_0413	LIB_GAD	GAMES	25640	34760	1
+block	2026-11-20_0413	LIB_GAMES	GAMES	27160	34760	1
+block	2026-11-20_0413	LIB_GENERICA	BLOCKS	30200	34040	1
+block	2026-11-20_0413	LIB_GLOBALS	BLOCKS	21080	33320	1
+block	2026-11-20_0413	LIB_GUI	BLOCKS	22600	33320	1
+block	2026-11-20_0413	LIB_HOWTO	GAMES	28680	34760	1
+block	2026-11-20_0413	LIB_INPUT	BLOCKS	24120	33320	1
+block	2026-11-20_0413	LIB_LISTS	BLOCKS	25640	33320	1
+block	2026-11-20_0413	LIB_LLMIN	BLOCKS	27160	33320	1
+block	2026-11-20_0413	LIB_LLMOUT	BLOCKS	28680	33320	1
+block	2026-11-20_0413	LIB_MAP	BLOCKS	30200	33320	1
+block	2026-11-20_0413	LIB_MCP	TOOLS	25640	31160	1
+block	2026-11-20_0413	LIB_MENU	BLOCKS	21080	32600	1
+block	2026-11-20_0413	LIB_MOCAP	BLOCKS	22600	32600	1
+block	2026-11-20_0413	LIB_PORTS	BLOCKS	24120	32600	1
+block	2026-11-20_0413	LIB_PUBLIC	SYSTEM	22600	30440	1
+block	2026-11-20_0413	LIB_RAYGUI	BLOCKS	25640	32600	1
+block	2026-11-20_0413	LIB_RTS	GAMES	30200	34760	1
+block	2026-11-20_0413	LIB_SCRIPTBLOCKS	BLOCKS	27160	32600	1
+block	2026-11-20_0413	LIB_SFX	BLOCKS	28680	32600	1
+block	2026-11-20_0413	LIB_SPARK	TOOLS	27160	31160	1
+block	2026-11-20_0413	LIB_SYSTEM	SYSTEM	24120	30440	1
+block	2026-11-20_0413	LIB_TEST	TOOLS	28680	31160	1
+block	2026-11-20_0413	LIB_THEME	BLOCKS	30200	32600	1
+block	2026-11-20_0413	LIB_TOOLBAR	BLOCKS	21080	31880	1
+block	2026-11-20_0413	LIB_TRACE	BLOCKS	22600	31880	1
+block	2026-11-20_0413	LIB_TTRPG	GAMES	21080	34040	1
+block	2026-11-20_0413	LIB_UNICODE	BLOCKS	24120	31880	1
+block	2026-11-20_0413	LIB_UPBGE	TOOLS	30200	31160	1
+block	2026-11-20_0413	LIB_USERS	SYSTEM	25640	30440	1
+block	2026-11-20_0413	LIB_XTJSON	BLOCKS	25640	31880	1
+block	2026-11-20_0413	LIB_ig3d	TOOLS	21080	30440	1
+block	2026-11-20_0413	PROMPT_GLAZE	GAMES	22600	34040	1
+block	2026-11-20_0413	Vibecode3D	ENGINES	21080	34760	1
+block	2026-11-20_0413	xt3D_Raylib_Livecode_Bridge	ENGINES	22600	34760	1
+block	2026-11-20_0413	xtalk_py	ENGINES	24120	34760	1
+building	2026-11-20_0413	24320	34240	BLOCKS	LIB_ARRAY	main	library	3	10	1.00	green		main	2	58	06:31	Get everything: get_everything.sh (all OXTBox projects in one folder, run again to upda...
+building	2026-11-20_0413	27360	32080	TOOLS	LIB_BAT	main	factory	4	14	1.00	green		main	4	89	06:31	get_everything.bat: every OXTBox project in one folder (Windows twin of LIB_ARRAY/get_e...
+building	2026-11-20_0413	28880	32080	TOOLS	LIB_BIN	main	factory	3	11	0.43	green		main	1	680	04:38	Licence for the GitHub upload (owner, 20 Nov)
+building	2026-11-20_0413	25840	34240	BLOCKS	LIB_BIT	main	library	5	13	0.43	green		main	2	681	04:38	Licence for the GitHub upload (owner, 20 Nov)
+building	2026-11-20_0413	30400	32080	TOOLS	LIB_BUILD	main	factory	2	11	0.43	green		main	1	679	04:38	Licence for the GitHub upload (owner, 20 Nov)
+building	2026-11-20_0413	27360	34240	BLOCKS	LIB_BVH	main	library	2	7	0.43	green		main	1	26	04:38	Licence for the GitHub upload (owner, 20 Nov)
+building	2026-11-20_0413	21280	31360	TOOLS	LIB_COMFY	main	factory	3	13	0.43	green		main	2	681	04:38	Licence for the GitHub upload (owner, 20 Nov)
+building	2026-11-20_0413	21680	31360	TOOLS	LIB_COMFY	comfy-photon-ball	factory	20	17	0.30	gold		comfy-photon-ball	1	31535	04:13	Comfy games built during the 20 Nov night tests (Photon seeds 11-13 and others) with th...
+building	2026-11-20_0413	28880	34240	BLOCKS	LIB_DATA	main	library	2	11	0.43	green		main	1	681	04:38	Licence for the GitHub upload (owner, 20 Nov)
+building	2026-11-20_0413	22800	31360	TOOLS	LIB_DEV	main	factory	5	14	0.43	green		main	2	1063	04:38	Licence for the GitHub upload (owner, 20 Nov)
+building	2026-11-20_0413	24320	31360	TOOLS	LIB_EDITOR	main	factory	2	11	0.43	green		main	1	681	04:38	Licence for the GitHub upload (owner, 20 Nov)
+building	2026-11-20_0413	25840	34960	GAMES	LIB_GAD	main	arena	2	11	0.43	green		main	1	679	04:38	Licence for the GitHub upload (owner, 20 Nov)
+building	2026-11-20_0413	27360	34960	GAMES	LIB_GAMES	main	arena	2	11	0.43	green		main	1	681	04:38	Licence for the GitHub upload (owner, 20 Nov)
+building	2026-11-20_0413	30400	34240	BLOCKS	LIB_GENERICA	main	library	2	11	0.43	green		main	1	681	04:38	Licence for the GitHub upload (owner, 20 Nov)
+building	2026-11-20_0413	21280	33520	BLOCKS	LIB_GLOBALS	main	library	2	7	0.43	green		main	1	26	04:38	Licence for the GitHub upload (owner, 20 Nov)
+building	2026-11-20_0413	22800	33520	BLOCKS	LIB_GUI	main	library	2	11	0.43	green		main	1	679	04:38	Licence for the GitHub upload (owner, 20 Nov)
+building	2026-11-20_0413	28880	34960	GAMES	LIB_HOWTO	main	arena	2	11	0.43	green		main	1	681	04:38	Licence for the GitHub upload (owner, 20 Nov)
+building	2026-11-20_0413	21280	30640	TOOLS	LIB_ig3d	main	factory	2	11	0.43	green		main	1	681	04:38	Licence for the GitHub upload (owner, 20 Nov)
+building	2026-11-20_0413	24320	33520	BLOCKS	LIB_INPUT	main	library	2	11	0.43	green		main	1	679	04:38	Licence for the GitHub upload (owner, 20 Nov)
+building	2026-11-20_0413	25840	33520	BLOCKS	LIB_LISTS	main	library	2	7	0.43	green		main	1	26	04:38	Licence for the GitHub upload (owner, 20 Nov)
+building	2026-11-20_0413	27360	33520	BLOCKS	LIB_LLMIN	main	library	3	11	0.43	green		main	1	680	04:38	Licence for the GitHub upload (owner, 20 Nov)
+building	2026-11-20_0413	28880	33520	BLOCKS	LIB_LLMOUT	main	library	3	7	0.43	green		main	1	27	04:38	Licence for the GitHub upload (owner, 20 Nov)
+building	2026-11-20_0413	30400	33520	BLOCKS	LIB_MAP	main	library	2	11	0.43	green		main	1	681	04:38	Licence for the GitHub upload (owner, 20 Nov)
+building	2026-11-20_0413	25840	31360	TOOLS	LIB_MCP	main	factory	2	11	0.43	green		main	1	681	04:38	Licence for the GitHub upload (owner, 20 Nov)
+building	2026-11-20_0413	21280	32800	BLOCKS	LIB_MENU	main	library	2	11	0.43	green		main	1	679	04:38	Licence for the GitHub upload (owner, 20 Nov)
+building	2026-11-20_0413	22800	32800	BLOCKS	LIB_MOCAP	main	library	2	11	0.43	green		main	1	681	04:38	Licence for the GitHub upload (owner, 20 Nov)
+building	2026-11-20_0413	24320	32800	BLOCKS	LIB_PORTS	main	library	2	11	0.43	green		main	1	681	04:38	Licence for the GitHub upload (owner, 20 Nov)
+building	2026-11-20_0413	22800	30640	SYSTEM	LIB_PUBLIC	main	toolshed	2	11	0.43	green		main	1	681	04:38	Licence for the GitHub upload (owner, 20 Nov)
+building	2026-11-20_0413	25840	32800	BLOCKS	LIB_RAYGUI	main	library	2	7	0.43	green		main	1	26	04:38	Licence for the GitHub upload (owner, 20 Nov)
+building	2026-11-20_0413	30400	34960	GAMES	LIB_RTS	main	arena	2	11	0.43	green		main	1	679	04:38	Licence for the GitHub upload (owner, 20 Nov)
+building	2026-11-20_0413	27360	32800	BLOCKS	LIB_SCRIPTBLOCKS	main	library	2	11	0.43	green		main	1	681	04:38	Licence for the GitHub upload (owner, 20 Nov)
+building	2026-11-20_0413	28880	32800	BLOCKS	LIB_SFX	main	library	2	11	0.43	green		main	1	679	04:38	Licence for the GitHub upload (owner, 20 Nov)
+building	2026-11-20_0413	27360	31360	TOOLS	LIB_SPARK	main	factory	2	11	0.43	green		main	1	681	04:38	Licence for the GitHub upload (owner, 20 Nov)
+building	2026-11-20_0413	24320	30640	SYSTEM	LIB_SYSTEM	main	toolshed	2	11	0.43	green		main	1	681	04:38	Licence for the GitHub upload (owner, 20 Nov)
+building	2026-11-20_0413	28880	31360	TOOLS	LIB_TEST	main	factory	2	11	0.43	green		main	1	679	04:38	Licence for the GitHub upload (owner, 20 Nov)
+building	2026-11-20_0413	30400	32800	BLOCKS	LIB_THEME	main	library	2	11	0.43	green		main	1	679	04:38	Licence for the GitHub upload (owner, 20 Nov)
+building	2026-11-20_0413	21280	32080	BLOCKS	LIB_TOOLBAR	main	library	2	7	0.43	green		main	1	26	04:38	Licence for the GitHub upload (owner, 20 Nov)
+building	2026-11-20_0413	22800	32080	BLOCKS	LIB_TRACE	main	library	2	11	0.43	green		main	1	681	04:38	Licence for the GitHub upload (owner, 20 Nov)
+building	2026-11-20_0413	21280	34240	GAMES	LIB_TTRPG	main	arena	2	11	0.43	green		main	1	681	04:38	Licence for the GitHub upload (owner, 20 Nov)
+building	2026-11-20_0413	24320	32080	BLOCKS	LIB_UNICODE	main	library	2	11	0.43	green		main	1	679	04:38	Licence for the GitHub upload (owner, 20 Nov)
+building	2026-11-20_0413	30400	31360	TOOLS	LIB_UPBGE	main	factory	2	7	0.43	green		main	1	26	04:38	Licence for the GitHub upload (owner, 20 Nov)
+building	2026-11-20_0413	25840	30640	SYSTEM	LIB_USERS	main	toolshed	2	11	0.43	green		main	1	679	04:38	Licence for the GitHub upload (owner, 20 Nov)
+building	2026-11-20_0413	25840	32080	BLOCKS	LIB_XTJSON	main	library	2	11	0.43	green		main	1	681	04:38	Licence for the GitHub upload (owner, 20 Nov)
+building	2026-11-20_0413	22800	34240	GAMES	PROMPT_GLAZE	main	arena	2	7	0.43	green		main	1	26	04:38	Licence for the GitHub upload (owner, 20 Nov)
+building	2026-11-20_0413	21280	34960	ENGINES	Vibecode3D	main	tower	2	11	0.43	green		main	1	679	04:38	Licence for the GitHub upload (owner, 20 Nov)
+building	2026-11-20_0413	22800	34960	ENGINES	xt3D_Raylib_Livecode_Bridge	master	tower	2	11	0.43	green		master	1	681	04:38	Licence for the GitHub upload (owner, 20 Nov)
+building	2026-11-20_0413	24320	34960	ENGINES	xtalk_py	main	tower	2	11	0.43	green		main	1	681	04:38	Licence for the GitHub upload (owner, 20 Nov)
+plot	2026-11-20_1843	2026-11-20	1	33000	27520	43320	38080	38160	32800	9	8	8	13	2026-11-20 18:43	2026-11-20 18:49
+block	2026-11-20_1843	LIB_ARRAY	BLOCKS	39080	33320	1
+block	2026-11-20_1843	LIB_BIT	BLOCKS	36040	32600	1
+block	2026-11-20_1843	LIB_DEV	TOOLS	36040	31880	1
+block	2026-11-20_1843	LIB_GAMES	GAMES	37560	33320	1
+block	2026-11-20_1843	LIB_GLOBALS	BLOCKS	37560	32600	1
+block	2026-11-20_1843	LIB_LISTS	BLOCKS	39080	32600	1
+block	2026-11-20_1843	LIB_USERS	SYSTEM	37560	31880	1
+block	2026-11-20_1843	Vibecode3D	ENGINES	36040	33320	1
+building	2026-11-20_1843	39280	33520	BLOCKS	LIB_ARRAY	main	library	5	13	0.37	green		main	2	552	18:49	Owner's clean-up and edits of 20 Nov
+building	2026-11-20_1843	36240	32800	BLOCKS	LIB_BIT	main	library	1	2	0.37	green		main	1	0	18:49	Owner's clean-up and edits of 20 Nov
+building	2026-11-20_1843	36240	32080	TOOLS	LIB_DEV	main	factory	1	4	0.37	green		main	1	3	18:49	Owner's clean-up and edits of 20 Nov
+building	2026-11-20_1843	37760	33520	GAMES	LIB_GAMES	main	arena	2	12	0.37	green		main	1	1020	18:49	Owner's clean-up and edits of 20 Nov
+building	2026-11-20_1843	37760	32800	BLOCKS	LIB_GLOBALS	main	library	1	4	0.37	green		main	1	2	18:49	Owner's clean-up and edits of 20 Nov
+building	2026-11-20_1843	39280	32800	BLOCKS	LIB_LISTS	main	library	1	3	0.37	green		main	1	1	18:49	Owner's clean-up and edits of 20 Nov
+building	2026-11-20_1843	37760	32080	SYSTEM	LIB_USERS	main	toolshed	1	4	0.37	green		main	1	2	18:49	Owner's clean-up and edits of 20 Nov
+building	2026-11-20_1843	36240	33520	ENGINES	Vibecode3D	main	tower	1	2	0.37	green		main	1	0	18:49	Owner's clean-up and edits of 20 Nov
+plot	2026-11-20_2225	2026-11-20	2	44920	27520	55240	38080	50080	32800	2	2	1	13	2026-11-20 22:25	2026-11-20 22:25
+block	2026-11-20_2225	LIB_CITY	BLOCKS	49480	32600	2
+building	2026-11-20_2225	49680	32800	BLOCKS	LIB_CITY	main	library	3	12	0.30	green		main	1	747	22:25	LIB_CITY: README, licence, ignore file
+building	2026-11-20_2225	50080	32800	BLOCKS	LIB_CITY	city-editor	library	6	13	0.30	gold		city-editor	1	2837	22:25	LIB_CITY: city library, City Editor card, tests, a sample city
+plot	2026-11-21_1144	2026-11-21	0	59240	27520	69560	38080	64400	32800	7	2	2	26	2026-11-21 11:44	2026-11-21 16:54
+block	2026-11-21_1144	LIB_SYSTEM	SYSTEM	64560	32600	1
+block	2026-11-21_1144	xtalk_py	ENGINES	63040	32600	1
+building	2026-11-21_1144	64760	32800	SYSTEM	LIB_SYSTEM	main	toolshed	1	5	1.00	green		main	1	5	16:54	STATUS: 21 Nov update (all merged, owner notes answered)
+building	2026-11-21_1144	63240	32800	ENGINES	xtalk_py	census-by-origin	tower	24	26	0.59	gold		census-by-origin	6	17022	13:55	xtalk: separate libraries (engine | game+wrapper) in golden/test, asin/acos; game cases...
+plot	2026-11-21_2008	2026-11-21	1	71160	27520	81480	38080	76320	32800	15	11	9	17	2026-11-21 20:08	2026-11-21 23:22
+block	2026-11-21_2008	LIB_BIT	BLOCKS	77240	33320	1
+block	2026-11-21_2008	LIB_DEV	TOOLS	75720	32600	1
+block	2026-11-21_2008	LIB_EDITOR	TOOLS	77240	32600	1
+block	2026-11-21_2008	LIB_GAMES	GAMES	75720	33320	1
+block	2026-11-21_2008	LIB_LLMOUT	BLOCKS	74200	32600	3
+block	2026-11-21_2008	LIB_MCP	TOOLS	74200	31880	1
+block	2026-11-21_2008	LIB_PUBLIC	SYSTEM	77240	31880	1
+block	2026-11-21_2008	LIB_ig3d	TOOLS	75720	31880	1
+block	2026-11-21_2008	xtalk_py	ENGINES	74200	33320	1
+building	2026-11-21_2008	77440	33520	BLOCKS	LIB_BIT	lean-style	library	9	13	1.00	gold		lean-style	2	530	23:22	BitEditor.livecode rebuilt (9.6.3) with Scene > Lean Style
+building	2026-11-21_2008	75920	32800	TOOLS	LIB_DEV	dotmaze-perf	factory	1	5	0.89	gold		dotmaze-perf	1	6	22:51	Game Player: the time a frame takes comes off the 33 ms wait instead of on top (DotMaze...
+building	2026-11-21_2008	77440	32800	TOOLS	LIB_EDITOR	lean-style	factory	1	6	1.00	gold		lean-style	1	20	23:22	E13 Walk The Map: L = Lean style on / off; a map saved lean starts lean
+building	2026-11-21_2008	75920	33520	GAMES	LIB_GAMES	dotmaze-perf	arena	8	17	0.94	gold		dotmaze-perf	3	1553	23:06	DotMazeLean: the lean DotMaze as its own game (30 fps), map saved as text; DotMaze is t...
+building	2026-11-21_2008	75920	32080	TOOLS	LIB_ig3d	lean-style	factory	1	3	1.00	gold		lean-style	1	1	23:22	Contract libraries: Lean. (LIB_BIT/livecode/lib_lean.livecodescript)
+building	2026-11-21_2008	74400	32800	BLOCKS	LIB_LLMOUT	sonnet-handoff	library	2	9	0.74	gold		sonnet-handoff	1	131	22:11	Sonnet: handoff notes (DotMaze plan, markerPoints findings), markerpoints test
+building	2026-11-21_2008	74800	32800	BLOCKS	LIB_LLMOUT	sonnet-arcade-files	library	35	14	0.73	gold		sonnet-arcade-files	1	5786	22:07	Sonnet: track the code, cards, tests and ideas (folder re-includes its files)
+building	2026-11-21_2008	75200	32800	BLOCKS	LIB_LLMOUT	sonnet-arcade	library	2	8	0.73	gold		sonnet-arcade	1	84	22:07	Sonnet Arcade: ten lore game ideas, five playable Vibecode3D games, launcher, tests
+building	2026-11-21_2008	74400	32080	TOOLS	LIB_MCP	main	factory	7	10	0.83	green		main	2	88	22:36	Client finds standalone exe directly in standalone/
+building	2026-11-21_2008	77440	32080	SYSTEM	LIB_PUBLIC	main	toolshed	1	3	0.94	green		main	1	1	23:06	Catalog: DotMazeLean (the lean Dot Maze, 30 fps), installed on V:
+building	2026-11-21_2008	74400	33520	ENGINES	xtalk_py	census-by-origin	tower	2	7	0.30	gold		census-by-origin	1	30	20:08	Handoff 21 Nov and the measured one-game-library-per-session fact
+plot	2026-11-22_0804	2026-11-22	0	97400	27520	107720	38080	102560	32800	21	9	8	20	2026-11-22 08:04	2026-11-22 12:10
+block	2026-11-22_0804	LIB_BIT	BLOCKS	103480	33320	1
+block	2026-11-22_0804	LIB_DEV	TOOLS	100440	32600	1
+block	2026-11-22_0804	LIB_EDITOR	TOOLS	101960	32600	2
+block	2026-11-22_0804	LIB_MCP	TOOLS	103480	32600	1
+block	2026-11-22_0804	LIB_SYSTEM	SYSTEM	101960	31880	1
+block	2026-11-22_0804	LIB_ig3d	TOOLS	100440	31880	1
+block	2026-11-22_0804	xt3D_Raylib_Livecode_Bridge	ENGINES	100440	33320	1
+block	2026-11-22_0804	xtalk_py	ENGINES	101960	33320	1
+building	2026-11-22_0804	103680	33520	BLOCKS	LIB_BIT	lean-style	library	5	10	0.53	gold		lean-style	1	221	09:25	Lean style: cut the seams of roofs and blocks (Lean.Seams, Lean.MapSegments)
+building	2026-11-22_0804	100640	32800	TOOLS	LIB_DEV	main	factory	5	16	1.00	green		main	3	831	12:10	NEXT: handoff after the console merge (22 Nov reboot)
+building	2026-11-22_0804	102160	32800	TOOLS	LIB_EDITOR	console	factory	2	16	0.83	gold		console	3	1014	11:10	Console: the editor uses LIB_ig3d lib_console (same behaviour; lines run in the card vi...
+building	2026-11-22_0804	102560	32800	TOOLS	LIB_EDITOR	lean-style	factory	2	13	0.56	gold		lean-style	2	449	09:34	tests: engine stand-ins refreshed from LIB_GAMES (headless.sh copies them each run)
+building	2026-11-22_0804	100640	32080	TOOLS	LIB_ig3d	console	factory	1	13	0.98	gold		console	2	527	12:04	lib_console: a call not found says so (with the host's hint) instead of echoing its wor...
+building	2026-11-22_0804	103680	32800	TOOLS	LIB_MCP	main	factory	1	5	0.57	green		main	1	7	09:40	Client.standalone: start the copy fire-and-forget (cmd start never returned, held the c...
+building	2026-11-22_0804	102160	32080	SYSTEM	LIB_SYSTEM	main	toolshed	2	7	1.00	green	ISSUE0015	main	1	31	12:10	ISSUES 0015: games that use Tab vs the console's Tab (owner, 22 Nov)
+building	2026-11-22_0804	100640	33520	ENGINES	xt3D_Raylib_Livecode_Bridge	console	tower	2	11	0.98	gold		console	2	146	12:04	Games bench console: hint for engine calls with no game; Tab anywhere in the bench is t...
+building	2026-11-22_0804	102160	33520	ENGINES	xtalk_py	census-by-origin	tower	9	20	0.80	gold		census-by-origin	6	260	11:01	Face valid-segments case in lib_cases (golden answer pending), pending file removed, ha...
+plot	2026-11-22_1804	2026-11-22	1	109320	27520	119640	38080	114480	32800	46	19	13	28	2026-11-22 18:04	2026-11-22 23:05
+block	2026-11-22_1804	LIB_COMFY	TOOLS	111600	32240	1
+block	2026-11-22_1804	LIB_DEV	TOOLS	113120	32240	2
+block	2026-11-22_1804	LIB_EMITTERS	BLOCKS	111600	32960	2
+block	2026-11-22_1804	LIB_GAMES	GAMES	116160	33680	1
+block	2026-11-22_1804	LIB_LOADING_SCREEN	BLOCKS	113120	32960	1
+block	2026-11-22_1804	LIB_MCP	TOOLS	114640	32240	1
+block	2026-11-22_1804	LIB_POWERBAR	BLOCKS	114640	32960	2
+block	2026-11-22_1804	LIB_SYSTEM	SYSTEM	111600	31520	2
+block	2026-11-22_1804	LIB_UNICODE	BLOCKS	116160	32960	1
+block	2026-11-22_1804	LIB_ig3d	TOOLS	116160	32240	1
+block	2026-11-22_1804	Vibecode3D	ENGINES	111600	33680	1
+block	2026-11-22_1804	xt3D_Raylib_Livecode_Bridge	ENGINES	113120	33680	2
+block	2026-11-22_1804	xtalk_py	ENGINES	114640	33680	2
+building	2026-11-22_1804	111800	32440	TOOLS	LIB_COMFY	photon-ring	factory	5	8	0.53	gold		photon-ring	1	66	19:41	Photon Ball: landing ring per match (kMatchRing) on the Break Rules node: always / fade...
+building	2026-11-22_1804	113320	32440	TOOLS	LIB_DEV	main	factory	8	23	1.00	green	p1-10,p1-11,p1-38	main	7	406	23:05	Priority Tube: p1-10 and p1-11 done (loading screen built)
+building	2026-11-22_1804	113720	32440	TOOLS	LIB_DEV	console-player	factory	2	12	0.31	gold	ISSUE0015	console-player	2	246	18:06	NEXT.md: the LIB_DEV commit id
+building	2026-11-22_1804	111800	33160	BLOCKS	LIB_EMITTERS	emitters-1	library	28	28	0.59	gold	ISSUE0016	emitters-1	8	5477	20:08	NEXT and README: tonight's state (seen in OXT-Beyond; duel built)
+building	2026-11-22_1804	112200	33160	BLOCKS	LIB_EMITTERS	main	library	4	14	0.43	green		main	2	1263	18:59	Plan: owner's answers - sphere methods (3b), cost strip + cost table, matchups optional
+building	2026-11-22_1804	116360	33880	GAMES	LIB_GAMES	tab-to-c	arena	6	11	0.53	gold	ISSUE0015	tab-to-c	2	94	19:41	Photon Ball: landing ring is a per-match difficulty (kMatchRing, hand-made = always on)...
+building	2026-11-22_1804	116360	32440	TOOLS	LIB_ig3d	console-player	factory	1	7	0.30	gold	ISSUE0015	console-player	1	22	18:04	lib_console: Con.TabIsMine / Con.TabFromHost, the Tab guard for hosts (ISSUES 0015); th...
+building	2026-11-22_1804	113320	33160	BLOCKS	LIB_LOADING_SCREEN	main	library	5	12	1.00	green	p1-11	main	1	1315	23:04	LIB_LOADING_SCREEN: plan (owner's yes, 22 Nov) and lib_loading (p1-11)
+building	2026-11-22_1804	114840	32440	TOOLS	LIB_MCP	main	factory	1	3	0.34	green		main	1	1	18:21	client: LIBMCP_WAIT sets how long to wait for a copy to start (slow machine)
+building	2026-11-22_1804	114840	33160	BLOCKS	LIB_POWERBAR	powerbar-1	library	6	15	0.59	gold		powerbar-1	3	694	20:07	Two bars on one card: Refresh looks inside its own group (GLAZE's bar was drawing into...
+building	2026-11-22_1804	115240	33160	BLOCKS	LIB_POWERBAR	main	library	4	12	0.41	green		main	1	830	18:51	Plan: LIB_POWERBAR (from the owner's energy weapons note, 22 Nov)
+building	2026-11-22_1804	111800	31720	SYSTEM	LIB_SYSTEM	main	toolshed	7	19	0.95	green	ISSUE0015,ISSUE0016,ISSUE0017	main	6	140	22:45	ISSUES 0017: design of the held-keys guard
+building	2026-11-22_1804	112200	31720	SYSTEM	LIB_SYSTEM	console-player	toolshed	2	6	0.30	gold	ISSUE0015	console-player	1	19	18:04	ISSUES 0015: the Tab guard is in (Game Player + xt3d bench), the replacement key is sti...
+building	2026-11-22_1804	116360	33160	BLOCKS	LIB_UNICODE	emitter-glyphs	library	1	5	0.50	gold		emitter-glyphs	1	7	19:28	Registry: seven element glyphs for LIB_EMITTERS energy powers (planned)
+building	2026-11-22_1804	111800	33880	ENGINES	Vibecode3D	main	tower	2	4	0.45	green		main	2	0	19:09	Keep the old GUI build (15 Nov) as a keepsake under an OLD_ name; owner likes the recor...
+building	2026-11-22_1804	113320	33880	ENGINES	xt3D_Raylib_Livecode_Bridge	master	tower	1	8	1.00	green	p1-11	master	1	50	23:04	Loading screen in the xt3d bench (p1-11, LIB_LOADING_SCREEN)
+building	2026-11-22_1804	113720	33880	ENGINES	xt3D_Raylib_Livecode_Bridge	console-player	tower	2	6	0.30	gold	ISSUE0015	console-player	1	20	18:04	Games bench: Tab while a game plays is the game's (ISSUES 0015 guard, Con.TabIsMine); t...
+building	2026-11-22_1804	114840	33880	ENGINES	xtalk_py	interp-key-loops	tower	1	7	0.47	gold		interp-key-loops	2	10	19:16	Interpreter: put copies an array (LiveCode has no shared arrays); found by LIB_EMITTERS...
+building	2026-11-22_1804	115240	33880	ENGINES	xtalk_py	census-by-origin	tower	5	12	0.45	gold		census-by-origin	3	54	19:07	RandomGem case (T.RandomGemOK: picks are gem names), 335/335; GROUP_TIMEOUT follows LIB...
+plot	2026-11-23_0510	2026-11-23	0	-131560	800	-121240	11360	-126400	6080	18	11	8	21	2026-11-23 05:10	2026-11-23 07:31
+block	2026-11-23_0510	LIB_BAT	TOOLS	-127000	5880	1
+block	2026-11-23_0510	LIB_COMFY	TOOLS	-125480	5880	1
+block	2026-11-23_0510	LIB_DEV	TOOLS	-128520	5160	1
+block	2026-11-23_0510	LIB_GAMES	GAMES	-125480	6600	1
+block	2026-11-23_0510	LIB_LOADING_SCREEN	BLOCKS	-128520	5880	2
+block	2026-11-23_0510	LIB_TEST	TOOLS	-127000	5160	2
+block	2026-11-23_0510	Vibecode3D	ENGINES	-128520	6600	1
+block	2026-11-23_0510	xt3D_Raylib_Livecode_Bridge	ENGINES	-127000	6600	2
+building	2026-11-23_0510	-126800	6080	TOOLS	LIB_BAT	play-log	factory	2	8	1.00	gold	p1-08	play-log	1	65	07:31	tester_pack.bat: gathers play record + in-game notes on a tester's PC (p1-08)
+building	2026-11-23_0510	-125280	6080	TOOLS	LIB_COMFY	loading-rollout	factory	32	11	0.84	gold	p1-13	loading-rollout	1	454	06:58	Loading screen roll-out (p1-13): level changes go through LIB_LOADING_SCREEN when the h...
+building	2026-11-23_0510	-128320	5360	TOOLS	LIB_DEV	main	factory	2	21	1.00	green	p1-01,p1-08,p1-12,p1-13	main	7	116	07:31	Priority Tube: p1-08 play log on branches play-log; p1-08 done
+building	2026-11-23_0510	-125280	6800	GAMES	LIB_GAMES	loading-rollout	arena	39	11	0.84	gold	p1-13	loading-rollout	1	550	06:58	Loading screen roll-out (p1-13): level changes go through LIB_LOADING_SCREEN when the h...
+building	2026-11-23_0510	-128320	6080	BLOCKS	LIB_LOADING_SCREEN	loading-rollout	library	1	5	0.84	gold	p1-13	loading-rollout	1	9	06:58	Roll-out (p1-13): gLoadingBusy for the engine's Vibe.Step, the game's ShowHUD after the...
+building	2026-11-23_0510	-127920	6080	BLOCKS	LIB_LOADING_SCREEN	level-reveal	library	2	11	0.57	gold	p1-12	level-reveal	2	120	06:04	README: t69 check count
+building	2026-11-23_0510	-126800	5360	TOOLS	LIB_TEST	play-log	factory	2	10	1.00	gold	p1-08	play-log	1	242	07:31	play_report.py: play sessions from the play record + tester pack notes (p1-08)
+building	2026-11-23_0510	-126400	5360	TOOLS	LIB_TEST	game-scan	factory	4	12	0.32	gold	p1-01	game-scan	1	801	05:15	game_scan.py: one table of every game card script (p1-01, play test 0001)
+building	2026-11-23_0510	-128320	6800	ENGINES	Vibecode3D	level-reveal	tower	1	10	0.57	gold	p1-12	level-reveal	1	235	06:04	Scene.SetReveal (p1-12): only what lies within a ball around the player is drawn; lines...
+building	2026-11-23_0510	-126800	6800	ENGINES	xt3D_Raylib_Livecode_Bridge	loading-rollout	tower	2	5	0.84	gold		loading-rollout	1	6	06:58	Vibe.Step: no more game steps once the loading screen is up (gLoadingBusy); engine rege...
+building	2026-11-23_0510	-126400	6800	ENGINES	xt3D_Raylib_Livecode_Bridge	level-reveal	tower	2	10	0.57	gold		level-reveal	1	255	06:04	xRay Vibe.Frame: the level reveal object by object (left out, or faded by its share); e...
+plot	2026-11-23_1222	2026-11-23	1	-119640	800	-109320	11360	-114480	6080	103	39	16	66	2026-11-23 12:22	2026-11-24 00:01
+block	2026-11-23_1222	LIB_ARRAY	BLOCKS	-115840	6240	1
+block	2026-11-23_1222	LIB_AUDIO	BLOCKS	-114320	6240	2
+block	2026-11-23_1222	LIB_BAT	TOOLS	-114320	3520	1
+block	2026-11-23_1222	LIB_BIT	BLOCKS	-112800	6240	1
+block	2026-11-23_1222	LIB_COMFY	TOOLS	-112800	3520	1
+block	2026-11-23_1222	LIB_DEV	TOOLS	-117360	800	3
+block	2026-11-23_1222	LIB_EDITOR	TOOLS	-115840	800	2
+block	2026-11-23_1222	LIB_GAD	GAMES	-114320	8960	1
+block	2026-11-23_1222	LIB_GAMES	GAMES	-112800	8960	18
+block	2026-11-23_1222	LIB_PUBLIC	SYSTEM	-114320	800	3
+block	2026-11-23_1222	LIB_RAYCAST	BLOCKS	-117360	3520	1
+block	2026-11-23_1222	LIB_SFX	BLOCKS	-115840	3520	1
+block	2026-11-23_1222	LIB_SYSTEM	SYSTEM	-112800	800	1
+block	2026-11-23_1222	LIB_TTRPG	GAMES	-117360	6240	1
+block	2026-11-23_1222	Vibecode3D	ENGINES	-117360	8960	1
+block	2026-11-23_1222	xt3D_Raylib_Livecode_Bridge	ENGINES	-115840	8960	1
+building	2026-11-23_1222	-115640	6440	BLOCKS	LIB_ARRAY	main	library	1	6	0.97	green		main	2	4	23:32	get_everything: add LIB_AUDIO
+building	2026-11-23_1222	-114120	6440	BLOCKS	LIB_AUDIO	audio-window	library	4	13	1.00	gold		audio-window	2	465	00:01	HANDOFF: step 5 done, owner: works
+building	2026-11-23_1222	-113720	6440	BLOCKS	LIB_AUDIO	main	library	10	29	0.97	green		main	9	1687	23:32	HANDOFF: LIB_AUDIO on GitHub
+building	2026-11-23_1222	-114120	3720	TOOLS	LIB_BAT	main	factory	1	7	0.97	green		main	2	8	23:32	get_everything: add LIB_AUDIO
+building	2026-11-23_1222	-112600	6440	BLOCKS	LIB_BIT	main	library	4	7	0.35	green	n-15396035	main	1	40	13:16	Lean style: water=off leaves the water's diagonal marks out (n-15396035)
+building	2026-11-23_1222	-112600	3720	TOOLS	LIB_COMFY	squadbuggy-wreck-knob	factory	4	6	0.61	gold	p1-18	squadbuggy-wreck-knob	1	18	17:30	Squad Buggy remix: "wreck" knob on the Terrain node (kWreck, p1-18)
+building	2026-11-23_1222	-117160	1000	TOOLS	LIB_DEV	audio-window	factory	1	7	1.00	gold		audio-window	1	25	23:56	Game Player: ... > Sounds... pauses and opens the AUDIO window on the game (LIB_AUDIO s...
+building	2026-11-23_1222	-116760	1000	TOOLS	LIB_DEV	sound-kit	factory	3	12	0.95	gold	p1-09,ISSUE0013	sound-kit	3	78	23:07	Tube NEXT: AUDIO live run heard
+building	2026-11-23_1222	-116360	1000	TOOLS	LIB_DEV	main	factory	11	66	0.74	green	n-d241ef1c,p1-05,p1-06,p1-14,p1-18,p1-22,p1-24,p1-25,p1-28,p1-29,p1-33,ISSUE0020	main	28	998	19:38	Tube items: p1-33 gone (done)
+building	2026-11-23_1222	-115640	1000	TOOLS	LIB_EDITOR	lean-cards	factory	7	9	0.44	gold	n-7ce789eb	lean-cards	1	139	14:44	Lean style in E05, E06, E08, E09, E11, E12: a map saved lean draws lean, as E13 does (n...
+building	2026-11-23_1222	-115240	1000	TOOLS	LIB_EDITOR	main	factory	1	5	0.35	green	n-15396035	main	1	5	13:16	Lean style: water=off leaves the water's diagonal marks out (n-15396035)
+building	2026-11-23_1222	-114120	9160	GAMES	LIB_GAD	main	arena	1	5	0.46	green	ISSUE0017	main	1	5	15:06	Genetic Anomaly: empty arrowKey so arrows never reach card navigation (ISSUES 0017)
+building	2026-11-23_1222	-112600	9160	GAMES	LIB_GAMES	main	arena	5	13	0.74	green	p1-06,ISSUE0020	main	4	26	19:37	Corridor Lab README: owner's first look, the jitter note
+building	2026-11-23_1222	-112200	9160	GAMES	LIB_GAMES	corridor-lab	arena	2	14	0.70	gold		corridor-lab	2	1185	19:05	Corridor Lab: HUD above the host's label, gun higher; real-window speed in README
+building	2026-11-23_1222	-111800	9160	GAMES	LIB_GAMES	squadbuggy-view	arena	1	12	0.67	gold	p1-18	squadbuggy-view	2	197	18:27	Squad Buggy: G / right button lobs a grenade to the ground under the reticle, ahead or...
+building	2026-11-23_1222	-112600	9560	GAMES	LIB_GAMES	bigball-rain	arena	1	12	0.65	gold	p1-15	bigball-rain	2	322	18:08	Big Ball of Vectors: the HAZARDS rain, not the agents (owner: agents on the board, harm...
+building	2026-11-23_1222	-112200	9560	GAMES	LIB_GAMES	coneprobe3d	arena	2	12	0.62	gold	p1-29	coneprobe3d	1	1239	17:37	Cone Probe 3D (p1-29): Probe vs Cone in third person with a LIB_POWERBAR bar
+building	2026-11-23_1222	-111800	9560	GAMES	LIB_GAMES	eagle-dive	arena	2	12	0.61	gold	p1-32	eagle-dive	1	863	17:35	Eagle Dive (p1-32): new game, an eagle over wire hills and lakes diving for fish
+building	2026-11-23_1222	-112600	9960	GAMES	LIB_GAMES	bouncerally-spin	arena	1	9	0.61	gold	p1-16	bouncerally-spin	1	117	17:34	Bounce Rally: cars never overlap, hit cars spin out one way and leave the screen (p1-16)
+building	2026-11-23_1222	-112200	9960	GAMES	LIB_GAMES	lantern-ladders	arena	2	12	0.61	gold	p1-31	lantern-ladders	1	730	17:32	Lantern and Ladders (p1-31): new game, climb a dark tower by ladders; torch trial
+building	2026-11-23_1222	-111800	9960	GAMES	LIB_GAMES	interceptor-heli	arena	1	10	0.61	gold	p1-21	interceptor-heli	1	191	17:27	Interceptor Run: helicopter flies straight down with a turret; cars on water sink (p1-21)
+building	2026-11-23_1222	-112600	10360	GAMES	LIB_GAMES	deepdive-prefs	arena	1	10	0.61	gold	p1-19	deepdive-prefs	1	220	17:27	Deep Dive: P = pause / preferences, sliders for most air and danger (p1-19)
+building	2026-11-23_1222	-112200	10360	GAMES	LIB_GAMES	probecone-pulse	arena	1	10	0.60	gold	p1-23	probecone-pulse	1	181	17:25	Probe vs Cone: energy pulse ring between shield cubes; no unreachable javelin (p1-23)
+building	2026-11-23_1222	-111800	10360	GAMES	LIB_GAMES	gridsprint-open	arena	1	9	0.60	gold	p1-20	gridsprint-open	1	151	17:25	Grid Sprint: wide open grid, little traffic, low hills (p1-20)
+building	2026-11-23_1222	-112600	10760	GAMES	LIB_GAMES	shaft-run	arena	1	7	0.60	gold	p1-24	shaft-run	1	40	17:25	Shaft Descent: Shift = run (1.7x speed, 2x air) - p1-24, play test 0001
+building	2026-11-23_1222	-112200	10760	GAMES	LIB_GAMES	stackdown-sway	arena	1	12	0.59	gold	p1-25	stackdown-sway	3	50	17:07	Stack Down sway: the well turns about its own middle (camera on an arc round it), 6 deg...
+building	2026-11-23_1222	-111800	10760	GAMES	LIB_GAMES	tabletop-grid	arena	1	9	0.57	gold	p1-14	tabletop-grid	1	114	16:53	Tabletop Racers: grid start on every table: pull up to the line, rivals pull up, 3 2 1...
+building	2026-11-23_1222	-112600	11160	GAMES	LIB_GAMES	meadow-marsh	arena	2	13	0.51	gold	p1-28	meadow-marsh	1	1949	15:57	Meadow Marsh, first playable: Dead Days' world on rolling hills, uDead's orders, mana a...
+building	2026-11-23_1222	-112200	11160	GAMES	LIB_GAMES	light-trail-fps	arena	1	9	0.51	gold	p1-22	light-trail-fps	1	106	15:54	Light Trail Arena: trails drawn as a few chunk objects, the open run as one line (p1-22)
+building	2026-11-23_1222	-111800	11160	GAMES	LIB_GAMES	dotmaze-lean-walls	arena	1	8	0.40	gold		dotmaze-lean-walls	1	79	14:06	DotMazeLean: walls by the shared Lean.Walls (lib_lean) instead of its own copy
+building	2026-11-23_1222	-114120	1000	SYSTEM	LIB_PUBLIC	main	toolshed	1	8	0.74	green		main	1	49	19:38	posts: community update, work since the first push (20-23 Nov)
+building	2026-11-23_1222	-113720	1000	SYSTEM	LIB_PUBLIC	library-numbers	toolshed	4	8	0.40	gold	p1-07,p1-26	library-numbers	2	18	14:00	Installer takes the Library from launcher/build/Vibecode3D Library (64-bit only, no Win...
+building	2026-11-23_1222	-113320	1000	SYSTEM	LIB_PUBLIC	dot-maze-name	toolshed	3	6	0.37	gold	p1-26	dot-maze-name	1	19	13:30	p1-26: the lean Dot Maze takes the name, the original is Dot Maze Original and listed last
+building	2026-11-23_1222	-117160	3720	BLOCKS	LIB_RAYCAST	main	library	5	16	0.74	green		main	3	1342	19:39	LICENSE (GPL-3.0) and Licence section
+building	2026-11-23_1222	-115640	3720	BLOCKS	LIB_SFX	sound-kit	library	54	10	0.77	gold	p1-09,ISSUE0013	sound-kit	1	281	20:08	Sound and music back in the games (p1-09, ISSUES 0013): engine finds sounds in the game...
+building	2026-11-23_1222	-112600	1000	SYSTEM	LIB_SYSTEM	main	toolshed	8	27	0.77	red	ISSUE0011,ISSUE0013,ISSUE0017,ISSUE0019,ISSUE0020	main	10	104	20:08	ISSUES 0013 fixed on branches sound-kit
+building	2026-11-23_1222	-117160	6440	GAMES	LIB_TTRPG	world-panel	arena	9	16	0.48	gold		world-panel	3	1043	15:21	NEXT: owner's Verbose note; Studio parked in a bottom-of-tube review bubble
+building	2026-11-23_1222	-117160	9160	ENGINES	Vibecode3D	sound-kit	tower	1	11	0.94	gold	p1-09,ISSUE0013	sound-kit	2	173	23:01	LIB_AUDIO step 4: Game Player opens the hidden AUDIO stack and chooses the game before...
+building	2026-11-23_1222	-115640	9160	ENGINES	xt3D_Raylib_Livecode_Bridge	sound-kit	tower	1	11	0.94	gold	p1-09,ISSUE0013	sound-kit	2	173	23:01	LIB_AUDIO step 4: Game Player opens the hidden AUDIO stack and chooses the game before...
+plot	2026-11-24_1741	2026-11-24	0	-93400	800	-83080	11360	-88240	6080	3	2	2	11	2026-11-24 17:41	2026-11-24 18:06
+block	2026-11-24_1741	LIB_AUDIO	BLOCKS	-88080	5880	1
+block	2026-11-24_1741	LIB_GAMES	GAMES	-89600	5880	1
+building	2026-11-24_1741	-87880	6080	BLOCKS	LIB_AUDIO	main	library	4	11	0.59	green		main	2	169	18:06	Step 3 (sounds in the games): brief, per-game list, t82 test; handoff
+building	2026-11-24_1741	-89400	6080	GAMES	LIB_GAMES	game-sounds	arena	55	11	0.59	gold		game-sounds	1	703	18:06	Sounds in 55 games: Sound.Play "<kit name>" at their events (LIB_AUDIO step 3)
+plot	2026-11-24_2118	2026-11-24	1	-81480	800	-71160	11360	-76320	6080	56	11	6	47	2026-11-24 21:18	2026-11-25 03:10
+block	2026-11-24_2118	LIB_AUDIO	BLOCKS	-76920	6240	3
+block	2026-11-24_2118	LIB_COMFY	TOOLS	-75400	6240	2
+block	2026-11-24_2118	LIB_DEV	TOOLS	-78440	5520	1
+block	2026-11-24_2118	LIB_PUBLIC	SYSTEM	-76920	5520	1
+block	2026-11-24_2118	LIB_SYSTEM	SYSTEM	-75400	5520	1
+block	2026-11-24_2118	xtalk_py	ENGINES	-78440	6240	3
+building	2026-11-24_2118	-76720	6440	BLOCKS	LIB_AUDIO	sound-editor	library	6	26	0.53	gold	a1-01,a1-02,a1-04	sound-editor	8	1027	23:12	HANDOFF: install complete
+building	2026-11-24_2118	-76320	6440	BLOCKS	LIB_AUDIO	comfy-audio	library	2	9	0.34	gold		comfy-audio	1	177	21:39	AUDIO: words follow a game's family and remix source; Save for the whole family; Refres...
+building	2026-11-24_2118	-75920	6440	BLOCKS	LIB_AUDIO	main	library	1	5	0.30	green		main	1	6	21:18	HANDOFF: game sounds merged; Comfy plan
+building	2026-11-24_2118	-75200	6440	TOOLS	LIB_COMFY	comfy-audio	factory	9	13	0.43	gold		comfy-audio	3	107	22:25	CG.Audio: installed copy seeds the player's Sounds folder from Player/Sounds once
+building	2026-11-24_2118	-74800	6440	TOOLS	LIB_COMFY	main	factory	1	7	0.30	green		main	1	43	21:18	AUDIO_HANDOFF: what Comfy games need for the AUDIO sound system (with the rebuild)
+building	2026-11-24_2118	-78240	5720	TOOLS	LIB_DEV	main	factory	5	29	1.00	green		main	11	98	03:10	Board: xtalk_py handoff 26 Nov
+building	2026-11-24_2118	-76720	5720	SYSTEM	LIB_PUBLIC	audio-install	toolshed	2	13	0.49	gold		audio-install	3	112	22:54	vibeinstall: Comfy build without the Windows x86-64 folder (OXT-Beyond, 64-bit only)
+building	2026-11-24_2118	-75200	5720	SYSTEM	LIB_SYSTEM	main	toolshed	2	5	0.64	green	ISSUE0022	main	1	10	00:10	ISSUES 0022: switch case fact was wrong (xtalk_py)
+building	2026-11-24_2118	-78240	6440	ENGINES	xtalk_py	main	tower	29	47	1.00	green		main	18	2423	03:10	Handoff for the morning of 26 Nov
+building	2026-11-24_2118	-77840	6440	ENGINES	xtalk_py	stack-runtime	tower	26	23	0.64	gold		stack-runtime	6	1882	00:10	Phase 2: writes sandboxed, window loop checked (hidden), any script error to the panel,...
+building	2026-11-24_2118	-77440	6440	ENGINES	xtalk_py	translator	tower	18	18	0.58	gold		translator	3	2994	23:38	Translator coverage: 14 LiveCode-answered cases (by ref, matchText, try/finally, loops,...
+plot	2026-11-25_1049	2026-11-25	0	-55240	800	-44920	11360	-50080	6080	86	9	4	63	2026-11-25 10:49	2026-11-25 23:20
+block	2026-11-25_1049	LIB_BAT	TOOLS	-51440	5120	1
+block	2026-11-25_1049	LIB_GAMES	GAMES	-49920	6240	1
+block	2026-11-25_1049	LIB_SYSTEM	SYSTEM	-49920	5120	1
+block	2026-11-25_1049	xtalk_py	ENGINES	-51440	6240	6
+building	2026-11-25_1049	-51240	5320	TOOLS	LIB_BAT	native-export	factory	2	5	1.00	gold		native-export	1	7	23:15	play_python_export.bat: play a game exported as a Python program (xtalk_py exports)
+building	2026-11-25_1049	-49720	6440	GAMES	LIB_GAMES	udead-blood-limit	arena	2	10	0.89	gold		udead-blood-limit	2	68	21:17	uDead: mouse look only while the right button is held (owner 25 Nov, for now); no lock...
+building	2026-11-25_1049	-49720	5320	SYSTEM	LIB_SYSTEM	main	toolshed	7	34	1.00	green	ISSUE0023,ISSUE0024,ISSUE0025,ISSUE0026,ISSUE0027	main	13	182	23:20	STATUS: native output step 4 (export) + where he plays it
+building	2026-11-25_1049	-51240	6440	ENGINES	xtalk_py	native-export	tower	7	14	1.00	gold		native-export	3	345	23:19	Export: re-export keeps what playing wrote (run_files, play.log); check says exactly wh...
+building	2026-11-25_1049	-50840	6440	ENGINES	xtalk_py	native-bench	tower	12	32	0.99	gold		native-bench	11	1443	23:08	test_native: per mode, how many ran native and how many went to the xTalk (too few nati...
+building	2026-11-25_1049	-50440	6440	ENGINES	xtalk_py	main	tower	27	63	0.93	green		main	26	2643	22:09	numpy approved for native handlers (owner, 25 Nov); HANDOFF_NATIVE: both branches merge...
+building	2026-11-25_1049	-51240	6840	ENGINES	xtalk_py	phase3-play-fixes	tower	13	35	0.93	gold		phase3-play-fixes	13	677	22:02	HANDOFF_NATIVE: native Python output, the plan in order (bench, referee, native handler...
+building	2026-11-25_1049	-50840	6840	ENGINES	xtalk_py	phase3-xt3d	tower	25	35	0.78	gold		phase3-xt3d	11	6078	19:28	Phase 3 handoff: the owner's first play - close box, Escape, mouse look, slowdown
+building	2026-11-25_1049	-50440	6840	ENGINES	xtalk_py	phase2-roundoff	tower	11	22	0.37	gold		phase2-roundoff	6	1251	12:00	Facts: a stack is found by name, not title (measured)
+plot	2026-11-26_0707	2026-11-26	0	-17080	800	-6760	11360	-11920	6080	118	25	10	59	2026-11-26 07:07	2026-11-27 01:56
+block	2026-11-26_0707	LIB_ARRAY	BLOCKS	-10240	7400	1
+block	2026-11-26_0707	LIB_DEV	TOOLS	-14800	2760	2
+block	2026-11-26_0707	LIB_FACE	BLOCKS	-14800	5080	1
+block	2026-11-26_0707	LIB_GAMES	GAMES	-11760	7400	1
+block	2026-11-26_0707	LIB_MENU	BLOCKS	-13280	5080	1
+block	2026-11-26_0707	LIB_SCREENS	BLOCKS	-11760	5080	1
+block	2026-11-26_0707	LIB_SHADERS	BLOCKS	-10240	5080	1
+block	2026-11-26_0707	LIB_SYSTEM	SYSTEM	-13280	2760	1
+block	2026-11-26_0707	xt3D_Raylib_Livecode_Bridge	ENGINES	-14800	7400	2
+block	2026-11-26_0707	xtalk_py	ENGINES	-13280	7400	14
+building	2026-11-26_0707	-10040	7600	BLOCKS	LIB_ARRAY	main	library	1	4	0.96	green		main	1	2	00:52	get_everything: LIB_FACE
+building	2026-11-26_0707	-14600	2960	TOOLS	LIB_DEV	main	factory	6	45	0.99	green	g1-01,g1-05,g1-06,g1-07,g1-08,g1-09,s1-01,s1-02,x1-00,x1-02,x1-08,x1-09,x1-10	main	19	149	01:42	Tube: x1-02 done (Library Play through game_player + window shows once, merged 27 Nov)
+building	2026-11-26_0707	-14200	2960	TOOLS	LIB_DEV	tube-auto-reload	factory	6	16	0.72	gold	x1-00,x1-01,x1-03	tube-auto-reload	3	909	18:18	Tube: x1-03 (GPU drawing) sized 20 min (the live self-reload test)
+building	2026-11-26_0707	-14600	5280	BLOCKS	LIB_FACE	main	library	40	59	0.96	green		main	23	6997	00:48	Face Studio: look settings label beside slider (eight fit for mesh)
+building	2026-11-26_0707	-11560	7600	GAMES	LIB_GAMES	udead-grid-dots	arena	3	15	0.31	gold		udead-grid-dots	3	401	07:26	uDead dots: a targeted person's dot on the ground at their feet, not over the head (own...
+building	2026-11-26_0707	-13080	5280	BLOCKS	LIB_MENU	open-in-terminal-defaults	library	3	6	0.48	gold		open-in-terminal-defaults	1	11	11:53	Open in: Terminal here (pushd: opens in a \\wsl$ folder) and WSL bash here are default...
+building	2026-11-26_0707	-11560	5280	BLOCKS	LIB_SCREENS	main	library	3	18	1.00	green		main	4	765	01:56	LIB_SCREENS: README and GPL-3.0 license
+building	2026-11-26_0707	-10040	5280	BLOCKS	LIB_SHADERS	main	library	2	7	0.60	green		main	1	26	15:16	LIB_SHADERS: set up (README, PLAN); work waits for the Python window scale
+building	2026-11-26_0707	-13080	2960	SYSTEM	LIB_SYSTEM	main	toolshed	1	3	0.90	green		main	1	1	23:12	LIB_ALPHA map: LIB_FACE
+building	2026-11-26_0707	-14600	7600	ENGINES	xt3D_Raylib_Livecode_Bridge	raylib-examples	tower	16	15	0.70	gold		raylib-examples	2	2507	17:51	Plan table lists the rlgl calls each example needs, by name
+building	2026-11-26_0707	-14200	7600	ENGINES	xt3D_Raylib_Livecode_Bridge	master	tower	2	10	0.60	green		master	1	215	15:16	Reference: raylib first-person camera example (owner's inbox 26 Nov)
+building	2026-11-26_0707	-13080	7600	ENGINES	xtalk_py	main	tower	4	22	0.99	green	x1-01,x1-03	main	7	234	01:43	Handoff: window-show-once merged and pushed; next x1-03
+building	2026-11-26_0707	-12680	7600	ENGINES	xtalk_py	window-show-once	tower	3	15	0.99	gold	x1-03	window-show-once	4	107	01:36	Handoff: window-show-once placement fixed, owner: perfect
+building	2026-11-26_0707	-12280	7600	ENGINES	xtalk_py	speed-2	tower	6	19	0.89	gold		speed-2	5	390	23:04	Speed: native RenderMeshInto, the common way (the installed games through game_player,...
+building	2026-11-26_0707	-13080	8000	ENGINES	xtalk_py	play-window	tower	6	15	0.89	gold	g1-01,g1-02,g1-03	play-window	4	157	23:02	LIVECODE_FACTS: keys and focus behind g1-02 (from the Dictionary; the standalone could...
+building	2026-11-26_0707	-12680	8000	ENGINES	xtalk_py	library-play	tower	6	9	0.88	gold	x1-02	library-play	1	110	22:39	x1-02 step 2: create stack, the openStacks, quit; the Library's Play runs the installed...
+building	2026-11-26_0707	-12280	8000	ENGINES	xtalk_py	game-libs	tower	5	8	0.88	gold	g1-06	game-libs	1	57	22:38	g1-06: a missing function says can't find function (not unknown property); specialFolde...
+building	2026-11-26_0707	-13080	8400	ENGINES	xtalk_py	game-speed	tower	9	16	0.85	gold		game-speed	4	275	21:50	Handoff: game-speed status
+building	2026-11-26_0707	-12680	8400	ENGINES	xtalk_py	library-python	tower	6	9	0.72	gold	x1-02	library-python	1	151	18:29	Vibecode3D Library in Python, step 1 (x1-02): reads the V: install; window follows the...
+building	2026-11-26_0707	-12280	8400	ENGINES	xtalk_py	window-scale	tower	3	16	0.69	gold	x1-00	window-scale	4	227	17:34	Handoff: owner checked the window scale
+building	2026-11-26_0707	-13080	8800	ENGINES	xtalk_py	priority-tube	tower	8	16	0.52	gold		priority-tube	4	210	13:06	Window: right and middle presses reach the stack (mouseDown/mouseUp 3 and 2)
+building	2026-11-26_0707	-12680	8800	ENGINES	xtalk_py	idle-cpu	tower	4	10	0.49	gold		idle-cpu	1	189	12:14	Idle window: Project Map at 0% CPU when nothing happens (was 205%)
+building	2026-11-26_0707	-12280	8800	ENGINES	xtalk_py	games-survey	tower	16	40	0.47	gold		games-survey	15	881	11:39	shell(): fill in %NAME% from Windows' settings before cmd.exe (it got the command in a...
+building	2026-11-26_0707	-13080	9200	ENGINES	xtalk_py	script-behaviors	tower	9	17	0.37	gold		script-behaviors	4	482	08:57	GAMES_SURVEY: Behaviors section (59 ok, Thrmnlra no longer black)
+building	2026-11-26_0707	-12680	9200	ENGINES	xtalk_py	native-export	tower	2	16	0.31	gold		native-export	4	216	07:26	udead_dots_check: person dots at the feet
+plot	2026-11-27_1706	2026-11-27	0	21080	800	31400	11360	26240	6080	52	19	8	24	2026-11-27 17:06	2026-11-27 22:22
+block	2026-11-27_1706	LIB_ARRAY	BLOCKS	24120	5280	1
+block	2026-11-27_1706	LIB_BAT	TOOLS	27160	5280	1
+block	2026-11-27_1706	LIB_BIN	TOOLS	24120	3360	1
+block	2026-11-27_1706	LIB_DEV	TOOLS	25640	3360	1
+block	2026-11-27_1706	LIB_GAMES	GAMES	27160	7200	1
+block	2026-11-27_1706	LIB_SHADERS	BLOCKS	25640	5280	2
+block	2026-11-27_1706	xt3D_Raylib_Livecode_Bridge	ENGINES	24120	7200	1
+block	2026-11-27_1706	xtalk_py	ENGINES	25640	7200	11
+building	2026-11-27_1706	24320	5480	BLOCKS	LIB_ARRAY	main	library	1	4	0.91	green		main	1	2	21:43	get_everything: add LIB_SCREENS and LIB_SHADERS
+building	2026-11-27_1706	27360	5480	TOOLS	LIB_BAT	main	factory	1	4	0.91	green		main	1	2	21:43	get_everything: add LIB_SCREENS and LIB_SHADERS
+building	2026-11-27_1706	24320	3560	TOOLS	LIB_BIN	main	factory	1	3	0.84	green		main	1	1	21:08	MANIFEST: raylib 6.5-dev source + examples (moved from the inbox; LIB_SHADERS and the b...
+building	2026-11-27_1706	25840	3560	TOOLS	LIB_DEV	main	factory	4	19	0.84	green	g1-08,g1-09,n-d89b0ed2,x1-03,x1-04,x1-05,x1-06,x1-08,x1-09,x1-11,x1-15,x1-16	main	7	44	21:08	Tube: x1-16 raylib Examples folder demonstrated (his intent 27 Nov)
+building	2026-11-27_1706	27360	7400	GAMES	LIB_GAMES	main	arena	1	6	0.36	green	g1-09	main	1	17	17:33	Thrmnlra: the note box (` key) types again: keyDown/backspaceKey pass for field GameNot...
+building	2026-11-27_1706	25840	5480	BLOCKS	LIB_SHADERS	main	library	67	18	0.92	green		main	3	3442	21:46	README: plainer wording
+building	2026-11-27_1706	26240	5480	BLOCKS	LIB_SHADERS	shaders	library	4	10	0.70	gold	x1-09	shaders	2	89	20:08	PLAN: steps 1, 3, 4 done (x1-09); step 2 waits for LiveCode
+building	2026-11-27_1706	24320	7400	ENGINES	xt3D_Raylib_Livecode_Bridge	raylib-examples	tower	1	4	0.84	gold		raylib-examples	1	2	21:08	Examples plan: raylib clone now in LIB_BIN/raylib/6.5-dev-master
+building	2026-11-27_1706	25840	7400	ENGINES	xtalk_py	main	tower	12	24	1.00	green	g1-08,g1-09,x1-04,x1-05,x1-06,x1-08,x1-09,x1-16	main	8	333	22:22	Handoff: xtpy registered for Claude Code
+building	2026-11-27_1706	26240	7400	ENGINES	xtalk_py	mcp-pack	tower	11	21	0.98	gold	x1-14,x1-15	mcp-pack	6	702	22:15	x1-15 done: Spark used the xtpy tools right first time; LiveCode column of xtpy diff tried
+building	2026-11-27_1706	26640	7400	ENGINES	xtalk_py	xtpy-diff	tower	4	9	0.93	gold	x1-13	xtpy-diff	1	147	21:51	x1-13: xtpy diff, one snippet in interpreter, translated, fast mode and LiveCode (asked...
+building	2026-11-27_1706	25840	7800	ENGINES	xtalk_py	xtpy	tower	7	13	0.93	gold	x1-12,x1-14	xtpy	2	401	21:50	CLAUDE.md: one list
+building	2026-11-27_1706	26240	7800	ENGINES	xtalk_py	type-keys	tower	5	10	0.92	gold	x1-11	type-keys	2	62	21:47	x1-11: test a taken rawKeyDown; note the open Backspace/Return question
+building	2026-11-27_1706	26640	7800	ENGINES	xtalk_py	mcp-python	tower	2	10	0.72	gold	x1-06	mcp-python	2	86	20:17	Handoff 27 Nov night: helpers run finished, branches wait for his look
+building	2026-11-27_1706	25840	8200	ENGINES	xtalk_py	shaders	tower	6	13	0.72	gold	x1-09	shaders	2	522	20:15	x1-09: effect textures kept while an object moves; field/button/1.25/handler checks (24...
+building	2026-11-27_1706	26240	8200	ENGINES	xtalk_py	xt3d-bench	tower	19	20	0.66	gold	x1-04	xt3d-bench	5	768	19:48	x1-04 step 4: set the X of an object empties the result (set the script: its compile er...
+building	2026-11-27_1706	26640	8200	ENGINES	xtalk_py	window-rules	tower	5	16	0.66	gold	x1-08	window-rules	3	768	19:47	x1-08: owner's drag kept at fractional scales, min sizes rounded like the window, play...
+building	2026-11-27_1706	25840	8600	ENGINES	xtalk_py	behaviours-2	tower	10	12	0.62	gold	x1-05	behaviours-2	2	212	19:29	x1-05: a send inside a dispatched handler does not make the dispatch "passed" (measured...
+building	2026-11-27_1706	26240	8600	ENGINES	xtalk_py	gpu-drawing	tower	5	10	0.31	gold	x1-03	gpu-drawing	2	59	17:09	x1-03: GPU drawing on by default (owner: default), only on WSL with a shared card; XTAL...
+plot	2026-11-28_0541	2026-11-28	0	59240	800	69560	11360	64400	6080	67	7	4	75	2026-11-28 05:41	2026-11-28 09:13
+block	2026-11-28_0541	LIB_DEV	TOOLS	63040	5120	1
+block	2026-11-28_0541	LIB_SYSTEM	SYSTEM	64560	5120	1
+block	2026-11-28_0541	xt3D_Raylib_Livecode_Bridge	ENGINES	63040	6240	1
+block	2026-11-28_0541	xtalk_py	ENGINES	64560	6240	4
+building	2026-11-28_0541	63240	5320	TOOLS	LIB_DEV	main	factory	1	11	0.77	green	x1-09,x1-16	main	4	10	08:04	Tube notes: 75 built
+building	2026-11-28_0541	64760	5320	SYSTEM	LIB_SYSTEM	main	toolshed	5	20	0.98	red	x1-09,x1-16,ISSUE0028,ISSUE0029	main	7	84	09:08	STATUS: x1-16 batch 3, 106 built
+building	2026-11-28_0541	63240	6440	ENGINES	xt3D_Raylib_Livecode_Bridge	raylib-examples	tower	227	75	1.00	gold	x1-16	raylib-examples	30	28564	09:13	Plan: batch 3 done but the gamepad (106 built)
+building	2026-11-28_0541	64760	6440	ENGINES	xtalk_py	raylib-examples-py	tower	2	27	1.00	gold	x1-16,ISSUE0029	raylib-examples-py	10	101	09:13	Handoff: batch 3 checks after the advisor, stale numbers fixed
+building	2026-11-28_0541	65160	6440	ENGINES	xtalk_py	effect-pixels	tower	8	36	1.00	gold	x1-16,ISSUE0029	effect-pixels	13	772	09:13	Handoff: batch 3 checks after the advisor, stale numbers fixed
+building	2026-11-28_0541	65560	6440	ENGINES	xtalk_py	main	tower	1	9	0.47	green	x1-09	main	2	23	06:32	Handoff: effect-rules merged
+building	2026-11-28_0541	64760	6840	ENGINES	xtalk_py	effect-rules	tower	5	9	0.30	gold	x1-09	effect-rules	1	148	05:41	x1-09 step 2: graphic effects follow LiveCode's measured rules
+plot	2026-11-28_1220	2026-11-28	1	71160	800	81480	11360	76320	6080	96	12	7	71	2026-11-28 12:20	2026-11-28 22:03
+block	2026-11-28_1220	LIB_DEV	TOOLS	75720	5680	1
+block	2026-11-28_1220	LIB_SFX	BLOCKS	77240	6800	1
+block	2026-11-28_1220	LIB_SHADERS	BLOCKS	74200	5680	1
+block	2026-11-28_1220	LIB_SYSTEM	SYSTEM	74200	4560	1
+block	2026-11-28_1220	LIB_VectorMap	TOOLS	77240	5680	1
+block	2026-11-28_1220	xt3D_Raylib_Livecode_Bridge	ENGINES	74200	6800	3
+block	2026-11-28_1220	xtalk_py	ENGINES	75720	6800	4
+building	2026-11-28_1220	75920	5880	TOOLS	LIB_DEV	main	factory	4	18	0.98	green	v1-01,x1-09,x1-11,x1-15,x1-16,x1-17,x1-18,x1-19	main	6	69	21:45	Tube x1-19: built on xtalk_py branch reserved-words
+building	2026-11-28_1220	77440	7000	BLOCKS	LIB_SFX	main	library	1	8	0.62	green		main	2	15	16:49	cacophony demo: File > Open Stack plays it and shows any problem (before: opening did n...
+building	2026-11-28_1220	74400	5880	BLOCKS	LIB_SHADERS	effect-pixels	library	5	10	0.68	gold	x1-09	effect-pixels	2	79	17:40	grow.fs: erode not used (LiveCode grows the shape for the inner effects too, measured 2...
+building	2026-11-28_1220	74400	4760	SYSTEM	LIB_SYSTEM	main	toolshed	10	42	0.99	red	x1-09,x1-16,x1-19,ISSUE0029,ISSUE0031,ISSUE0032,ISSUE0034,ISSUE0035	main	17	216	21:54	STATUS: x1-19 done; ISSUES 0035 (constants to check)
+building	2026-11-28_1220	77440	5880	TOOLS	LIB_VectorMap	main	factory	2	11	0.92	green	v1-01	main	2	122	20:55	PLAN: the owner's 4 answers (session = one game/prefab city first, distance decides Tub...
+building	2026-11-28_1220	74400	7000	ENGINES	xt3D_Raylib_Livecode_Bridge	raylib-examples-6	tower	33	31	0.87	gold	x1-16	raylib-examples-6	9	9809	20:17	x1-16 batch 6: survey tool counts raygui as xTalk work; plan table regenerated, counts...
+building	2026-11-28_1220	74800	7000	ENGINES	xt3D_Raylib_Livecode_Bridge	master	tower	1	7	0.64	green		master	2	10	17:00	RELEASE_PREP: BINDINGS.md pull request raysan5/raylib#6456
+building	2026-11-28_1220	75200	7000	ENGINES	xt3D_Raylib_Livecode_Bridge	raylib-examples	tower	153	71	0.61	gold		raylib-examples	29	6234	16:37	Release README: the repository's new address (OXTBox/raylib-xtalk)
+building	2026-11-28_1220	75920	7000	ENGINES	xtalk_py	reserved-words	tower	12	24	1.00	gold	x1-19,ISSUE0029	reserved-words	5	13906	22:03	Handoff: owner's answers, start tomorrow
+building	2026-11-28_1220	76320	7000	ENGINES	xtalk_py	main	tower	2	17	1.00	green	x1-19	main	5	94	22:03	Handoff: owner's answers, start tomorrow
+building	2026-11-28_1220	76720	7000	ENGINES	xtalk_py	const-names	tower	10	19	0.92	gold	x1-17,x1-18,x1-19,ISSUE0031,ISSUE0032	const-names	6	145	20:55	Handoff 28 Nov late: VectorMap answered, x1-19 dictionary scrape
+building	2026-11-28_1220	75920	7400	ENGINES	xtalk_py	effect-pixels	tower	27	32	0.68	gold	x1-09,x1-16	effect-pixels	11	783	17:40	Handoff 28 Nov night: x1-09 pixels done, branches to merge together, next = x1-16
+plot	2026-11-29_0840	2026-11-29	0	97400	800	107720	11360	102560	6080	72	31	12	21	2026-11-29 08:40	2026-11-29 21:32
+block	2026-11-29_0840	LIB_ARRAY	BLOCKS	102720	7000	1
+block	2026-11-29_0840	LIB_AUDIO	BLOCKS	104240	7000	1
+block	2026-11-29_0840	LIB_BAT	TOOLS	104240	5480	2
+block	2026-11-29_0840	LIB_CITY	BLOCKS	99680	5480	1
+block	2026-11-29_0840	LIB_CONFIG	BLOCKS	101200	5480	1
+block	2026-11-29_0840	LIB_DEV	TOOLS	99680	3960	8
+block	2026-11-29_0840	LIB_PUBLIC	SYSTEM	102720	3960	4
+block	2026-11-29_0840	LIB_SCREENS	BLOCKS	102720	5480	5
+block	2026-11-29_0840	LIB_SYSTEM	SYSTEM	104240	3960	1
+block	2026-11-29_0840	LIB_VectorMap	TOOLS	101200	3960	2
+block	2026-11-29_0840	xt3D_Raylib_Livecode_Bridge	ENGINES	99680	7000	2
+block	2026-11-29_0840	xtalk_py	ENGINES	101200	7000	3
+building	2026-11-29_0840	102920	7200	BLOCKS	LIB_ARRAY	main	library	1	4	0.96	green		main	1	2	20:53	get_everything: LIB_VectorMap
+building	2026-11-29_0840	104440	7200	BLOCKS	LIB_AUDIO	master-volume	library	1	7	0.64	gold		master-volume	1	31	14:59	Music / effects master volume (Audio.SetMaster, Audio.Master, Audio.Loud): each word's...
+building	2026-11-29_0840	104440	5680	TOOLS	LIB_BAT	main	factory	3	7	0.96	green	t1-02	main	2	8	20:53	get_everything: LIB_VectorMap
+building	2026-11-29_0840	104840	5680	TOOLS	LIB_BAT	prefab-city	factory	2	10	0.78	gold		prefab-city	3	17	17:24	play_vectormap.bat: start from the user folder with the full path (the form that launch...
+building	2026-11-29_0840	99880	5680	BLOCKS	LIB_CITY	main	library	2	4	0.97	green		main	1	3	21:02	The game's own exe: a Game Player copy named after it (rebuilt by the owner 29 Nov; lau...
+building	2026-11-29_0840	101400	5680	BLOCKS	LIB_CONFIG	main	library	7	12	0.62	green		main	1	880	14:27	LIB_CONFIG: settings kept between runs (get / set / folder), t86 11/11 both engines
+building	2026-11-29_0840	99880	4160	TOOLS	LIB_DEV	main	factory	5	16	1.00	green	n-6fb3a57f,n-78f67f16,s1-01,s1-02,s1-03,t1-02,x1-17	main	5	79	21:32	Tube + board 29 Nov night: t1-02 = Script_Launcher (step 1 done, exes pushed), VectorMa...
+building	2026-11-29_0840	100280	4160	TOOLS	LIB_DEV	launcher-by-name	factory	6	10	0.97	gold	t1-02	launcher-by-name	2	50	21:02	Game_Player_Launcher.livecode as the owner saved it at his rebuild (29 Nov 19:16; built...
+building	2026-11-29_0840	100680	4160	TOOLS	LIB_DEV	tube-stamp	factory	8	14	0.81	gold	t1-01,t1-02,v1-01	tube-stamp	3	237	18:01	VectorMap: building details 100 px lower (owner's game note 18:01: 116 px above the bot...
+building	2026-11-29_0840	99880	4560	TOOLS	LIB_DEV	prefab-city	factory	3	11	0.76	gold		prefab-city	1	614	17:04	VectorMap card (LIB_VectorMap step 1): one session as a neon prefab city; Game Player f...
+building	2026-11-29_0840	100280	4560	TOOLS	LIB_DEV	volumes	factory	1	8	0.65	gold		volumes	2	19	15:09	Game Player: libraries also found in a Vibecode3D Common folder on the way up (installe...
+building	2026-11-29_0840	100680	4560	TOOLS	LIB_DEV	options-memory	factory	1	6	0.62	gold		options-memory	1	20	14:38	Game Player: takes the saved options once a window (LIB_CONFIG found beside the game; n...
+building	2026-11-29_0840	99880	4960	TOOLS	LIB_DEV	options-menu	factory	1	18	0.60	gold		options-menu	5	184	14:11	Game Player: menu labels pop their menu on mouseUp again (owner 29 Nov: on mouseDown th...
+building	2026-11-29_0840	100280	4960	TOOLS	LIB_DEV	pause-screen	factory	1	10	0.40	gold	s1-01	pause-screen	2	84	10:29	Game Player: pause screen down before a level change (not burned into the loading picture)
+building	2026-11-29_0840	102920	4160	SYSTEM	LIB_PUBLIC	main	toolshed	2	8	0.96	green		main	1	46	20:53	Post: VectorMap, a day's work as a neon city (with the 29 Nov picture)
+building	2026-11-29_0840	103320	4160	SYSTEM	LIB_PUBLIC	post-29nov	toolshed	1	10	0.86	gold		post-29nov	2	88	19:00	posts: VectorMap gets its own next post (owner); here only a line
+building	2026-11-29_0840	103720	4160	SYSTEM	LIB_PUBLIC	player-libs	toolshed	2	8	0.73	gold		player-libs	2	19	16:34	Launcher stack: the owner's button colours for the build (build settings live in this s...
+building	2026-11-29_0840	102920	4560	SYSTEM	LIB_PUBLIC	screenshots-28nov	toolshed	5	6	0.30	gold		screenshots-28nov	1	20	08:41	Public page: four screenshots (BitEditor, Comfy Games, raylib examples, Face Studio)
+building	2026-11-29_0840	102920	5680	BLOCKS	LIB_SCREENS	main	library	1	5	0.74	green	s1-01	main	1	10	16:50	PLAN progress: every s1-01 step merged + pushed 29 Nov
+building	2026-11-29_0840	103320	5680	BLOCKS	LIB_SCREENS	volumes	library	3	15	0.67	gold		volumes	4	173	15:27	Options: an audio-only menu and apply (the xt3d bench's ... menu)
+building	2026-11-29_0840	103720	5680	BLOCKS	LIB_SCREENS	options-memory	library	5	9	0.62	gold		options-memory	1	132	14:38	Options remembered for every game through LIB_CONFIG (once a window, size only when off...
+building	2026-11-29_0840	102920	6080	BLOCKS	LIB_SCREENS	options-menu	library	4	16	0.59	gold		options-menu	4	225	14:02	PLAN: full screen seen by the owner, pause menu perfectly placed
+building	2026-11-29_0840	103320	6080	BLOCKS	LIB_SCREENS	pause-screen	library	5	13	0.40	gold	s1-01	pause-screen	2	409	10:29	Pause screen: title and hint centred per field; t83 checks Reset resumes and finds proj...
+building	2026-11-29_0840	104440	4160	SYSTEM	LIB_SYSTEM	main	toolshed	4	18	1.00	green	s1-01,ISSUE0036	main	6	46	21:32	STATUS: 29 Nov night (VectorMap public, game exes, handoff)
+building	2026-11-29_0840	101400	4160	TOOLS	LIB_VectorMap	main	factory	5	18	0.97	green		main	4	764	21:02	The game's own exe: a Game Player copy named after it (rebuilt by the owner 29 Nov; lau...
+building	2026-11-29_0840	101800	4160	TOOLS	LIB_VectorMap	prefab-city	factory	9	21	0.82	gold		prefab-city	6	672	18:08	PLAN: the owner's word after step 1: a way to see the sessions as a game grid of passag...
+building	2026-11-29_0840	99880	7200	ENGINES	xt3D_Raylib_Livecode_Bridge	bench-audio	tower	1	7	0.73	gold		bench-audio	1	36	16:36	Bench: sound and music through LIB_AUDIO, as the Game Player's launcher does (AUDIO ope...
+building	2026-11-29_0840	100280	7200	ENGINES	xt3D_Raylib_Livecode_Bridge	pause-screen	tower	1	12	0.67	gold		pause-screen	2	279	15:27	Bench: the ... menu over the view for games (Pause/Resume, Restart, Options: volumes, S...
+building	2026-11-29_0840	101400	7200	ENGINES	xtalk_py	play-pause	tower	2	11	0.65	gold		play-pause	2	90	15:07	Python window follows a script's scaleFactor (times the window's own scale) and fullScr...
+building	2026-11-29_0840	101800	7200	ENGINES	xtalk_py	main	tower	2	8	0.53	green		main	2	15	12:49	LIVECODE_FACTS: scaleFactor / fullScreen / fullScreenMode measured headless on both eng...
+building	2026-11-29_0840	102200	7200	ENGINES	xtalk_py	field-align	tower	1	6	0.39	gold		field-align	1	14	10:20	Python window: fields draw each row by textAlign (center / right), as LiveCode does; se...
+plot	2026-11-30_0801	2026-11-30	0	-131560	-25920	-121240	-15360	-126400	-20640	15	6	5	19	2026-11-30 08:01	2026-11-30 13:21
+block	2026-11-30_0801	LIB_DEV	TOOLS	-125480	-20480	2
+block	2026-11-30_0801	LIB_GAMES	GAMES	-128520	-20480	1
+block	2026-11-30_0801	LIB_LLMOUT	BLOCKS	-127000	-20480	1
+block	2026-11-30_0801	LIB_SYSTEM	SYSTEM	-127000	-21200	1
+block	2026-11-30_0801	LIB_VectorMap	TOOLS	-128520	-21200	1
+building	2026-11-30_0801	-125280	-20280	TOOLS	LIB_DEV	script-launcher	factory	4	14	1.00	gold	t1-02	script-launcher	3	296	13:21	Script_Launcher: as an exe its script goes in FRONT (advisor review)
+building	2026-11-30_0801	-124880	-20280	TOOLS	LIB_DEV	main	factory	12	19	0.80	green	c1-01	main	6	140	11:50	Handoff/STATUS: pushed 30 Nov midday
+building	2026-11-30_0801	-128320	-20280	GAMES	LIB_GAMES	sonnet-arcade	arena	34	14	0.68	gold		sonnet-arcade	1	5756	10:54	Sonnet Arcade moved in from LIB_LLMOUT/Sonnet (owner 30 Nov): six cards in Vibecode3D_G...
+building	2026-11-30_0801	-126800	-20280	BLOCKS	LIB_LLMOUT	main	library	41	7	0.79	green		main	1	26	11:44	Sonnet folder retired to OLD_Sonnet_keepsake (owner 30 Nov): the arcade moved to LIB_GA...
+building	2026-11-30_0801	-126800	-21000	SYSTEM	LIB_SYSTEM	main	toolshed	1	7	0.80	green		main	2	8	11:50	Handoff/STATUS: pushed 30 Nov midday
+building	2026-11-30_0801	-128320	-21000	TOOLS	LIB_VectorMap	main	factory	2	7	0.80	green		main	2	6	11:49	VectorMap.exe: fresh copy of the Renameable launcher (owner 30 Nov; reads its own name,...
+plot	2026-11-30_1621	2026-11-30	1	-119640	-25920	-109320	-15360	-114480	-20640	63	14	5	43	2026-11-30 16:21	2026-11-30 23:27
+block	2026-11-30_1621	LIB_DEV	TOOLS	-113560	-20480	1
+block	2026-11-30_1621	LIB_PUBLIC	SYSTEM	-116600	-21600	1
+block	2026-11-30_1621	LIB_SYSTEM	SYSTEM	-115080	-21600	1
+block	2026-11-30_1621	xt3D_Raylib_Livecode_Bridge	ENGINES	-116600	-20480	6
+block	2026-11-30_1621	xtalk_py	ENGINES	-115080	-20480	5
+building	2026-11-30_1621	-113360	-20280	TOOLS	LIB_DEV	main	factory	11	10	0.31	green	t1-02	main	3	12	16:25	PriorityTube: old notes into Previous_Handoffs (owner's tidy-up; NEXT.md retired, last...
+building	2026-11-30_1621	-116400	-21400	SYSTEM	LIB_PUBLIC	main	toolshed	1	8	0.99	green		main	1	45	23:21	post: 51 more raylib examples in one day (30 Nov 2026)
+building	2026-11-30_1621	-114880	-21400	SYSTEM	LIB_SYSTEM	main	toolshed	6	43	1.00	red	t1-02,x1-16,ISSUE0037,ISSUE0039	main	18	152	23:27	STATUS: round 5 installed and tested by the owner
+building	2026-11-30_1621	-116400	-20280	ENGINES	xt3D_Raylib_Livecode_Bridge	master	tower	1	17	1.00	green	x1-16	master	5	102	23:27	handoff: round 5 installed and tested by the owner
+building	2026-11-30_1621	-116000	-20280	ENGINES	xt3D_Raylib_Livecode_Bridge	bridge-calls-5	tower	25	16	0.96	gold	x1-16	bridge-calls-5	2	4449	23:03	round 5: GIF frames kept in the bridge's own record (handle = one-frame image), manifes...
+building	2026-11-30_1621	-115600	-20280	ENGINES	xt3D_Raylib_Livecode_Bridge	bridge-calls-4	tower	31	24	0.91	gold	x1-16	bridge-calls-4	6	5075	22:31	text_3d_drawing: no cursor calls, mouse always free (his edit, kept in the part); hando...
+building	2026-11-30_1621	-116400	-19880	ENGINES	xt3D_Raylib_Livecode_Bridge	bridge-calls-3	tower	46	17	0.75	gold	x1-16	bridge-calls-3	2	5942	20:55	Round 3: TextureFromId wording (UnloadTexture deletes the GL texture), dates, handoff:...
+building	2026-11-30_1621	-116000	-19880	ENGINES	xt3D_Raylib_Livecode_Bridge	bridge-calls-2	tower	32	31	0.64	gold	x1-16	bridge-calls-2	9	5825	19:47	Handoff: round 2 built, his steps, what was and was not checked
+building	2026-11-30_1621	-115600	-19880	ENGINES	xt3D_Raylib_Livecode_Bridge	bridge-calls-1	tower	69	29	0.46	gold	x1-16	bridge-calls-1	8	8814	17:56	Round 1 fixes after review: shared parts' locals visible in LiveCode, slashes on Windows
+building	2026-11-30_1621	-114880	-20280	ENGINES	xtalk_py	bridge-calls-5	tower	2	12	0.96	gold	x1-16	bridge-calls-5	2	225	23:03	round 5: LoadImageAnim twin keeps the frames apart, handle = one-frame image (as the C)
+building	2026-11-30_1621	-114480	-20280	ENGINES	xtalk_py	bridge-calls-4	tower	1	11	0.84	gold		bridge-calls-4	2	90	21:50	xt3d round 4: rlTexturedVertexList twin
+building	2026-11-30_1621	-114080	-20280	ENGINES	xtalk_py	bridge-calls-3	tower	2	13	0.75	gold		bridge-calls-3	2	410	20:55	xt3d round 3: TextureFromId wording, date
+building	2026-11-30_1621	-114880	-19880	ENGINES	xtalk_py	bridge-calls-2	tower	3	10	0.62	gold		bridge-calls-2	1	244	19:37	xt3d round 2: 25 rlgl calls generated, rlMultMatrixf and rlVertexList helpers
+building	2026-11-30_1621	-114480	-19880	ENGINES	xtalk_py	bridge-calls-1	tower	2	10	0.46	red	x1-16,ISSUE0037	bridge-calls-1	2	48	17:57	LIVECODE_FACTS: script locals shared only below their local line (ISSUES 0037)
+plot	2026-12-01_1207	2026-12-01	0	-93400	-25920	-83080	-15360	-88240	-20640	27	14	4	18	2026-12-01 12:07	2026-12-01 21:28
+block	2026-12-01_1207	LIB_PUBLIC	SYSTEM	-89600	-21600	1
+block	2026-12-01_1207	LIB_SYSTEM	SYSTEM	-88080	-21600	1
+block	2026-12-01_1207	xt3D_Raylib_Livecode_Bridge	ENGINES	-89600	-20480	6
+block	2026-12-01_1207	xtalk_py	ENGINES	-88080	-20480	6
+building	2026-12-01_1207	-89400	-21400	SYSTEM	LIB_PUBLIC	main	toolshed	1	8	1.00	green		main	1	48	21:28	post: 1 Dec, raylib examples rounds 6 to 10 (183 -> 202)
+building	2026-12-01_1207	-87880	-21400	SYSTEM	LIB_SYSTEM	main	toolshed	1	7	0.60	green	x1-16	main	2	9	16:10	STATUS: round 7 merged + pushed
+building	2026-12-01_1207	-89400	-20280	ENGINES	xt3D_Raylib_Livecode_Bridge	master	tower	1	14	1.00	green		master	4	78	21:28	handoff: round 10 merged + pushed (golden 308/308); round 11 plan, audio streams, for 2...
+building	2026-12-01_1207	-89000	-20280	ENGINES	xt3D_Raylib_Livecode_Bridge	bridge-calls-10	tower	10	12	0.81	gold	x1-16	bridge-calls-10	1	959	18:53	x1-16 round 10: automation events (lists in a fixed table, guarded recording, checked p...
+building	2026-12-01_1207	-88600	-20280	ENGINES	xt3D_Raylib_Livecode_Bridge	bridge-calls-9	tower	15	17	0.74	gold	x1-16	bridge-calls-9	3	2152	18:03	handoff: round 9 speed in LiveCode 9.6.3 and attack-animation picture
+building	2026-12-01_1207	-89400	-19880	ENGINES	xt3D_Raylib_Livecode_Bridge	bridge-calls-8	tower	25	17	0.69	gold	x1-16	bridge-calls-8	2	5879	17:22	round 8: basic_pbr unloads its 7 textures (UnloadModel leaves them); mesh_instancing fr...
+building	2026-12-01_1207	-89000	-19880	ENGINES	xt3D_Raylib_Livecode_Bridge	bridge-calls-7	tower	19	16	0.59	gold	x1-16	bridge-calls-7	3	873	16:03	skybox: mouse stays free (owner's edit, kept in the part too)
+building	2026-12-01_1207	-88600	-19880	ENGINES	xt3D_Raylib_Livecode_Bridge	bridge-calls-6	tower	23	18	0.35	gold	x1-16	bridge-calls-6	3	5358	12:45	handoff: round 6 tested by the owner in LiveCode 9.6.3, all 6 work
+building	2026-12-01_1207	-87880	-20280	ENGINES	xtalk_py	main	tower	1	5	1.00	green		main	1	7	21:26	xt3d golden: round 10 answers from the rebuilt bridge; 308/308
+building	2026-12-01_1207	-87480	-20280	ENGINES	xtalk_py	bridge-calls-10	tower	3	9	0.81	gold		bridge-calls-10	1	131	18:53	xt3d round 10: Python twins of the automation event helpers; hidden runs read raylib's...
+building	2026-12-01_1207	-87080	-20280	ENGINES	xtalk_py	bridge-calls-9	tower	3	13	0.80	gold		bridge-calls-9	3	115	18:45	xt3d golden: round 9 answers from the rebuilt bridge; 293/293
+building	2026-12-01_1207	-87880	-19880	ENGINES	xtalk_py	bridge-calls-8	tower	1	9	0.69	gold		bridge-calls-8	1	178	17:19	xt3d round 8 twins: point lists, hashes + Base64, music looping, instancing (transform...
+building	2026-12-01_1207	-87480	-19880	ENGINES	xtalk_py	bridge-calls-7	tower	2	7	0.36	gold	x1-16	bridge-calls-7	1	39	12:59	x1-16 round 7: xt3d_LoadDroppedFiles twin + run_example_xt --drop PATH:FRAME
+building	2026-12-01_1207	-87080	-19880	ENGINES	xtalk_py	bridge-calls-6	tower	2	9	0.30	gold	x1-16	bridge-calls-6	1	132	12:07	x1-16 round 6: Python twins of MeshGetArray, MeshFromArrays, GetRayCollisionMeshTriangl...
+plot	2026-12-02_0608	2026-12-02	0	-55240	-25920	-44920	-15360	-50080	-20640	4	3	3	14	2026-12-02 06:08	2026-12-02 06:16
+block	2026-12-02_0608	LIB_SYSTEM	SYSTEM	-51440	-21200	1
+block	2026-12-02_0608	xt3D_Raylib_Livecode_Bridge	ENGINES	-51440	-20480	1
+block	2026-12-02_0608	xtalk_py	ENGINES	-49920	-20480	1
+building	2026-12-02_0608	-51240	-21000	SYSTEM	LIB_SYSTEM	main	toolshed	4	8	0.39	green	x1-16,ISSUE0040	main	1	49	06:16	ISSUES 0040-0042 (x1-16 round 11): char ranges in xtalk_py, WaitTime with no window, te...
+building	2026-12-02_0608	-51240	-20280	ENGINES	xt3D_Raylib_Livecode_Bridge	bridge-calls-11	tower	24	14	0.39	gold	x1-16	bridge-calls-11	1	3497	06:15	x1-16 round 11: audio streams; sound made in C for raylib's callbacks (his choice a) +...
+building	2026-12-02_0608	-49720	-20280	ENGINES	xtalk_py	bridge-calls-11	tower	4	12	0.39	gold		bridge-calls-11	2	334	06:15	LIVECODE_FACTS: binaryEncode "f*" encodes one number in 9.6.3
+plot	2026-12-02_1225	2026-12-02	1	-43320	-25920	-33000	-15360	-38160	-20640	60	15	7	33	2026-12-02 12:25	2026-12-02 22:18
+block	2026-12-02_1225	LIB_BAT	TOOLS	-37240	-19920	1
+block	2026-12-02_1225	LIB_DEV	TOOLS	-40280	-21040	1
+block	2026-12-02_1225	LIB_GIF	TOOLS	-38760	-21040	2
+block	2026-12-02_1225	LIB_PUBLIC	SYSTEM	-37240	-21040	1
+block	2026-12-02_1225	LIB_SYSTEM	SYSTEM	-40280	-22160	1
+block	2026-12-02_1225	xt3D_Raylib_Livecode_Bridge	ENGINES	-40280	-19920	4
+block	2026-12-02_1225	xtalk_py	ENGINES	-38760	-19920	5
+building	2026-12-02_1225	-37040	-19720	TOOLS	LIB_BAT	lib-gif	factory	3	9	0.78	gold	f1-01	lib-gif	2	23	19:08	gif_log row: check is 7 items
+building	2026-12-02_1225	-40080	-20840	TOOLS	LIB_DEV	main	factory	6	26	1.00	green	f1-01,f1-02,f1-04,f1-07,f1-08,f1-09,f1-10,f1-11,x1-16,x1-20,x1-21	main	9	243	22:18	Tube + handoff 3 Dec: f1-09 done, f1-10 skipped, f1-11 = huge GIFs then picks (his word)
+building	2026-12-02_1225	-38560	-20840	TOOLS	LIB_GIF	main	factory	7	14	1.00	green	f1-09	main	2	815	22:18	Tags corrected by the owner (RTS for uDead, one genre word removed from all games); pla...
+building	2026-12-02_1225	-38160	-20840	TOOLS	LIB_GIF	lib-gif	factory	12	21	0.95	gold	f1-01,f1-04	lib-gif	5	1514	21:38	f1-04: pages by kind (index of groups, raylib categories, game styles from tags/game_st...
+building	2026-12-02_1225	-37040	-20840	SYSTEM	LIB_PUBLIC	main	toolshed	4	16	0.62	green		main	4	188	16:55	post: all 227 raylib examples in xTalk
+building	2026-12-02_1225	-40080	-21960	SYSTEM	LIB_SYSTEM	main	toolshed	7	33	1.00	red	f1-01,f1-04,f1-09,x1-16,x1-20,x1-21,ISSUE0043,ISSUE0044,ISSUE0045	main	13	168	22:18	Definition of done: a changed tool UI, game or example gets a fresh GIF (owner approved...
+building	2026-12-02_1225	-40080	-19720	ENGINES	xt3D_Raylib_Livecode_Bridge	bridge-calls-13	tower	19	19	0.58	gold	x1-16	bridge-calls-13	4	2688	16:24	round 13: plan unlock rows say compute done; handoff: DLL pixel checks of interop + sta...
+building	2026-12-02_1225	-39680	-19720	ENGINES	xt3D_Raylib_Livecode_Bridge	master	tower	1	14	0.56	green		master	4	63	16:02	handoff: round 12 tested by owner, merged
+building	2026-12-02_1225	-39280	-19720	ENGINES	xt3D_Raylib_Livecode_Bridge	bridge-calls-12	tower	22	21	0.45	gold	x1-16	bridge-calls-12	5	2683	14:30	round 12: plan rows plain 'yes + xTalk' (browser column), stale msf_gif/VR/logging note...
+building	2026-12-02_1225	-40080	-19320	ENGINES	xt3D_Raylib_Livecode_Bridge	hardware-examples	tower	30	20	0.42	gold	x1-16,ISSUE0044	hardware-examples	4	4001	14:06	Examples browser: the owner's fix, the stack always shows on open; launcher saved with it
+building	2026-12-02_1225	-38560	-19720	ENGINES	xtalk_py	lib-gif	tower	2	11	0.77	gold	f1-01	lib-gif	1	517	19:03	gif_gallery.py moved to LIB_GIF (python/gif_log.py, tube f1-01); run_example_xt keeps t...
+building	2026-12-02_1225	-38160	-19720	ENGINES	xtalk_py	gif-gallery	tower	2	11	0.64	gold	x1-21	gif-gallery	1	523	17:11	x1-21 Giant GIF Gallery: tools/gif_gallery.py records every raylib example and game (hi...
+building	2026-12-02_1225	-37760	-19720	ENGINES	xtalk_py	main	tower	2	7	0.62	green		main	1	34	16:54	golden: round 13 compute calls answered by his installed DLL (bench); test_xt3d 383/383
+building	2026-12-02_1225	-38560	-19320	ENGINES	xtalk_py	bridge-calls-13	tower	3	12	0.58	gold		bridge-calls-13	2	318	16:20	run_example_xt: pictures also at SwapScreenBuffer (rlgl_standalone shows its frames wit...
+building	2026-12-02_1225	-38160	-19320	ENGINES	xtalk_py	bridge-calls-12	tower	2	14	0.45	gold		bridge-calls-12	3	290	14:30	xt3d log twin: a C library without vsnprintf falls back to raw text
+plot	2026-12-03_0923	2026-12-03	0	-17080	-25920	-6760	-15360	-11920	-20640	31	11	5	22	2026-12-03 09:23	2026-12-03 14:36
+block	2026-12-03_0923	LIB_DEV	TOOLS	-11000	-20480	4
+block	2026-12-03_0923	LIB_GIF	TOOLS	-14040	-21600	3
+block	2026-12-03_0923	LIB_SHADERS	BLOCKS	-12520	-20480	1
+block	2026-12-03_0923	LIB_SYSTEM	SYSTEM	-12520	-21600	2
+block	2026-12-03_0923	xtalk_py	ENGINES	-14040	-20480	1
+building	2026-12-03_0923	-10800	-20280	TOOLS	LIB_DEV	sequential-runner	factory	3	9	1.00	gold	f1-03	sequential-runner	2	22	14:36	f1-03: 39 checks
+building	2026-12-03_0923	-10400	-20280	TOOLS	LIB_DEV	biggest-list	factory	3	8	0.97	gold	f1-06,f1-11	biggest-list	2	11	14:24	handoff: f1-11 done, f1-06 plan
+building	2026-12-03_0923	-10000	-20280	TOOLS	LIB_DEV	main	factory	1	4	0.93	green		main	1	2	14:03	handoff: merged + pushed on his word
+building	2026-12-03_0923	-10800	-19880	TOOLS	LIB_DEV	stack-recorder	factory	5	14	0.74	gold	f1-08,f1-11,f1-12,f1-13,f1-14	stack-recorder	4	69	12:41	Tube: his 3 Dec order; f1-08 done; f1-11 split into f1-11/15/16; new bubbles f1-12 ener...
+building	2026-12-03_0923	-13840	-21400	TOOLS	LIB_GIF	sequential-runner	factory	6	14	1.00	gold	f1-03	sequential-runner	2	944	14:36	Sequence Launcher: build on a real open (the message goes to the card), Escape = next i...
+building	2026-12-03_0923	-13440	-21400	TOOLS	LIB_GIF	biggest-list	factory	4	9	0.97	gold	f1-11	biggest-list	1	130	14:23	f1-11: the biggest-GIFs list at the end of every log's index (top 30, MB, links) + page...
+building	2026-12-03_0923	-13040	-21400	TOOLS	LIB_GIF	stack-recorder	factory	41	22	0.93	red	f1-08,f1-11,ISSUE0047,ISSUE0050	stack-recorder	6	929	14:02	The tools log GIF_TOOLS_12_03_2026-0002 (16 tools, 12 MB) goes online on his word (its...
+building	2026-12-03_0923	-12320	-20280	BLOCKS	LIB_SHADERS	neon-reveal-plan	library	1	10	0.98	gold	f1-06	neon-reveal-plan	2	85	14:27	neon plan: the Python bench's native xbDrawGame needs the pass too (step 4: 90 min)
+building	2026-12-03_0923	-12320	-21400	SYSTEM	LIB_SYSTEM	main	toolshed	1	4	0.93	green		main	1	2	14:03	STATUS: merged + pushed 3 Dec
+building	2026-12-03_0923	-11920	-21400	SYSTEM	LIB_SYSTEM	stack-recorder	toolshed	8	17	0.74	red	f1-08,ISSUE0046,ISSUE0047,ISSUE0050,ISSUE0051	stack-recorder	5	110	12:41	ISSUES 0051: OXT-Beyond default colours half-inherited in the Python window (his look,...
+building	2026-12-03_0923	-13840	-20280	ENGINES	xtalk_py	binary-digest	tower	9	18	0.42	red	ISSUE0049	binary-digest	5	190	10:17	the screenRects (one line a monitor): the Game Player's window placing reads it
+plot	2026-12-03_1845	2026-12-03	1	-5160	-25920	5160	-15360	0	-20640	29	6	5	32	2026-12-03 18:45	2026-12-03 22:49
+block	2026-12-03_1845	LIB_DEV	TOOLS	-600	-20480	1
+block	2026-12-03_1845	LIB_GIF	TOOLS	920	-20480	1
+block	2026-12-03_1845	LIB_INPUT	BLOCKS	-2120	-20480	2
+block	2026-12-03_1845	LIB_PUBLIC	SYSTEM	-2120	-21200	1
+block	2026-12-03_1845	LIB_SYSTEM	SYSTEM	-600	-21200	1
+building	2026-12-03_1845	-400	-20280	TOOLS	LIB_DEV	night-3dec	factory	5	32	1.00	gold	f1-17,k1-01,k1-02,k1-03,k1-04,m1-01	night-3dec	12	252	22:49	Night handoff 3 Dec: merges, F-key run results, k1-04 (tools not showing)
+building	2026-12-03_1845	1120	-20280	TOOLS	LIB_GIF	sequential-runner	factory	12	22	0.95	gold	f1-17,k1-02	sequential-runner	6	906	22:32	Runner GIFs really get made: start ffmpeg with a Windows current folder (SQ.StartWin),...
+building	2026-12-03_1845	-1920	-20280	BLOCKS	LIB_INPUT	user-keybinds	library	8	14	0.48	gold	k1-01	user-keybinds	2	852	19:47	CATALOGUE: the Sequential Runner is the first app on user keybinds
+building	2026-12-03_1845	-1520	-20280	BLOCKS	LIB_INPUT	input-test-fixes	library	5	8	0.46	gold		input-test-fixes	1	48	19:42	Input.Profiles: sorted, Default first (the disk's folder order made t48 fail)
+building	2026-12-03_1845	-1920	-21000	SYSTEM	LIB_PUBLIC	main	toolshed	1	8	1.00	green		main	1	64	22:48	post: Sequential Runner, F11/F12 recording, user keybinds (3 Dec)
+building	2026-12-03_1845	-400	-21000	SYSTEM	LIB_SYSTEM	tube-keybinds	toolshed	5	20	0.49	gold	f1-17,k1-01,k1-02,k1-03,ISSUE0052	tube-keybinds	7	69	19:50	STATUS: k1-02 fixes, t48 per branch, k1-03
+plot	2026-12-06_1543	2026-12-06	0	97400	-25920	107720	-15360	102560	-20640	4	2	2	12	2026-12-06 15:43	2026-12-06 15:51
+block	2026-12-06_1543	LIB_BAT	TOOLS	101200	-20840	1
+block	2026-12-06_1543	LIB_PUBLIC	SYSTEM	102720	-20840	1
+building	2026-12-06_1543	101400	-20640	TOOLS	LIB_BAT	main	factory	2	9	0.30	green		main	1	172	15:43	forum_post.py: a push is also a post (LIB_PUBLIC/posts to the GitHub forums)
+building	2026-12-06_1543	102920	-20640	SYSTEM	LIB_PUBLIC	main	toolshed	2	12	0.39	green		main	3	62	15:51	posts: POSTED.tsv, 6 Dec push notes
+plot	2026-12-07_1857	2026-12-07	0	-131560	-52640	-121240	-42080	-126400	-47360	7	3	3	12	2026-12-07 18:57	2026-12-07 19:00
+block	2026-12-07_1857	LIB_DEV	TOOLS	-127760	-47200	1
+block	2026-12-07_1857	LIB_GIF	TOOLS	-126240	-47200	1
+block	2026-12-07_1857	LIB_SYSTEM	SYSTEM	-127760	-47920	1
+building	2026-12-07_1857	-127560	-47000	TOOLS	LIB_DEV	tools-show	factory	1	4	0.30	gold	k1-04	tools-show	1	2	18:57	Tube k1-04: built, waits for the owner's look
+building	2026-12-07_1857	-126040	-47000	TOOLS	LIB_GIF	tools-show	factory	3	12	0.33	gold	k1-04	tools-show	3	69	19:00	k1-04: any hidden tool counts as closed again (a second showing is already visible)
+building	2026-12-07_1857	-127560	-47720	SYSTEM	LIB_SYSTEM	tools-show	toolshed	2	11	0.33	gold	ISSUE0053	tools-show	3	28	19:00	ISSUES 0053: wording
+plot	2026-12-08_1742	2026-12-08	0	-93400	-52640	-83080	-42080	-88240	-47360	16	8	5	16	2026-12-08 17:42	2026-12-09 00:12
+block	2026-12-08_1742	LIB_DEV	TOOLS	-88840	-47200	3
+block	2026-12-08_1742	LIB_GIF	TOOLS	-87320	-47200	1
+block	2026-12-08_1742	LIB_MENU	BLOCKS	-90360	-47200	1
+block	2026-12-08_1742	LIB_PUBLIC	SYSTEM	-90360	-47920	1
+block	2026-12-08_1742	LIB_SYSTEM	SYSTEM	-88840	-47920	2
+building	2026-12-08_1742	-88640	-47000	TOOLS	LIB_DEV	main	factory	2	7	0.75	green	k1-03,k1-04	main	2	10	21:54	Tube k1-03 done (owner: GIF recording works well)
+building	2026-12-08_1742	-88240	-47000	TOOLS	LIB_DEV	raylib-record	factory	2	5	0.59	gold	k1-03	raylib-record	1	6	20:25	Tube k1-03: built (LIB_GIF raylib-record), waits for his try
+building	2026-12-08_1742	-87840	-47000	TOOLS	LIB_DEV	tools-show	factory	2	6	0.30	gold	f1-03,k1-04	tools-show	1	12	17:42	Tube: f1-03 done; k1-04 notes from the owner's 7 Dec runs
+building	2026-12-08_1742	-87120	-47000	TOOLS	LIB_GIF	raylib-record	factory	4	13	0.59	gold	k1-03	raylib-record	2	487	20:22	k1-03: no REC mark in rlgl_standalone (no EndDrawing); a note when the bridge skips pic...
+building	2026-12-08_1742	-90160	-47000	BLOCKS	LIB_MENU	menu-contrast	library	4	16	1.00	hotpink	m1-01	menu-contrast	3	1013	00:12	m1-01: menus are the system's white list (owner, 9 Dec): only the text colour counts; s...
+building	2026-12-08_1742	-90160	-47720	SYSTEM	LIB_PUBLIC	main	toolshed	3	10	0.75	green		main	2	45	21:55	POSTED: 2026-12-08_raylib_gif_recording
+building	2026-12-08_1742	-88640	-47720	SYSTEM	LIB_SYSTEM	main	toolshed	3	11	1.00	red	m1-01,ISSUE0051,ISSUE0053	main	4	9	00:12	ISSUES 0051: owner's answer, menus are the system's white list
+building	2026-12-08_1742	-88240	-47720	SYSTEM	LIB_SYSTEM	tools-show	toolshed	2	5	0.30	gold	ISSUE0053	tools-show	1	5	17:42	ISSUES 0053: BitEditor seen in a real run, AUDIO to confirm
+plot	2026-12-09_1614	2026-12-09	0	-55240	-52640	-44920	-42080	-50080	-47360	20	10	9	17	2026-12-09 16:14	2026-12-09 18:26
+block	2026-12-09_1614	LIB_DEV	TOOLS	-52200	-48280	1
+block	2026-12-09_1614	LIB_GIF	TOOLS	-50680	-48280	1
+block	2026-12-09_1614	LIB_LOADING_SCREEN	BLOCKS	-52200	-47560	1
+block	2026-12-09_1614	LIB_SCREENS	BLOCKS	-50680	-47560	1
+block	2026-12-09_1614	LIB_SHADERS	BLOCKS	-49160	-47560	2
+block	2026-12-09_1614	LIB_SYSTEM	SYSTEM	-49160	-48280	1
+block	2026-12-09_1614	Vibecode3D	ENGINES	-52200	-46840	1
+block	2026-12-09_1614	xt3D_Raylib_Livecode_Bridge	ENGINES	-50680	-46840	1
+block	2026-12-09_1614	xtalk_py	ENGINES	-49160	-46840	1
+building	2026-12-09_1614	-52000	-48080	TOOLS	LIB_DEV	main	factory	1	7	1.00	green		main	1	30	18:26	Game Player: the user's glow (Screens.Glow -> engine Neon.User), glow panel over the view
+building	2026-12-09_1614	-50480	-48080	TOOLS	LIB_GIF	main	factory	3	7	0.41	green	f1-06	main	1	39	16:35	f1-06 step 4: gif_log neon: on|off (default off = pictures as before); neon_try_on/off...
+building	2026-12-09_1614	-52000	-47360	BLOCKS	LIB_LOADING_SCREEN	main	library	1	7	0.35	green	f1-06	main	1	28	16:24	f1-06 step 3: Loading.Wipe + Loading.SetGlow: the reveal drives the host's Neon.Reveal...
+building	2026-12-09_1614	-50480	-47360	BLOCKS	LIB_SCREENS	main	library	2	11	1.00	green		main	1	444	18:26	Glow panel: ... > Options > Glow... (on, amount, size, thin lines, wipe; kept in LIB_CO...
+building	2026-12-09_1614	-48960	-47360	BLOCKS	LIB_SHADERS	main	library	4	17	1.00	green	f1-06	main	4	461	18:26	Neon glow: the user's settings (glow panel): amount, size, thin lines brighter, wipe; u...
+building	2026-12-09_1614	-48560	-47360	BLOCKS	LIB_SHADERS	neon-reveal-plan	library	1	5	0.30	gold	f1-06	neon-reveal-plan	1	7	16:14	f1-06: his four answers (wipes as suggested, glow stays on, XT stand-in, soft like Vect...
+building	2026-12-09_1614	-48960	-48080	SYSTEM	LIB_SYSTEM	main	toolshed	3	9	0.45	green	f1-06,ISSUE0054	main	2	24	16:43	ISSUES 0054: neon traps (empty = 0; shader files on wsl paths)
+building	2026-12-09_1614	-52000	-46640	ENGINES	Vibecode3D	main	tower	1	12	1.00	green	f1-06	main	3	71	18:26	Neon glow: the user's settings (glow panel): amount, size, thin lines brighter, wipe; u...
+building	2026-12-09_1614	-50480	-46640	ENGINES	xt3D_Raylib_Livecode_Bridge	master	tower	2	17	1.00	green	f1-06	master	4	370	18:26	Neon glow: the user's settings (glow panel): amount, size, thin lines brighter, wipe; u...
+building	2026-12-09_1614	-48960	-46640	ENGINES	xtalk_py	main	tower	1	8	0.35	green	f1-06	main	2	13	16:24	native xbDrawGame signature after the xbShrink change (checked line by line)
+plot	2026-12-09_2341	2026-12-09	1	-43320	-52640	-33000	-42080	-38160	-47360	3	2	2	11	2026-12-09 23:41	2026-12-09 23:54
+block	2026-12-09_2341	LIB_DEV	TOOLS	-39520	-47560	1
+block	2026-12-09_2341	LIB_PUBLIC	SYSTEM	-38000	-47560	1
+building	2026-12-09_2341	-39320	-47360	TOOLS	LIB_DEV	main	factory	4	9	0.45	green	f1-06,f1-07	main	1	110	23:54	Tube: f1-06 done; f1-07 = per-game glow then galleries, at the top; handoff for 10 Dec
+building	2026-12-09_2341	-37800	-47360	SYSTEM	LIB_PUBLIC	main	toolshed	2	11	0.31	green		main	2	90	23:41	POSTED: neon glow post on the OXTBox forum (discussion 8)
+plot	2026-12-10_1639	2026-12-10	0	-17080	-52640	-6760	-42080	-11920	-47360	11	8	8	13	2026-12-10 16:39	2026-12-10 16:44
+block	2026-12-10_1639	LIB_CONFIG	BLOCKS	-14040	-47560	1
+block	2026-12-10_1639	LIB_DEV	TOOLS	-11000	-47560	1
+block	2026-12-10_1639	LIB_GIF	TOOLS	-14040	-48280	1
+block	2026-12-10_1639	LIB_SCREENS	BLOCKS	-12520	-47560	1
+block	2026-12-10_1639	LIB_SYSTEM	SYSTEM	-12520	-48280	1
+block	2026-12-10_1639	Vibecode3D	ENGINES	-14040	-46840	1
+block	2026-12-10_1639	xt3D_Raylib_Livecode_Bridge	ENGINES	-12520	-46840	1
+block	2026-12-10_1639	xtalk_py	ENGINES	-11000	-46840	1
+building	2026-12-10_1639	-13840	-47360	BLOCKS	LIB_CONFIG	glow-per-game	library	3	6	0.30	gold	f1-07	glow-per-game	1	21	16:39	Config.Clear: forget a whole section and its file (f1-07)
+building	2026-12-10_1639	-10800	-47360	TOOLS	LIB_DEV	glow-per-game	factory	1	4	0.30	gold	f1-07	glow-per-game	1	4	16:39	Game Player: says which game the Glow panel is for (f1-07)
+building	2026-12-10_1639	-13840	-48080	TOOLS	LIB_GIF	glow-per-game	factory	1	6	0.30	gold	f1-07	glow-per-game	1	14	16:39	gif_log: recordings use the standard settings, never the person's own (f1-07)
+building	2026-12-10_1639	-12320	-47360	BLOCKS	LIB_SCREENS	glow-per-game	library	3	13	0.36	gold	f1-07	glow-per-game	2	371	16:44	Glow panel: no THIS GAME ONLY row where no game was named; tests
+building	2026-12-10_1639	-12320	-48080	SYSTEM	LIB_SYSTEM	glow-per-game	toolshed	4	9	0.36	gold	f1-07,ISSUE0055	glow-per-game	2	40	16:44	ISSUES 0055, 0056: counts
+building	2026-12-10_1639	-13840	-46640	ENGINES	Vibecode3D	glow-per-game	tower	1	6	0.30	gold	ISSUE0055	glow-per-game	1	11	16:39	Neon.Reset: every game starts with a clean glow state (ISSUES 0055)
+building	2026-12-10_1639	-12320	-46640	ENGINES	xt3D_Raylib_Livecode_Bridge	glow-per-game	tower	2	6	0.30	gold	f1-07	glow-per-game	1	17	16:39	xRay bench: says which game the Glow panel is for; engine regenerated with Neon.Reset (...
+building	2026-12-10_1639	-10800	-46640	ENGINES	xtalk_py	glow-per-game	tower	6	10	0.36	gold	ISSUE0056	glow-per-game	2	53	16:44	test: delete file in a real app window
+plot	2026-12-10_2200	2026-12-10	1	-5160	-52640	5160	-42080	0	-47360	4	3	3	10	2026-12-10 22:00	2026-12-10 22:01
+block	2026-12-10_2200	LIB_DEV	TOOLS	-1360	-47200	1
+block	2026-12-10_2200	LIB_PUBLIC	SYSTEM	160	-47200	1
+block	2026-12-10_2200	LIB_SYSTEM	SYSTEM	-1360	-47920	1
+building	2026-12-10_2200	-1160	-47000	TOOLS	LIB_DEV	glow-per-game	factory	5	8	0.30	gold	f1-07,f1-18	glow-per-game	1	62	22:00	Tube: f1-07 done; f1-18 Re-create xt3d Neon Gifs at the top; handoff for 11 Dec
+building	2026-12-10_2200	360	-47000	SYSTEM	LIB_PUBLIC	main	toolshed	2	10	0.31	green		main	2	49	22:01	POSTED: 10 Dec post
+building	2026-12-10_2200	-1160	-47720	SYSTEM	LIB_SYSTEM	glow-per-game	toolshed	4	6	0.30	gold	f1-07,ISSUE0055	glow-per-game	1	15	22:00	STATUS, ISSUES 0055 0056: f1-07 merged
+plot	2026-12-11_0912	2026-12-11	0	21080	-52640	31400	-42080	26240	-47360	9	2	2	17	2026-12-11 09:12	2026-12-11 10:13
+block	2026-12-11_0912	LIB_GIF	TOOLS	24880	-47560	1
+block	2026-12-11_0912	LIB_SYSTEM	SYSTEM	26400	-47560	1
+building	2026-12-11_0912	25080	-47360	TOOLS	LIB_GIF	key-replay	factory	5	17	1.00	gold	f1-18	key-replay	4	409	10:13	gif_log: game_play replay, the owner's own key presses from a Sequential Runner log (ru...
+building	2026-12-11_0912	26600	-47360	SYSTEM	LIB_SYSTEM	neon-gallery	toolshed	1	15	1.00	gold	f1-18	neon-gallery	5	23	10:13	STATUS: key replay tried
+plot	2026-12-11_1321	2026-12-11	1	33000	-52640	43320	-42080	38160	-47360	1	1	1	9	2026-12-11 13:21	2026-12-11 13:21
+block	2026-12-11_1321	LIB_GIF	TOOLS	37560	-47560	1
+building	2026-12-11_1321	37760	-47360	TOOLS	LIB_GIF	key-replay	factory	3	9	0.30	gold		key-replay	1	116	13:21	replay for every game: settings, a control run, Sonnet Rain's recording by its right name
+road	LIB_SYSTEM	SYSTEM	0	2026-11-13_0026	2026-11-13_0544	27000,58240 27000,52812 38920,52812 38920,58960
+road	LIB_SYSTEM	SYSTEM	0	2026-11-13_0544	2026-11-13_1045	38920,58960 38920,52812 51600,52812 51600,58960
+road	LIB_SYSTEM	SYSTEM	0	2026-11-13_1045	2026-11-13_2212	51600,58960 51600,52812 55670,52812 55670,38510 38920,38510 38920,45240
+road	LIB_SYSTEM	SYSTEM	0	2026-11-13_2212	2026-11-14_0743	38920,45240 38920,38510 43492,38510 43492,52812 65160,52812 65160,58600
+road	LIB_SYSTEM	SYSTEM	0	2026-11-14_0743	2026-11-14_1809	65160,58600 65160,52812 78600,52812 78600,58600
+road	LIB_SYSTEM	SYSTEM	0	2026-11-14_1809	2026-11-15_0311	78600,58600 78600,52812 101040,52812 101040,56880
+road	LIB_SYSTEM	SYSTEM	0	2026-11-15_0311	2026-11-16_0536	101040,56880 101040,52812 107892,52812 107892,26092 -127920,26092 -127920,31520
+road	LIB_SYSTEM	SYSTEM	0	2026-11-16_0536	2026-11-17_0910	-127920,31520 -127920,26092 -90520,26092 -90520,31880
+road	LIB_SYSTEM	SYSTEM	0	2026-11-17_0910	2026-11-17_1845	-90520,31880 -90520,26092 -77840,26092 -77840,31520
+road	LIB_SYSTEM	SYSTEM	0	2026-11-17_1845	2026-11-18_0730	-77840,31520 -77840,26092 -52360,26092 -52360,30160
+road	LIB_SYSTEM	SYSTEM	0	2026-11-18_0730	2026-11-19_0310	-52360,30160 -52360,26092 -13440,26092 -13440,31880
+road	LIB_SYSTEM	SYSTEM	0	2026-11-19_0310	2026-11-19_0846	-13440,31880 -13440,26092 760,26092 760,29920
+road	LIB_SYSTEM	SYSTEM	0	2026-11-19_0846	2026-11-20_0413	760,29920 760,26092 24720,26092 24720,30440
+road	LIB_SYSTEM	SYSTEM	0	2026-11-20_0413	2026-11-21_1144	24720,30440 24720,26092 65160,26092 65160,32600
+road	LIB_SYSTEM	SYSTEM	0	2026-11-21_1144	2026-11-22_0804	65160,32600 65160,26092 102560,26092 102560,31880
+road	LIB_SYSTEM	SYSTEM	0	2026-11-22_0804	2026-11-22_1804	102560,31880 102560,26092 112200,26092 112200,31520
+road	LIB_SYSTEM	SYSTEM	0	2026-11-22_1804	2026-11-23_1222	112200,31520 112200,26092 119812,26092 119812,-628 -112200,-628 -112200,800
+road	LIB_SYSTEM	SYSTEM	0	2026-11-23_1222	2026-11-24_2118	-112200,800 -112200,-628 -74800,-628 -74800,5520
+road	LIB_SYSTEM	SYSTEM	0	2026-11-24_2118	2026-11-25_1049	-74800,5520 -74800,-628 -49320,-628 -49320,5120
+road	LIB_SYSTEM	SYSTEM	0	2026-11-25_1049	2026-11-26_0707	-49320,5120 -49320,-628 -12680,-628 -12680,2760
+road	LIB_SYSTEM	SYSTEM	0	2026-11-26_0707	2026-11-28_0541	-12680,2760 -12680,-628 65160,-628 65160,5120
+road	LIB_SYSTEM	SYSTEM	0	2026-11-28_0541	2026-11-28_1220	65160,5120 65160,-628 74800,-628 74800,4560
+road	LIB_SYSTEM	SYSTEM	0	2026-11-28_1220	2026-11-29_0840	74800,4560 74800,-628 104840,-628 104840,3960
+road	LIB_SYSTEM	SYSTEM	0	2026-11-29_0840	2026-11-30_0801	104840,3960 104840,-628 107892,-628 107892,-27348 -126400,-27348 -126400,-21200
+road	LIB_SYSTEM	SYSTEM	0	2026-11-30_0801	2026-11-30_1621	-126400,-21200 -126400,-27348 -114480,-27348 -114480,-21600
+road	LIB_SYSTEM	SYSTEM	0	2026-11-30_1621	2026-12-01_1207	-114480,-21600 -114480,-27348 -87480,-27348 -87480,-21600
+road	LIB_SYSTEM	SYSTEM	0	2026-12-01_1207	2026-12-02_0608	-87480,-21600 -87480,-27348 -50840,-27348 -50840,-21200
+road	LIB_SYSTEM	SYSTEM	0	2026-12-02_0608	2026-12-02_1225	-50840,-21200 -50840,-27348 -39680,-27348 -39680,-22160
+road	LIB_SYSTEM	SYSTEM	0	2026-12-02_1225	2026-12-03_0923	-39680,-22160 -39680,-27348 -11920,-27348 -11920,-21600
+road	LIB_SYSTEM	SYSTEM	0	2026-12-03_0923	2026-12-03_1845	-11920,-21600 -11920,-27348 0,-27348 0,-21200
+road	LIB_SYSTEM	SYSTEM	0	2026-12-03_1845	2026-12-07_1857	0,-21200 0,-27348 5332,-27348 5332,-54068 -127160,-54068 -127160,-47920
+road	LIB_SYSTEM	SYSTEM	0	2026-12-07_1857	2026-12-08_1742	-127160,-47920 -127160,-54068 -88240,-54068 -88240,-47920
+road	LIB_SYSTEM	SYSTEM	0	2026-12-08_1742	2026-12-09_1614	-88240,-47920 -88240,-54068 -48560,-54068 -48560,-48280
+road	LIB_SYSTEM	SYSTEM	0	2026-12-09_1614	2026-12-10_1639	-48560,-48280 -48560,-54068 -11920,-54068 -11920,-48280
+road	LIB_SYSTEM	SYSTEM	0	2026-12-10_1639	2026-12-10_2200	-11920,-48280 -11920,-54068 -760,-54068 -760,-47920
+road	LIB_SYSTEM	SYSTEM	0	2026-12-10_2200	2026-12-11_0912	-760,-47920 -760,-54068 27000,-54068 27000,-47560
+road	LIB_DEV	TOOLS	1	2026-11-14_0743	2026-11-14_1809	66680,59320 66680,52836 78600,52836 78600,59320
+road	LIB_DEV	TOOLS	1	2026-11-14_1809	2026-11-15_0311	78600,59320 78600,52836 99520,52836 99520,58000
+road	LIB_DEV	TOOLS	1	2026-11-15_0311	2026-11-16_0536	99520,58000 99520,52836 107916,52836 107916,26116 -127920,26116 -127920,32240
+road	LIB_DEV	TOOLS	1	2026-11-16_0536	2026-11-17_0910	-127920,32240 -127920,26116 -85960,26116 -85960,32600
+road	LIB_DEV	TOOLS	1	2026-11-17_0910	2026-11-17_1845	-85960,32600 -85960,26116 -74800,26116 -74800,32240
+road	LIB_DEV	TOOLS	1	2026-11-17_1845	2026-11-18_0730	-74800,32240 -74800,26116 -52360,26116 -52360,31280
+road	LIB_DEV	TOOLS	1	2026-11-18_0730	2026-11-19_0310	-52360,31280 -52360,26116 -10400,26116 -10400,32600
+road	LIB_DEV	TOOLS	1	2026-11-19_0310	2026-11-19_0846	-10400,32600 -10400,26116 760,26116 760,31440
+road	LIB_DEV	TOOLS	1	2026-11-19_0846	2026-11-20_0413	760,31440 760,26116 23200,26116 23200,31160
+road	LIB_DEV	TOOLS	1	2026-11-20_0413	2026-11-20_1843	23200,31160 23200,26116 36640,26116 36640,31880
+road	LIB_DEV	TOOLS	1	2026-11-20_1843	2026-11-21_2008	36640,31880 36640,26116 76320,26116 76320,32600
+road	LIB_DEV	TOOLS	1	2026-11-21_2008	2026-11-22_0804	76320,32600 76320,26116 101040,26116 101040,32600
+road	LIB_DEV	TOOLS	1	2026-11-22_0804	2026-11-22_1804	101040,32600 101040,26116 113720,26116 113720,32240
+road	LIB_DEV	TOOLS	1	2026-11-22_1804	2026-11-23_0510	113720,32240 113720,26116 119836,26116 119836,-604 -127920,-604 -127920,5160
+road	LIB_DEV	TOOLS	1	2026-11-23_0510	2026-11-23_1222	-127920,5160 -127920,-604 -116760,-604 -116760,800
+road	LIB_DEV	TOOLS	1	2026-11-23_1222	2026-11-24_2118	-116760,800 -116760,-604 -77840,-604 -77840,5520
+road	LIB_DEV	TOOLS	1	2026-11-24_2118	2026-11-26_0707	-77840,5520 -77840,-604 -14200,-604 -14200,2760
+road	LIB_DEV	TOOLS	1	2026-11-26_0707	2026-11-27_1706	-14200,2760 -14200,-604 26240,-604 26240,3360
+road	LIB_DEV	TOOLS	1	2026-11-27_1706	2026-11-28_0541	26240,3360 26240,-604 63640,-604 63640,5120
+road	LIB_DEV	TOOLS	1	2026-11-28_0541	2026-11-28_1220	63640,5120 63640,-604 76320,-604 76320,5680
+road	LIB_DEV	TOOLS	1	2026-11-28_1220	2026-11-29_0840	76320,5680 76320,-604 100280,-604 100280,3960
+road	LIB_DEV	TOOLS	1	2026-11-29_0840	2026-11-30_0801	100280,3960 100280,-604 107916,-604 107916,-27324 -124880,-27324 -124880,-20480
+road	LIB_DEV	TOOLS	1	2026-11-30_0801	2026-11-30_1621	-124880,-20480 -124880,-27324 -112960,-27324 -112960,-20480
+road	LIB_DEV	TOOLS	1	2026-11-30_1621	2026-12-02_1225	-112960,-20480 -112960,-27324 -39680,-27324 -39680,-21040
+road	LIB_DEV	TOOLS	1	2026-12-02_1225	2026-12-03_0923	-39680,-21040 -39680,-27324 -10400,-27324 -10400,-20480
+road	LIB_DEV	TOOLS	1	2026-12-03_0923	2026-12-03_1845	-10400,-20480 -10400,-27324 0,-27324 0,-20480
+road	LIB_DEV	TOOLS	1	2026-12-03_1845	2026-12-07_1857	0,-20480 0,-27324 5356,-27324 5356,-54044 -127160,-54044 -127160,-47200
+road	LIB_DEV	TOOLS	1	2026-12-07_1857	2026-12-08_1742	-127160,-47200 -127160,-54044 -88240,-54044 -88240,-47200
+road	LIB_DEV	TOOLS	1	2026-12-08_1742	2026-12-09_1614	-88240,-47200 -88240,-54044 -51600,-54044 -51600,-48280
+road	LIB_DEV	TOOLS	1	2026-12-09_1614	2026-12-09_2341	-51600,-48280 -51600,-54044 -38920,-54044 -38920,-47560
+road	LIB_DEV	TOOLS	1	2026-12-09_2341	2026-12-10_1639	-38920,-47560 -38920,-54044 -10400,-54044 -10400,-47560
+road	LIB_DEV	TOOLS	1	2026-12-10_1639	2026-12-10_2200	-10400,-47560 -10400,-54044 -760,-54044 -760,-47200
+road	LIB_GAMES	GAMES	2	2026-11-11_1324	2026-11-12_0403	-39680,59320 -39680,52859 -10400,52859 -10400,59680
+road	LIB_GAMES	GAMES	2	2026-11-12_0403	2026-11-12_1607	-10400,59680 -10400,52859 0,52859 0,60240
+road	LIB_GAMES	GAMES	2	2026-11-12_1607	2026-11-13_0026	0,60240 0,52859 28520,52859 28520,60400
+road	LIB_GAMES	GAMES	2	2026-11-13_0026	2026-11-13_1045	28520,60400 28520,52859 48560,52859 48560,59680
+road	LIB_GAMES	GAMES	2	2026-11-13_1045	2026-11-13_1718	48560,59680 48560,52859 55788,52859 55788,38628 26240,38628 26240,47160
+road	LIB_GAMES	GAMES	2	2026-11-13_1718	2026-11-13_2212	26240,47160 26240,38628 37400,38628 37400,48280
+road	LIB_GAMES	GAMES	2	2026-11-13_2212	2026-11-14_0743	37400,48280 37400,38628 43539,38628 43539,52859 66680,52859 66680,60040
+road	LIB_GAMES	GAMES	2	2026-11-14_0743	2026-11-14_1809	66680,60040 66680,52859 75560,52859 75560,60040
+road	LIB_GAMES	GAMES	2	2026-11-14_1809	2026-11-15_0311	75560,60040 75560,52859 104080,52859 104080,61360
+road	LIB_GAMES	GAMES	2	2026-11-15_0311	2026-11-16_0536	104080,61360 104080,52859 107939,52859 107939,26139 -124880,26139 -124880,33680
+road	LIB_GAMES	GAMES	2	2026-11-16_0536	2026-11-16_1930	-124880,33680 -124880,26139 -116000,26139 -116000,33320
+road	LIB_GAMES	GAMES	2	2026-11-16_1930	2026-11-17_0910	-116000,33320 -116000,26139 -89000,26139 -89000,33320
+road	LIB_GAMES	GAMES	2	2026-11-17_0910	2026-11-17_1845	-89000,33320 -89000,26139 -76320,26139 -76320,33680
+road	LIB_GAMES	GAMES	2	2026-11-17_1845	2026-11-18_0730	-76320,33680 -76320,26139 -47800,26139 -47800,34640
+road	LIB_GAMES	GAMES	2	2026-11-18_0730	2026-11-19_0310	-47800,34640 -47800,26139 -10400,26139 -10400,33320
+road	LIB_GAMES	GAMES	2	2026-11-19_0310	2026-11-19_0846	-10400,33320 -10400,26139 -760,26139 -760,34480
+road	LIB_GAMES	GAMES	2	2026-11-19_0846	2026-11-20_0413	-760,34480 -760,26139 27760,26139 27760,34760
+road	LIB_GAMES	GAMES	2	2026-11-20_0413	2026-11-20_1843	27760,34760 27760,26139 38160,26139 38160,33320
+road	LIB_GAMES	GAMES	2	2026-11-20_1843	2026-11-21_2008	38160,33320 38160,26139 76320,26139 76320,33320
+road	LIB_GAMES	GAMES	2	2026-11-21_2008	2026-11-22_1804	76320,33320 76320,26139 116760,26139 116760,33680
+road	LIB_GAMES	GAMES	2	2026-11-22_1804	2026-11-23_0510	116760,33680 116760,26139 119859,26139 119859,-581 -124880,-581 -124880,6600
+road	LIB_GAMES	GAMES	2	2026-11-23_0510	2026-11-23_1222	-124880,6600 -124880,-581 -112200,-581 -112200,8960
+road	LIB_GAMES	GAMES	2	2026-11-23_1222	2026-11-24_1741	-112200,8960 -112200,-581 -89000,-581 -89000,5880
+road	LIB_GAMES	GAMES	2	2026-11-24_1741	2026-11-25_1049	-89000,5880 -89000,-581 -49320,-581 -49320,6240
+road	LIB_GAMES	GAMES	2	2026-11-25_1049	2026-11-26_0707	-49320,6240 -49320,-581 -11160,-581 -11160,7400
+road	LIB_GAMES	GAMES	2	2026-11-26_0707	2026-11-27_1706	-11160,7400 -11160,-581 27760,-581 27760,7200
+road	LIB_GAMES	GAMES	2	2026-11-27_1706	2026-11-30_0801	27760,7200 27760,-581 31619,-581 31619,-27301 -127920,-27301 -127920,-20480
+road	xt3D_Raylib_Livecode_Bridge	ENGINES	3	2026-11-11_0826	2026-11-11_1324	-50080,59320 -50080,52883 -38160,52883 -38160,60040
+road	xt3D_Raylib_Livecode_Bridge	ENGINES	3	2026-11-11_1324	2026-11-12_0403	-38160,60040 -38160,52883 -13440,52883 -13440,59680
+road	xt3D_Raylib_Livecode_Bridge	ENGINES	3	2026-11-12_0403	2026-11-13_2212	-13440,59680 -13440,52883 -6517,52883 -6517,38687 35880,38687 35880,48280
+road	xt3D_Raylib_Livecode_Bridge	ENGINES	3	2026-11-13_2212	2026-11-14_0743	35880,48280 35880,38687 43563,38687 43563,52883 63640,52883 63640,60040
+road	xt3D_Raylib_Livecode_Bridge	ENGINES	3	2026-11-14_0743	2026-11-15_0311	63640,60040 63640,52883 101040,52883 101040,61360
+road	xt3D_Raylib_Livecode_Bridge	ENGINES	3	2026-11-15_0311	2026-11-16_0536	101040,61360 101040,52883 107963,52883 107963,26163 -127920,26163 -127920,33680
+road	xt3D_Raylib_Livecode_Bridge	ENGINES	3	2026-11-16_0536	2026-11-17_1845	-127920,33680 -127920,26163 -79360,26163 -79360,33680
+road	xt3D_Raylib_Livecode_Bridge	ENGINES	3	2026-11-17_1845	2026-11-18_0730	-79360,33680 -79360,26163 -52360,26163 -52360,34640
+road	xt3D_Raylib_Livecode_Bridge	ENGINES	3	2026-11-18_0730	2026-11-19_0310	-52360,34640 -52360,26163 -11920,26163 -11920,33320
+road	xt3D_Raylib_Livecode_Bridge	ENGINES	3	2026-11-19_0310	2026-11-19_0846	-11920,33320 -11920,26163 -2280,26163 -2280,34480
+road	xt3D_Raylib_Livecode_Bridge	ENGINES	3	2026-11-19_0846	2026-11-20_0413	-2280,34480 -2280,26163 23200,26163 23200,34760
+road	xt3D_Raylib_Livecode_Bridge	ENGINES	3	2026-11-20_0413	2026-11-22_0804	23200,34760 23200,26163 101040,26163 101040,33320
+road	xt3D_Raylib_Livecode_Bridge	ENGINES	3	2026-11-22_0804	2026-11-22_1804	101040,33320 101040,26163 113720,26163 113720,33680
+road	xt3D_Raylib_Livecode_Bridge	ENGINES	3	2026-11-22_1804	2026-11-23_0510	113720,33680 113720,26163 119883,26163 119883,-557 -126400,-557 -126400,6600
+road	xt3D_Raylib_Livecode_Bridge	ENGINES	3	2026-11-23_0510	2026-11-23_1222	-126400,6600 -126400,-557 -115240,-557 -115240,8960
+road	xt3D_Raylib_Livecode_Bridge	ENGINES	3	2026-11-23_1222	2026-11-26_0707	-115240,8960 -115240,-557 -14200,-557 -14200,7400
+road	xt3D_Raylib_Livecode_Bridge	ENGINES	3	2026-11-26_0707	2026-11-27_1706	-14200,7400 -14200,-557 24720,-557 24720,7200
+road	xt3D_Raylib_Livecode_Bridge	ENGINES	3	2026-11-27_1706	2026-11-28_0541	24720,7200 24720,-557 63640,-557 63640,6240
+road	xt3D_Raylib_Livecode_Bridge	ENGINES	3	2026-11-28_0541	2026-11-28_1220	63640,6240 63640,-557 74800,-557 74800,6800
+road	xt3D_Raylib_Livecode_Bridge	ENGINES	3	2026-11-28_1220	2026-11-29_0840	74800,6800 74800,-557 100280,-557 100280,7000
+road	xt3D_Raylib_Livecode_Bridge	ENGINES	3	2026-11-29_0840	2026-11-30_1621	100280,7000 100280,-557 107963,-557 107963,-27277 -116000,-27277 -116000,-20480
+road	xt3D_Raylib_Livecode_Bridge	ENGINES	3	2026-11-30_1621	2026-12-01_1207	-116000,-20480 -116000,-27277 -89000,-27277 -89000,-20480
+road	xt3D_Raylib_Livecode_Bridge	ENGINES	3	2026-12-01_1207	2026-12-02_0608	-89000,-20480 -89000,-27277 -50840,-27277 -50840,-20480
+road	xt3D_Raylib_Livecode_Bridge	ENGINES	3	2026-12-02_0608	2026-12-02_1225	-50840,-20480 -50840,-27277 -39680,-27277 -39680,-19920
+road	xt3D_Raylib_Livecode_Bridge	ENGINES	3	2026-12-02_1225	2026-12-09_1614	-39680,-19920 -39680,-27277 -32757,-27277 -32757,-53997 -50080,-53997 -50080,-46840
+road	xt3D_Raylib_Livecode_Bridge	ENGINES	3	2026-12-09_1614	2026-12-10_1639	-50080,-46840 -50080,-53997 -11920,-53997 -11920,-46840
+road	xtalk_py	ENGINES	4	2026-11-11_1324	2026-11-12_0403	-36640,60040 -36640,52907 -11920,52907 -11920,59680
+road	xtalk_py	ENGINES	4	2026-11-12_0403	2026-11-12_1607	-11920,59680 -11920,52907 -1520,52907 -1520,60240
+road	xtalk_py	ENGINES	4	2026-11-12_1607	2026-11-13_0026	-1520,60240 -1520,52907 25480,52907 25480,60400
+road	xtalk_py	ENGINES	4	2026-11-13_0026	2026-11-14_0743	25480,60400 25480,52907 65160,52907 65160,60040
+road	xtalk_py	ENGINES	4	2026-11-14_0743	2026-11-15_0311	65160,60040 65160,52907 102560,52907 102560,61360
+road	xtalk_py	ENGINES	4	2026-11-15_0311	2026-11-18_0730	102560,61360 102560,52907 107987,52907 107987,26187 -50840,26187 -50840,34640
+road	xtalk_py	ENGINES	4	2026-11-18_0730	2026-11-20_0413	-50840,34640 -50840,26187 24720,26187 24720,34760
+road	xtalk_py	ENGINES	4	2026-11-20_0413	2026-11-21_1144	24720,34760 24720,26187 63640,26187 63640,32600
+road	xtalk_py	ENGINES	4	2026-11-21_1144	2026-11-21_2008	63640,32600 63640,26187 74800,26187 74800,33320
+road	xtalk_py	ENGINES	4	2026-11-21_2008	2026-11-22_0804	74800,33320 74800,26187 102560,26187 102560,33320
+road	xtalk_py	ENGINES	4	2026-11-22_0804	2026-11-22_1804	102560,33320 102560,26187 115240,26187 115240,33680
+road	xtalk_py	ENGINES	4	2026-11-22_1804	2026-11-24_2118	115240,33680 115240,26187 119907,26187 119907,-533 -77840,-533 -77840,6240
+road	xtalk_py	ENGINES	4	2026-11-24_2118	2026-11-25_1049	-77840,6240 -77840,-533 -50840,-533 -50840,6240
+road	xtalk_py	ENGINES	4	2026-11-25_1049	2026-11-26_0707	-50840,6240 -50840,-533 -12680,-533 -12680,7400
+road	xtalk_py	ENGINES	4	2026-11-26_0707	2026-11-27_1706	-12680,7400 -12680,-533 26240,-533 26240,7200
+road	xtalk_py	ENGINES	4	2026-11-27_1706	2026-11-28_0541	26240,7200 26240,-533 65160,-533 65160,6240
+road	xtalk_py	ENGINES	4	2026-11-28_0541	2026-11-28_1220	65160,6240 65160,-533 76320,-533 76320,6800
+road	xtalk_py	ENGINES	4	2026-11-28_1220	2026-11-29_0840	76320,6800 76320,-533 101800,-533 101800,7000
+road	xtalk_py	ENGINES	4	2026-11-29_0840	2026-11-30_1621	101800,7000 101800,-533 107987,-533 107987,-27253 -114480,-27253 -114480,-20480
+road	xtalk_py	ENGINES	4	2026-11-30_1621	2026-12-01_1207	-114480,-20480 -114480,-27253 -87480,-27253 -87480,-20480
+road	xtalk_py	ENGINES	4	2026-12-01_1207	2026-12-02_0608	-87480,-20480 -87480,-27253 -49320,-27253 -49320,-20480
+road	xtalk_py	ENGINES	4	2026-12-02_0608	2026-12-02_1225	-49320,-20480 -49320,-27253 -38160,-27253 -38160,-19920
+road	xtalk_py	ENGINES	4	2026-12-02_1225	2026-12-03_0923	-38160,-19920 -38160,-27253 -13440,-27253 -13440,-20480
+road	xtalk_py	ENGINES	4	2026-12-03_0923	2026-12-09_1614	-13440,-20480 -13440,-27253 -6493,-27253 -6493,-53973 -48560,-53973 -48560,-46840
+road	xtalk_py	ENGINES	4	2026-12-09_1614	2026-12-10_1639	-48560,-46840 -48560,-53973 -10400,-53973 -10400,-46840
+road	LIB_PUBLIC	SYSTEM	5	2026-11-13_0026	2026-11-14_1809	25480,58240 25480,52930 77080,52930 77080,58600
+road	LIB_PUBLIC	SYSTEM	5	2026-11-14_1809	2026-11-15_0311	77080,58600 77080,52930 99520,52930 99520,56880
+road	LIB_PUBLIC	SYSTEM	5	2026-11-15_0311	2026-11-16_0536	99520,56880 99520,52930 108010,52930 108010,26210 -129440,26210 -129440,31520
+road	LIB_PUBLIC	SYSTEM	5	2026-11-16_0536	2026-11-18_0730	-129440,31520 -129440,26210 -53880,26210 -53880,30160
+road	LIB_PUBLIC	SYSTEM	5	2026-11-18_0730	2026-11-19_0846	-53880,30160 -53880,26210 -760,26210 -760,29920
+road	LIB_PUBLIC	SYSTEM	5	2026-11-19_0846	2026-11-20_0413	-760,29920 -760,26210 23200,26210 23200,30440
+road	LIB_PUBLIC	SYSTEM	5	2026-11-20_0413	2026-11-21_2008	23200,30440 23200,26210 77840,26210 77840,31880
+road	LIB_PUBLIC	SYSTEM	5	2026-11-21_2008	2026-11-23_1222	77840,31880 77840,26210 81770,26210 81770,-510 -113720,-510 -113720,800
+road	LIB_PUBLIC	SYSTEM	5	2026-11-23_1222	2026-11-24_2118	-113720,800 -113720,-510 -76320,-510 -76320,5520
+road	LIB_PUBLIC	SYSTEM	5	2026-11-24_2118	2026-11-29_0840	-76320,5520 -76320,-510 103320,-510 103320,3960
+road	LIB_PUBLIC	SYSTEM	5	2026-11-29_0840	2026-11-30_1621	103320,3960 103320,-510 108010,-510 108010,-27230 -116000,-27230 -116000,-21600
+road	LIB_PUBLIC	SYSTEM	5	2026-11-30_1621	2026-12-01_1207	-116000,-21600 -116000,-27230 -89000,-27230 -89000,-21600
+road	LIB_PUBLIC	SYSTEM	5	2026-12-01_1207	2026-12-02_1225	-89000,-21600 -89000,-27230 -36640,-27230 -36640,-21040
+road	LIB_PUBLIC	SYSTEM	5	2026-12-02_1225	2026-12-03_1845	-36640,-21040 -36640,-27230 -1520,-27230 -1520,-21200
+road	LIB_PUBLIC	SYSTEM	5	2026-12-03_1845	2026-12-06_1543	-1520,-21200 -1520,-27230 103320,-27230 103320,-20840
+road	LIB_PUBLIC	SYSTEM	5	2026-12-06_1543	2026-12-08_1742	103320,-20840 103320,-27230 108010,-27230 108010,-53950 -89760,-53950 -89760,-47920
+road	LIB_PUBLIC	SYSTEM	5	2026-12-08_1742	2026-12-09_2341	-89760,-47920 -89760,-53950 -37400,-53950 -37400,-47560
+road	LIB_PUBLIC	SYSTEM	5	2026-12-09_2341	2026-12-10_2200	-37400,-47560 -37400,-53950 760,-53950 760,-47200
+road	LIB_BIT	BLOCKS	6	2026-11-11_1324	2026-11-12_0403	-38160,59320 -38160,52954 -13440,52954 -13440,58960
+road	LIB_BIT	BLOCKS	6	2026-11-12_0403	2026-11-12_1607	-13440,58960 -13440,52954 -1520,52954 -1520,59120
+road	LIB_BIT	BLOCKS	6	2026-11-12_1607	2026-11-14_0743	-1520,59120 -1520,52954 63640,52954 63640,59320
+road	LIB_BIT	BLOCKS	6	2026-11-14_0743	2026-11-14_1809	63640,59320 63640,52954 78600,52954 78600,60040
+road	LIB_BIT	BLOCKS	6	2026-11-14_1809	2026-11-15_0311	78600,60040 78600,52954 99520,52954 99520,60240
+road	LIB_BIT	BLOCKS	6	2026-11-15_0311	2026-11-16_0536	99520,60240 99520,52954 108034,52954 108034,26234 -129440,26234 -129440,32960
+road	LIB_BIT	BLOCKS	6	2026-11-16_0536	2026-11-17_1845	-129440,32960 -129440,26234 -79360,26234 -79360,32960
+road	LIB_BIT	BLOCKS	6	2026-11-17_1845	2026-11-18_0730	-79360,32960 -79360,26234 -52360,26234 -52360,33520
+road	LIB_BIT	BLOCKS	6	2026-11-18_0730	2026-11-19_0846	-52360,33520 -52360,26234 -2280,26234 -2280,32960
+road	LIB_BIT	BLOCKS	6	2026-11-19_0846	2026-11-20_0413	-2280,32960 -2280,26234 26240,26234 26240,34040
+road	LIB_BIT	BLOCKS	6	2026-11-20_0413	2026-11-20_1843	26240,34040 26240,26234 36640,26234 36640,32600
+road	LIB_BIT	BLOCKS	6	2026-11-20_1843	2026-11-21_2008	36640,32600 36640,26234 77840,26234 77840,33320
+road	LIB_BIT	BLOCKS	6	2026-11-21_2008	2026-11-22_0804	77840,33320 77840,26234 104080,26234 104080,33320
+road	LIB_BIT	BLOCKS	6	2026-11-22_0804	2026-11-23_1222	104080,33320 104080,26234 108034,26234 108034,-486 -112200,-486 -112200,6240
+road	Vibecode3D	ENGINES	7	2026-11-11_1324	2026-11-13_0026	-39680,60040 -39680,52978 23960,52978 23960,60400
+road	Vibecode3D	ENGINES	7	2026-11-13_0026	2026-11-14_0743	23960,60400 23960,52978 62120,52978 62120,60040
+road	Vibecode3D	ENGINES	7	2026-11-14_0743	2026-11-15_0311	62120,60040 62120,52978 99520,52978 99520,61360
+road	Vibecode3D	ENGINES	7	2026-11-15_0311	2026-11-16_0536	99520,61360 99520,52978 108058,52978 108058,26258 -129440,26258 -129440,33680
+road	Vibecode3D	ENGINES	7	2026-11-16_0536	2026-11-18_0730	-129440,33680 -129440,26258 -53880,26258 -53880,34640
+road	Vibecode3D	ENGINES	7	2026-11-18_0730	2026-11-19_0310	-53880,34640 -53880,26258 -13440,26258 -13440,33320
+road	Vibecode3D	ENGINES	7	2026-11-19_0310	2026-11-20_0413	-13440,33320 -13440,26258 21680,26258 21680,34760
+road	Vibecode3D	ENGINES	7	2026-11-20_0413	2026-11-20_1843	21680,34760 21680,26258 36640,26258 36640,33320
+road	Vibecode3D	ENGINES	7	2026-11-20_1843	2026-11-22_1804	36640,33320 36640,26258 112200,26258 112200,33680
+road	Vibecode3D	ENGINES	7	2026-11-22_1804	2026-11-23_0510	112200,33680 112200,26258 119978,26258 119978,-462 -127920,-462 -127920,6600
+road	Vibecode3D	ENGINES	7	2026-11-23_0510	2026-11-23_1222	-127920,6600 -127920,-462 -116760,-462 -116760,8960
+road	Vibecode3D	ENGINES	7	2026-11-23_1222	2026-12-09_1614	-116760,8960 -116760,-462 -108982,-462 -108982,-53902 -51600,-53902 -51600,-46840
+road	Vibecode3D	ENGINES	7	2026-12-09_1614	2026-12-10_1639	-51600,-46840 -51600,-53902 -13440,-53902 -13440,-46840
+road	LIB_ig3d	TOOLS	8	2026-11-13_0026	2026-11-13_1045	23960,58240 23960,53001 50080,53001 50080,58960
+road	LIB_ig3d	TOOLS	8	2026-11-13_1045	2026-11-13_2212	50080,58960 50080,53001 56144,53001 56144,38984 37400,38984 37400,45240
+road	LIB_ig3d	TOOLS	8	2026-11-13_2212	2026-11-14_1809	37400,45240 37400,38984 43681,38984 43681,53001 75560,53001 75560,58600
+road	LIB_ig3d	TOOLS	8	2026-11-14_1809	2026-11-15_0311	75560,58600 75560,53001 105600,53001 105600,58000
+road	LIB_ig3d	TOOLS	8	2026-11-15_0311	2026-11-16_1930	105600,58000 105600,53001 108081,53001 108081,26281 -112960,26281 -112960,32600
+road	LIB_ig3d	TOOLS	8	2026-11-16_1930	2026-11-17_1845	-112960,32600 -112960,26281 -79360,26281 -79360,31520
+road	LIB_ig3d	TOOLS	8	2026-11-17_1845	2026-11-18_0730	-79360,31520 -79360,26281 -46280,26281 -46280,31280
+road	LIB_ig3d	TOOLS	8	2026-11-18_0730	2026-11-20_0413	-46280,31280 -46280,26281 21680,26281 21680,30440
+road	LIB_ig3d	TOOLS	8	2026-11-20_0413	2026-11-21_2008	21680,30440 21680,26281 76320,26281 76320,31880
+road	LIB_ig3d	TOOLS	8	2026-11-21_2008	2026-11-22_0804	76320,31880 76320,26281 101040,26281 101040,31880
+road	LIB_ig3d	TOOLS	8	2026-11-22_0804	2026-11-22_1804	101040,31880 101040,26281 116760,26281 116760,32240
+road	LIB_MCP	TOOLS	9	2026-11-11_1324	2026-11-12_0403	-36640,58600 -36640,53025 -10400,53025 -10400,58960
+road	LIB_MCP	TOOLS	9	2026-11-12_0403	2026-11-12_1607	-10400,58960 -10400,53025 0,53025 0,58000
+road	LIB_MCP	TOOLS	9	2026-11-12_1607	2026-11-14_1809	0,58000 0,53025 74040,53025 74040,58600
+road	LIB_MCP	TOOLS	9	2026-11-14_1809	2026-11-15_0311	74040,58600 74040,53025 101040,53025 101040,58000
+road	LIB_MCP	TOOLS	9	2026-11-15_0311	2026-11-16_0536	101040,58000 101040,53025 108105,53025 108105,26305 -124880,26305 -124880,32240
+road	LIB_MCP	TOOLS	9	2026-11-16_0536	2026-11-18_0730	-124880,32240 -124880,26305 -49320,26305 -49320,31280
+road	LIB_MCP	TOOLS	9	2026-11-18_0730	2026-11-20_0413	-49320,31280 -49320,26305 26240,26305 26240,31160
+road	LIB_MCP	TOOLS	9	2026-11-20_0413	2026-11-21_2008	26240,31160 26240,26305 74800,26305 74800,31880
+road	LIB_MCP	TOOLS	9	2026-11-21_2008	2026-11-22_0804	74800,31880 74800,26305 104080,26305 104080,32600
+road	LIB_MCP	TOOLS	9	2026-11-22_0804	2026-11-22_1804	104080,32600 104080,26305 115240,26305 115240,32240
+road	LIB_BAT	TOOLS	10	2026-11-18_0730	2026-11-19_0846	-46280,32400 -46280,26329 -2280,26329 -2280,31440
+road	LIB_BAT	TOOLS	10	2026-11-19_0846	2026-11-20_0413	-2280,31440 -2280,26329 27760,26329 27760,31880
+road	LIB_BAT	TOOLS	10	2026-11-20_0413	2026-11-23_0510	27760,31880 27760,26329 31809,26329 31809,-391 -126400,-391 -126400,5880
+road	LIB_BAT	TOOLS	10	2026-11-23_0510	2026-11-23_1222	-126400,5880 -126400,-391 -113720,-391 -113720,3520
+road	LIB_BAT	TOOLS	10	2026-11-23_1222	2026-11-25_1049	-113720,3520 -113720,-391 -50840,-391 -50840,5120
+road	LIB_BAT	TOOLS	10	2026-11-25_1049	2026-11-27_1706	-50840,5120 -50840,-391 27760,-391 27760,5280
+road	LIB_BAT	TOOLS	10	2026-11-27_1706	2026-11-29_0840	27760,5280 27760,-391 104840,-391 104840,5480
+road	LIB_BAT	TOOLS	10	2026-11-29_0840	2026-12-02_1225	104840,5480 104840,-391 108129,-391 108129,-27111 -36640,-27111 -36640,-19920
+road	LIB_BAT	TOOLS	10	2026-12-02_1225	2026-12-06_1543	-36640,-19920 -36640,-27111 101800,-27111 101800,-20840
+road	LIB_EDITOR	TOOLS	11	2026-11-14_0743	2026-11-16_0536	62120,58600 62120,53073 69993,53073 69993,26353 -126400,26353 -126400,32240
+road	LIB_EDITOR	TOOLS	11	2026-11-16_0536	2026-11-16_1930	-126400,32240 -126400,26353 -114480,26353 -114480,32600
+road	LIB_EDITOR	TOOLS	11	2026-11-16_1930	2026-11-17_1845	-114480,32600 -114480,26353 -73280,26353 -73280,32240
+road	LIB_EDITOR	TOOLS	11	2026-11-17_1845	2026-11-18_0730	-73280,32240 -73280,26353 -50840,26353 -50840,31280
+road	LIB_EDITOR	TOOLS	11	2026-11-18_0730	2026-11-19_0846	-50840,31280 -50840,26353 2280,26353 2280,31440
+road	LIB_EDITOR	TOOLS	11	2026-11-19_0846	2026-11-20_0413	2280,31440 2280,26353 24720,26353 24720,31160
+road	LIB_EDITOR	TOOLS	11	2026-11-20_0413	2026-11-21_2008	24720,31160 24720,26353 77840,26353 77840,32600
+road	LIB_EDITOR	TOOLS	11	2026-11-21_2008	2026-11-22_0804	77840,32600 77840,26353 102560,26353 102560,32600
+road	LIB_EDITOR	TOOLS	11	2026-11-22_0804	2026-11-23_1222	102560,32600 102560,26353 108153,26353 108153,-367 -115240,-367 -115240,800
+road	LIB_COMFY	TOOLS	12	2026-11-17_0910	2026-11-17_1845	-87480,32600 -87480,26376 -76320,26376 -76320,32240
+road	LIB_COMFY	TOOLS	12	2026-11-17_1845	2026-11-18_0730	-76320,32240 -76320,26376 -53880,26376 -53880,31280
+road	LIB_COMFY	TOOLS	12	2026-11-18_0730	2026-11-19_0846	-53880,31280 -53880,26376 -760,26376 -760,31440
+road	LIB_COMFY	TOOLS	12	2026-11-19_0846	2026-11-20_0413	-760,31440 -760,26376 21680,26376 21680,31160
+road	LIB_COMFY	TOOLS	12	2026-11-20_0413	2026-11-22_1804	21680,31160 21680,26376 112200,26376 112200,32240
+road	LIB_COMFY	TOOLS	12	2026-11-22_1804	2026-11-23_0510	112200,32240 112200,26376 120096,26376 120096,-344 -124880,-344 -124880,5880
+road	LIB_COMFY	TOOLS	12	2026-11-23_0510	2026-11-23_1222	-124880,5880 -124880,-344 -112200,-344 -112200,3520
+road	LIB_COMFY	TOOLS	12	2026-11-23_1222	2026-11-24_2118	-112200,3520 -112200,-344 -74800,-344 -74800,6240
+road	LIB_GIF	TOOLS	13	2026-12-02_1225	2026-12-03_0923	-38160,-21040 -38160,-27040 -13440,-27040 -13440,-21600
+road	LIB_GIF	TOOLS	13	2026-12-03_0923	2026-12-03_1845	-13440,-21600 -13440,-27040 1520,-27040 1520,-20480
+road	LIB_GIF	TOOLS	13	2026-12-03_1845	2026-12-07_1857	1520,-20480 1520,-27040 5640,-27040 5640,-53760 -125640,-53760 -125640,-47200
+road	LIB_GIF	TOOLS	13	2026-12-07_1857	2026-12-08_1742	-125640,-47200 -125640,-53760 -86720,-53760 -86720,-47200
+road	LIB_GIF	TOOLS	13	2026-12-08_1742	2026-12-09_1614	-86720,-47200 -86720,-53760 -50080,-53760 -50080,-48280
+road	LIB_GIF	TOOLS	13	2026-12-09_1614	2026-12-10_1639	-50080,-48280 -50080,-53760 -13440,-53760 -13440,-48280
+road	LIB_GIF	TOOLS	13	2026-12-10_1639	2026-12-11_0912	-13440,-48280 -13440,-53760 25480,-53760 25480,-47560
+road	LIB_GIF	TOOLS	13	2026-12-11_0912	2026-12-11_1321	25480,-47560 25480,-53760 38160,-53760 38160,-47560
+road	LIB_MOCAP	BLOCKS	14	2026-11-12_1607	2026-11-13_0026	1520,59120 1520,53144 27000,53144 27000,58960
+road	LIB_MOCAP	BLOCKS	14	2026-11-13_0026	2026-11-14_1809	27000,58960 27000,53144 75560,53144 75560,59320
+road	LIB_MOCAP	BLOCKS	14	2026-11-14_1809	2026-11-15_0311	75560,59320 75560,53144 101040,53144 101040,59120
+road	LIB_MOCAP	BLOCKS	14	2026-11-15_0311	2026-11-16_0536	101040,59120 101040,53144 108224,53144 108224,26424 -124880,26424 -124880,32960
+road	LIB_MOCAP	BLOCKS	14	2026-11-16_0536	2026-11-17_0910	-124880,32960 -124880,26424 -89000,26424 -89000,32600
+road	LIB_MOCAP	BLOCKS	14	2026-11-17_0910	2026-11-18_0730	-89000,32600 -89000,26424 -52360,26424 -52360,32400
+road	LIB_MOCAP	BLOCKS	14	2026-11-18_0730	2026-11-19_0846	-52360,32400 -52360,26424 760,26424 760,32960
+road	LIB_MOCAP	BLOCKS	14	2026-11-19_0846	2026-11-20_0413	760,32960 760,26424 23200,26424 23200,32600
+road	LIB_USERS	SYSTEM	15	2026-11-13_0026	2026-11-15_0311	28520,58240 28520,53167 102560,53167 102560,56880
+road	LIB_USERS	SYSTEM	15	2026-11-15_0311	2026-11-16_0536	102560,56880 102560,53167 108247,53167 108247,26447 -126400,26447 -126400,31520
+road	LIB_USERS	SYSTEM	15	2026-11-16_0536	2026-11-16_1930	-126400,31520 -126400,26447 -116000,26447 -116000,31880
+road	LIB_USERS	SYSTEM	15	2026-11-16_1930	2026-11-17_0910	-116000,31880 -116000,26447 -89000,26447 -89000,31880
+road	LIB_USERS	SYSTEM	15	2026-11-17_0910	2026-11-17_1845	-89000,31880 -89000,26447 -76320,26447 -76320,31520
+road	LIB_USERS	SYSTEM	15	2026-11-17_1845	2026-11-18_0730	-76320,31520 -76320,26447 -50840,26447 -50840,30160
+road	LIB_USERS	SYSTEM	15	2026-11-18_0730	2026-11-20_0413	-50840,30160 -50840,26447 26240,26447 26240,30440
+road	LIB_USERS	SYSTEM	15	2026-11-20_0413	2026-11-20_1843	26240,30440 26240,26447 38160,26447 38160,31880
+road	LIB_ARRAY	BLOCKS	16	2026-11-13_0026	2026-11-14_1809	23960,59680 23960,53191 77080,53191 77080,60040
+road	LIB_ARRAY	BLOCKS	16	2026-11-14_1809	2026-11-20_0413	77080,60040 77080,53191 82031,53191 82031,26471 24720,26471 24720,34040
+road	LIB_ARRAY	BLOCKS	16	2026-11-20_0413	2026-11-20_1843	24720,34040 24720,26471 39680,26471 39680,33320
+road	LIB_ARRAY	BLOCKS	16	2026-11-20_1843	2026-11-23_1222	39680,33320 39680,26471 43871,26471 43871,-249 -115240,-249 -115240,6240
+road	LIB_ARRAY	BLOCKS	16	2026-11-23_1222	2026-11-26_0707	-115240,6240 -115240,-249 -9640,-249 -9640,7400
+road	LIB_ARRAY	BLOCKS	16	2026-11-26_0707	2026-11-27_1706	-9640,7400 -9640,-249 24720,-249 24720,5280
+road	LIB_ARRAY	BLOCKS	16	2026-11-27_1706	2026-11-29_0840	24720,5280 24720,-249 103320,-249 103320,7000
+road	LIB_GAD	GAMES	17	2026-11-13_0026	2026-11-14_1809	27000,60400 27000,53215 74040,53215 74040,60040
+road	LIB_GAD	GAMES	17	2026-11-14_1809	2026-11-16_0536	74040,60040 74040,53215 82055,53215 82055,26495 -126400,26495 -126400,33680
+road	LIB_GAD	GAMES	17	2026-11-16_0536	2026-11-17_0910	-126400,33680 -126400,26495 -90520,26495 -90520,33320
+road	LIB_GAD	GAMES	17	2026-11-17_0910	2026-11-17_1845	-90520,33320 -90520,26495 -77840,26495 -77840,33680
+road	LIB_GAD	GAMES	17	2026-11-17_1845	2026-11-18_0730	-77840,33680 -77840,26495 -49320,26495 -49320,34640
+road	LIB_GAD	GAMES	17	2026-11-18_0730	2026-11-20_0413	-49320,34640 -49320,26495 26240,26495 26240,34760
+road	LIB_GAD	GAMES	17	2026-11-20_0413	2026-11-23_1222	26240,34760 26240,26495 31975,26495 31975,-225 -113720,-225 -113720,8960
+road	LIB_SPARK	TOOLS	18	2026-11-13_1045	2026-11-13_2212	51600,59680 51600,53239 56736,53239 56736,39576 38920,39576 38920,46760
+road	LIB_SPARK	TOOLS	18	2026-11-13_2212	2026-11-14_0743	38920,46760 38920,39576 43919,39576 43919,53239 63640,53239 63640,58600
+road	LIB_SPARK	TOOLS	18	2026-11-14_0743	2026-11-15_0311	63640,58600 63640,53239 102560,53239 102560,58000
+road	LIB_SPARK	TOOLS	18	2026-11-15_0311	2026-11-16_0536	102560,58000 102560,53239 108319,53239 108319,26519 -123360,26519 -123360,32240
+road	LIB_SPARK	TOOLS	18	2026-11-16_0536	2026-11-18_0730	-123360,32240 -123360,26519 -47800,26519 -47800,31280
+road	LIB_SPARK	TOOLS	18	2026-11-18_0730	2026-11-19_0846	-47800,31280 -47800,26519 -2280,26519 -2280,29920
+road	LIB_SPARK	TOOLS	18	2026-11-19_0846	2026-11-20_0413	-2280,29920 -2280,26519 27760,26519 27760,31160
+road	LIB_XTJSON	BLOCKS	19	2026-11-11_1324	2026-11-12_1607	-38160,58600 -38160,53262 -1520,53262 -1520,58000
+road	LIB_XTJSON	BLOCKS	19	2026-11-12_1607	2026-11-13_0026	-1520,58000 -1520,53262 28520,53262 28520,58960
+road	LIB_XTJSON	BLOCKS	19	2026-11-13_0026	2026-11-13_0544	28520,58960 28520,53262 37400,53262 37400,58960
+road	LIB_XTJSON	BLOCKS	19	2026-11-13_0544	2026-11-13_2212	37400,58960 37400,53262 43942,53262 43942,39636 40440,39636 40440,48280
+road	LIB_XTJSON	BLOCKS	19	2026-11-13_2212	2026-11-14_1809	40440,48280 40440,39636 43942,39636 43942,53262 77080,53262 77080,59320
+road	LIB_XTJSON	BLOCKS	19	2026-11-14_1809	2026-11-15_0311	77080,59320 77080,53262 105600,53262 105600,59120
+road	LIB_XTJSON	BLOCKS	19	2026-11-15_0311	2026-11-20_0413	105600,59120 105600,53262 108342,53262 108342,26542 26240,26542 26240,31880
+road	LIB_TTRPG	GAMES	20	2026-11-15_0311	2026-11-16_0536	105600,61360 105600,53286 108366,53286 108366,26566 -123360,26566 -123360,33680
+road	LIB_TTRPG	GAMES	20	2026-11-16_0536	2026-11-17_1845	-123360,33680 -123360,26566 -73280,26566 -73280,33680
+road	LIB_TTRPG	GAMES	20	2026-11-17_1845	2026-11-18_0730	-73280,33680 -73280,26566 -53880,26566 -53880,33520
+road	LIB_TTRPG	GAMES	20	2026-11-18_0730	2026-11-19_0846	-53880,33520 -53880,26566 2280,26566 2280,34480
+road	LIB_TTRPG	GAMES	20	2026-11-19_0846	2026-11-20_0413	2280,34480 2280,26566 21680,26566 21680,34040
+road	LIB_TTRPG	GAMES	20	2026-11-20_0413	2026-11-23_1222	21680,34040 21680,26566 32046,26566 32046,-154 -116760,-154 -116760,6240
+road	LIB_GENERICA	BLOCKS	21	2026-11-13_0026	2026-11-13_0544	27000,59680 27000,53310 37400,53310 37400,59680
+road	LIB_GENERICA	BLOCKS	21	2026-11-13_0544	2026-11-13_2212	37400,59680 37400,53310 43990,53310 43990,39754 38920,39754 38920,48280
+road	LIB_GENERICA	BLOCKS	21	2026-11-13_2212	2026-11-15_0311	38920,48280 38920,39754 43990,39754 43990,53310 104080,53310 104080,60240
+road	LIB_GENERICA	BLOCKS	21	2026-11-15_0311	2026-11-18_0730	104080,60240 104080,53310 108390,53310 108390,26590 -49320,26590 -49320,33520
+road	LIB_GENERICA	BLOCKS	21	2026-11-18_0730	2026-11-20_0413	-49320,33520 -49320,26590 30800,26590 30800,34040
+road	LIB_GLOBALS	BLOCKS	22	2026-11-13_0026	2026-11-14_1809	28520,59680 28520,53333 74040,53333 74040,59320
+road	LIB_GLOBALS	BLOCKS	22	2026-11-14_1809	2026-11-15_0311	74040,59320 74040,53333 105600,53333 105600,60240
+road	LIB_GLOBALS	BLOCKS	22	2026-11-15_0311	2026-11-19_0310	105600,60240 105600,53333 108413,53333 108413,26613 -13440,26613 -13440,32600
+road	LIB_GLOBALS	BLOCKS	22	2026-11-19_0310	2026-11-20_0413	-13440,32600 -13440,26613 21680,26613 21680,33320
+road	LIB_GLOBALS	BLOCKS	22	2026-11-20_0413	2026-11-20_1843	21680,33320 21680,26613 38160,26613 38160,32600
+road	LIB_MENU	BLOCKS	23	2026-11-17_1845	2026-11-18_0730	-74800,32960 -74800,26637 -53880,26637 -53880,32400
+road	LIB_MENU	BLOCKS	23	2026-11-18_0730	2026-11-19_0846	-53880,32400 -53880,26637 -760,26637 -760,32960
+road	LIB_MENU	BLOCKS	23	2026-11-19_0846	2026-11-20_0413	-760,32960 -760,26637 21680,26637 21680,32600
+road	LIB_MENU	BLOCKS	23	2026-11-20_0413	2026-11-26_0707	21680,32600 21680,26637 32117,26637 32117,-83 -12680,-83 -12680,5080
+road	LIB_MENU	BLOCKS	23	2026-11-26_0707	2026-12-08_1742	-12680,5080 -12680,-83 -6043,-83 -6043,-53523 -89760,-53523 -89760,-47200
+road	LIB_BVH	BLOCKS	24	2026-11-12_1607	2026-11-15_0311	0,59120 0,53381 101040,53381 101040,60240
+road	LIB_BVH	BLOCKS	24	2026-11-15_0311	2026-11-16_0536	101040,60240 101040,53381 108461,53381 108461,26661 -127920,26661 -127920,32960
+road	LIB_BVH	BLOCKS	24	2026-11-16_0536	2026-11-17_0910	-127920,32960 -127920,26661 -85960,26661 -85960,33320
+road	LIB_BVH	BLOCKS	24	2026-11-17_0910	2026-11-20_0413	-85960,33320 -85960,26661 27760,26661 27760,34040
+road	LIB_DATA	BLOCKS	25	2026-11-13_0026	2026-11-15_0311	25480,59680 25480,53404 102560,53404 102560,60240
+road	LIB_DATA	BLOCKS	25	2026-11-15_0311	2026-11-16_0536	102560,60240 102560,53404 108484,53404 108484,26684 -126400,26684 -126400,32960
+road	LIB_DATA	BLOCKS	25	2026-11-16_0536	2026-11-18_0730	-126400,32960 -126400,26684 -50840,26684 -50840,33520
+road	LIB_DATA	BLOCKS	25	2026-11-18_0730	2026-11-20_0413	-50840,33520 -50840,26684 29280,26684 29280,34040
+road	LIB_LLMOUT	BLOCKS	26	2026-11-13_0026	2026-11-18_0730	25480,58960 25480,53428 32188,53428 32188,26708 -46280,26708 -46280,33520
+road	LIB_LLMOUT	BLOCKS	26	2026-11-18_0730	2026-11-20_0413	-46280,33520 -46280,26708 29280,26708 29280,33320
+road	LIB_LLMOUT	BLOCKS	26	2026-11-20_0413	2026-11-21_2008	29280,33320 29280,26708 74800,26708 74800,32600
+road	LIB_LLMOUT	BLOCKS	26	2026-11-21_2008	2026-11-30_0801	74800,32600 74800,26708 82268,26708 82268,-26732 -126400,-26732 -126400,-20480
+road	LIB_SCRIPTBLOCKS	BLOCKS	27	2026-11-13_0544	2026-11-15_0311	38920,59680 38920,53452 102560,53452 102560,59120
+road	LIB_SCRIPTBLOCKS	BLOCKS	27	2026-11-15_0311	2026-11-17_1845	102560,59120 102560,53452 108532,53452 108532,26732 -73280,26732 -73280,32960
+road	LIB_SCRIPTBLOCKS	BLOCKS	27	2026-11-17_1845	2026-11-18_0730	-73280,32960 -73280,26732 -49320,26732 -49320,32400
+road	LIB_SCRIPTBLOCKS	BLOCKS	27	2026-11-18_0730	2026-11-20_0413	-49320,32400 -49320,26732 27760,26732 27760,32600
+road	LIB_SHADERS	BLOCKS	28	2026-11-26_0707	2026-11-27_1706	-9640,5080 -9640,36 26240,36 26240,5280
+road	LIB_SHADERS	BLOCKS	28	2026-11-27_1706	2026-11-28_1220	26240,5280 26240,36 74800,36 74800,5680
+road	LIB_SHADERS	BLOCKS	28	2026-11-28_1220	2026-12-03_0923	74800,5680 74800,36 82316,36 82316,-26684 -11920,-26684 -11920,-20480
+road	LIB_SHADERS	BLOCKS	28	2026-12-03_0923	2026-12-09_1614	-11920,-20480 -11920,-26684 -5924,-26684 -5924,-53404 -48560,-53404 -48560,-47560
+road	LIB_TEST	TOOLS	29	2026-11-13_1045	2026-11-13_2212	48560,58960 48560,53499 57388,53499 57388,40228 40440,40228 40440,46760
+road	LIB_TEST	TOOLS	29	2026-11-13_2212	2026-11-15_0311	40440,46760 40440,40228 44179,40228 44179,53499 104080,53499 104080,58000
+road	LIB_TEST	TOOLS	29	2026-11-15_0311	2026-11-20_0413	104080,58000 104080,53499 108579,53499 108579,26779 29280,26779 29280,31160
+road	LIB_TEST	TOOLS	29	2026-11-20_0413	2026-11-23_0510	29280,31160 29280,26779 32259,26779 32259,59 -126400,59 -126400,5160
+road	LIB_UNICODE	BLOCKS	30	2026-11-18_0730	2026-11-19_0310	-47800,32400 -47800,26803 -11920,26803 -11920,32600
+road	LIB_UNICODE	BLOCKS	30	2026-11-19_0310	2026-11-19_0846	-11920,32600 -11920,26803 2280,26803 2280,32960
+road	LIB_UNICODE	BLOCKS	30	2026-11-19_0846	2026-11-20_0413	2280,32960 2280,26803 24720,26803 24720,31880
+road	LIB_UNICODE	BLOCKS	30	2026-11-20_0413	2026-11-22_1804	24720,31880 24720,26803 116760,26803 116760,32960
+road	LIB_AUDIO	BLOCKS	31	2026-11-23_1222	2026-11-24_1741	-113720,6240 -113720,107 -87480,107 -87480,5880
+road	LIB_AUDIO	BLOCKS	31	2026-11-24_1741	2026-11-24_2118	-87480,5880 -87480,107 -76320,107 -76320,6240
+road	LIB_AUDIO	BLOCKS	31	2026-11-24_2118	2026-11-29_0840	-76320,6240 -76320,107 104840,107 104840,7000
+road	LIB_BIN	TOOLS	32	2026-11-13_1045	2026-11-13_2212	50080,59680 50080,53570 57566,53570 57566,40406 35880,40406 35880,46760
+road	LIB_BIN	TOOLS	32	2026-11-13_2212	2026-11-20_0413	35880,46760 35880,40406 44250,40406 44250,26850 29280,26850 29280,31880
+road	LIB_BIN	TOOLS	32	2026-11-20_0413	2026-11-27_1706	29280,31880 29280,26850 32330,26850 32330,130 24720,130 24720,3360
+road	LIB_BUILD	TOOLS	33	2026-11-13_2212	2026-11-16_0536	37400,46760 37400,40465 44274,40465 44274,26874 -129440,26874 -129440,32240
+road	LIB_BUILD	TOOLS	33	2026-11-16_0536	2026-11-17_1845	-129440,32240 -129440,26874 -77840,26874 -77840,32240
+road	LIB_BUILD	TOOLS	33	2026-11-17_1845	2026-11-20_0413	-77840,32240 -77840,26874 30800,26874 30800,31880
+road	LIB_GUI	BLOCKS	34	2026-11-16_1930	2026-11-17_1845	-114480,33320 -114480,26898 -77840,26898 -77840,32960
+road	LIB_GUI	BLOCKS	34	2026-11-17_1845	2026-11-18_0730	-77840,32960 -77840,26898 -47800,26898 -47800,33520
+road	LIB_GUI	BLOCKS	34	2026-11-18_0730	2026-11-20_0413	-47800,33520 -47800,26898 23200,26898 23200,33320
+road	LIB_RTS	GAMES	35	2026-11-17_0910	2026-11-17_1845	-87480,33320 -87480,26921 -74800,26921 -74800,33680
+road	LIB_RTS	GAMES	35	2026-11-17_1845	2026-11-18_0730	-74800,33680 -74800,26921 -46280,26921 -46280,34640
+road	LIB_RTS	GAMES	35	2026-11-18_0730	2026-11-20_0413	-46280,34640 -46280,26921 30800,26921 30800,34760
+road	LIB_SCREENS	BLOCKS	36	2026-11-26_0707	2026-11-29_0840	-11160,5080 -11160,225 103320,225 103320,5480
+road	LIB_SCREENS	BLOCKS	36	2026-11-29_0840	2026-12-09_1614	103320,5480 103320,225 108745,225 108745,-53215 -50080,-53215 -50080,-47560
+road	LIB_SCREENS	BLOCKS	36	2026-12-09_1614	2026-12-10_1639	-50080,-47560 -50080,-53215 -11920,-53215 -11920,-47560
+road	LIB_SFX	BLOCKS	37	2026-11-17_1845	2026-11-20_0413	-79360,32240 -79360,26969 29280,26969 29280,32600
+road	LIB_SFX	BLOCKS	37	2026-11-20_0413	2026-11-23_1222	29280,32600 29280,26969 32449,26969 32449,249 -115240,249 -115240,3520
+road	LIB_SFX	BLOCKS	37	2026-11-23_1222	2026-11-28_1220	-115240,3520 -115240,249 77840,249 77840,6800
+road	LIB_THEME	BLOCKS	38	2026-11-14_0743	2026-11-15_0311	65160,59320 65160,53713 104080,53713 104080,59120
+road	LIB_THEME	BLOCKS	38	2026-11-15_0311	2026-11-16_0536	104080,59120 104080,53713 108793,53713 108793,26993 -123360,26993 -123360,32960
+road	LIB_THEME	BLOCKS	38	2026-11-16_0536	2026-11-20_0413	-123360,32960 -123360,26993 30800,26993 30800,32600
+road	LIB_HOWTO	GAMES	39	2026-11-14_0743	2026-11-19_0846	62120,59320 62120,53736 70656,53736 70656,27016 760,27016 760,34480
+road	LIB_HOWTO	GAMES	39	2026-11-19_0846	2026-11-20_0413	760,34480 760,27016 29280,27016 29280,34760
+road	LIB_INPUT	BLOCKS	40	2026-11-17_1845	2026-11-20_0413	-76320,32960 -76320,27040 24720,27040 24720,33320
+road	LIB_INPUT	BLOCKS	40	2026-11-20_0413	2026-12-03_1845	24720,33320 24720,27040 32520,27040 32520,-26400 -1520,-26400 -1520,-20480
+road	LIB_LISTS	BLOCKS	41	2026-11-17_0910	2026-11-20_0413	-90520,32600 -90520,27064 26240,27064 26240,33320
+road	LIB_LISTS	BLOCKS	41	2026-11-20_0413	2026-11-20_1843	26240,33320 26240,27064 39680,27064 39680,32600
+road	LIB_LOADING_SCREEN	BLOCKS	42	2026-11-22_1804	2026-11-23_0510	113720,32960 113720,27087 120807,27087 120807,367 -127920,367 -127920,5880
+road	LIB_LOADING_SCREEN	BLOCKS	42	2026-11-23_0510	2026-12-09_1614	-127920,5880 -127920,367 -120073,367 -120073,-53073 -51600,-53073 -51600,-47560
+road	LIB_MAP	BLOCKS	43	2026-11-11_1324	2026-11-15_0311	-36640,59320 -36640,53831 99520,53831 99520,59120
+road	LIB_MAP	BLOCKS	43	2026-11-15_0311	2026-11-20_0413	99520,59120 99520,53831 108911,53831 108911,27111 30800,27111 30800,33320
+road	LIB_TRACE	BLOCKS	44	2026-11-11_1324	2026-11-12_0403	-39680,58600 -39680,53855 -11920,53855 -11920,58960
+road	LIB_TRACE	BLOCKS	44	2026-11-12_0403	2026-11-20_0413	-11920,58960 -11920,53855 -5545,53855 -5545,27135 23200,27135 23200,31880
+road	LIB_VectorMap	TOOLS	45	2026-11-28_1220	2026-11-29_0840	77840,5680 77840,439 101800,439 101800,3960
+road	LIB_VectorMap	TOOLS	45	2026-11-29_0840	2026-11-30_0801	101800,3960 101800,439 108959,439 108959,-26281 -127920,-26281 -127920,-21200
+road	LIB_CITY	BLOCKS	46	2026-11-20_2225	2026-11-29_0840	50080,32600 50080,27182 58396,27182 58396,462 100280,462 100280,5480
+road	LIB_CONFIG	BLOCKS	47	2026-11-29_0840	2026-12-10_1639	101800,5480 101800,486 109006,486 109006,-52954 -13440,-52954 -13440,-47560
+road	LIB_LLMIN	BLOCKS	48	2026-11-13_0026	2026-11-20_0413	23960,58960 23960,53950 32710,53950 32710,27230 27760,27230 27760,33320
+road	LIB_PORTS	BLOCKS	49	2026-11-18_0730	2026-11-20_0413	-50840,32400 -50840,27253 24720,27253 24720,32600
+road	LIB_RAYGUI	BLOCKS	50	2026-11-16_1930	2026-11-20_0413	-112960,33320 -112960,27277 26240,27277 26240,32600
+road	LIB_TOOLBAR	BLOCKS	51	2026-11-16_1930	2026-11-20_0413	-116000,32600 -116000,27301 21680,27301 21680,31880
+road	LIB_UPBGE	TOOLS	52	2026-11-13_2212	2026-11-20_0413	35880,45240 35880,41591 44724,41591 44724,27324 30800,27324 30800,31160
+road	PROMPT_GLAZE	GAMES	53	2026-11-12_1607	2026-11-20_0413	1520,60240 1520,54068 6588,54068 6588,27348 23200,27348 23200,34040

@@ -1,0 +1,96 @@
+-- LIB_VectorMap step 2: the VectorGrid card (LIB_DEV/VectorMap) with the engine stand-ins, on both headless engines:
+--   python3 -I ~/projects/OXT-BEYOND/tests/oxt_headless.py --engine both ~/projects/LIB_VectorMap/tests/t_vectorgrid.txt
+-- It reads maps/grid.vgrid (make_grid.py). The stand-ins' projection is a fixed one, not the camera: the click checks
+-- here test the card's picking, not what the eye sees.
+local tStub, tS, tErr, tState, tN, tW, tHUD, tGrid, tPlots, tFirst
+put textDecode(url ("binfile:/home/igame3d/projects/LIB_GAMES/tools/engine_stubs.livecodescript"), "UTF-8") into tStub
+delete line 1 of tStub
+put return & textDecode(url ("binfile:/home/igame3d/projects/LIB_ig3d/livecode/contract_aliases.livecodescript"), "UTF-8") after tStub
+create stack "VGridTest"
+set the script of stack "VGridTest" to tStub
+start using stack "VGridTest"
+set the script of card 1 of stack "VGridTest" to textDecode(url ("binfile:/home/igame3d/projects/LIB_DEV/VectorMap/Vibecode3D_Play_VectorGrid.livecodescript"), "UTF-8")
+put ck("card compiles", the result, empty) & return after tLog
+put the long id of card 1 of stack "VGridTest" into tS
+set the defaultStack to "VGridTest"
+-- what the table holds, counted here
+put textDecode(url ("binfile:/home/igame3d/projects/LIB_VectorMap/maps/grid.vgrid"), "UTF-8") into tGrid
+put tGrid into tPlots
+filter lines of tPlots with "plot" & tab & "*"
+put empty into tErr
+try
+   dispatch "Stub.NoMouse" to tS
+   dispatch "VGrid.TestKeys" to tS with "0"
+   dispatch "Game.OnStart" to tS
+catch tE
+   put line 1 of tE into tErr
+end try
+put ck("starts", tErr, empty) & return after tLog
+put value("VGrid.State()", tS) into tState
+put "INFO " & tState & return after tLog
+put ck("every session of the table loaded", vgWord(tState, "sessions"), the number of lines of tPlots) & return after tLog
+put ck("starts on the newest session", vgWord(tState, "focus"), the number of lines of tPlots) & return after tLog
+put ck("calendar: whole weeks of days", vgWord(tState, "days") mod 7, 0) & return after tLog
+put ck("roads loaded", vgWord(tState, "roads") > 100, true) & return after tLog
+put value("Stub.HUD()", tS) into tHUD
+put ck("title and session line on the HUD", tHUD contains "VECTORGRID" and tHUD contains "SESSION", true) & return after tLog
+-- N twice, P once: one session on (wraps to 1 from the newest), then back
+put empty into tErr
+try
+   repeat for each item tN in "110,0,110,0,112,0"
+      dispatch "VGrid.TestKeys" to tS with tN
+      repeat 2
+         dispatch "Game.OnUpdate" to tS
+      end repeat
+   end repeat
+catch tE
+   put line 1 of tE into tErr
+end try
+put ck("N N P plays", tErr, empty) & return after tLog
+put value("VGrid.State()", tS) into tState
+put ck("N N P = first session", vgWord(tState, "focus"), 1) & return after tLog
+-- a click where the session's first building shows picks it
+put value("VGrid.FirstHere()", tS) into tFirst
+put value("VGrid.Where(" & tFirst & ")", tS) into tW
+if tW is not empty then dispatch "Game.OnClick" to tS with round(item 1 of tW), round(item 2 of tW), 1
+put ck("click picks a building of the session", value("VGrid.Picked()", tS) is not empty, true) & return after tLog
+-- W, V, L, keys: no error
+put empty into tErr
+try
+   dispatch "VGrid.TestKeys" to tS with "119"
+   repeat 2
+      dispatch "Game.OnUpdate" to tS
+   end repeat
+   put value("VGrid.State()", tS) into tState
+   dispatch "VGrid.TestKeys" to tS with "118,108,65361"
+   repeat 3
+      dispatch "Game.OnUpdate" to tS
+   end repeat
+   dispatch "VGrid.TestKeys" to tS with "0"
+   repeat 20
+      dispatch "Game.OnUpdate" to tS
+   end repeat
+catch tE
+   put line 1 of tE into tErr
+end try
+put ck("W V L arrows play", tErr, empty) & return after tLog
+put ck("W: the whole calendar", vgWord(tState, "whole"), "true") & return after tLog
+put value("VGrid.State()", tS) into tState
+put ck("V after W: back on the session, view ISO, names on", vgWord(tState, "whole") && vgWord(tState, "view") && vgWord(tState, "names"), "false 1 true") & return after tLog
+-- go to session 10 by the hook: its city drawn (its buildings + the lit blocks)
+dispatch "VGrid.FocusOn" to tS with 10
+put value("VGrid.State()", tS) into tState
+put ck("session 10 drawn", vgWord(tState, "focus") && (vgWord(tState, "drawn") > 1), "10 true") & return after tLog
+put "INFO " & tState & return after tLog
+dispatch "Game.OnStop" to tS
+stop using stack "VGridTest"
+delete stack "VGridTest"
+return tLog
+--HANDLERS--
+function vgWord pState, pKey
+   local i
+   repeat with i = 1 to the number of words of pState - 1
+      if word i of pState is pKey then return word i + 1 of pState
+   end repeat
+   return empty
+end vgWord

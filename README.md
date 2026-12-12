@@ -23,6 +23,23 @@ stack "Imagine this as 3D cities" (in `LIB_LLMOUT/Read/LIB_VectorMap/`).
   headless engines, 8 checks), `tests/play_hidden.py` (the card in the Python engine through the xt3d bench host: a real camera, a click on a
   building, pictures; run with `xtalk_py/.venv/bin/python -I`).
 
+## Step 2 (11 Dec 2026): every working session on one calendar, joined by roads
+
+- **Sessions:** `python3 -I tools/make_vectormap.py --sessions` lists the working sessions (a quiet spell of 3 hours
+  in every repo ends one); `--all-sessions` freezes each finished one as `maps/sessions/<start>.vmap` (+ `INDEX.txt`).
+  Run it at the start of every session, so branch names are kept before the branches are deleted. Names of deleted
+  branches also come back from merge commits.
+- **The grid:** `python3 -I tools/make_grid.py` writes `maps/grid.vgrid`: a calendar (a column a weekday, a row a week),
+  a day's sessions on 3 x 2 plots in its cell, every city laid out as the day card lays it out, and roads: a repo from
+  one session to the next one it was worked in, along the streets, a lane a repo. `tools/grid_svg.py` draws it from
+  above as `maps/grid_top.svg` (no engine needed).
+- **The card:** `LIB_DEV/VectorMap/Vibecode3D_Play_VectorGrid.livecodescript`; play it with `VectorGrid.exe` here or
+  `Game_Player.exe VectorGrid`. N / P next / previous session, W the whole calendar, arrows / + - / V / L as in the day
+  card, click a building for its line or another plot to go there.
+- **Tests:** `tests/t_vectorgrid.txt` (stand-ins, 14 checks) and `tests/t_vectorgrid_player.txt` (real Engine 1, 9
+  checks), both engines; `tests/play_grid_hidden.py` (Python engine: clicks, keys, pictures); `tests/check_table.py`
+  now 14 checks (merge names, sessions, every commit in one session).
+
 ## Where it goes next
 
 The owner, after step 1: not a way to order the work, but a way to SEE it: all our sessions as one great game
