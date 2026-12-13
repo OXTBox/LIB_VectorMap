@@ -1,0 +1,8 @@
+# VectorMap table, session 2026-12-12_1435 (2026-12-12 14:35 - 2026-12-12 15:46), made 2026-12-13 12:19 by LIB_VectorMap/tools/make_vectormap.py (columns: see its header)
+# made with the Priority Tube at rev 88 · f5d67fe0
+# system	concept	feature	kind	footprint	height	glow	colour	beacons	label	commits	lines	last	note
+TOOLS	LIB_DEV	handoff-12dec	factory	2	11	1.00	red	f1-12,f1-13,ISSUE0057	handoff-12dec	3	43	15:46	ISSUES 0057 and handoff details, 12 Dec
+SYSTEM	LIB_SYSTEM	lock-messages	toolshed	5	12	1.00	red	ISSUE0048,ISSUE0057	lock-messages	3	55	15:46	ISSUES 0057 and handoff details, 12 Dec
+TOOLS	LIB_VectorMap	session-maps-12dec	factory	3	7	0.30	gold		session-maps-12dec	1	37	14:35	Session 2026-12-11_2009 frozen, calendar rebuilt
+ENGINES	xtalk_py	glyph-pictures	tower	6	11	1.00	gold	f1-13,ISSUE0049	glyph-pictures	2	135	15:46	sort keeps a field's pictures with their lines (measured 12 Dec)
+ENGINES	xtalk_py	lock-messages	tower	5	12	0.48	gold	f1-12,ISSUE0048	lock-messages	2	211	14:53	Facts: lock messages and the open messages when the card changes (measured 12 Dec)
