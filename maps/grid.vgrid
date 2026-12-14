@@ -1,5 +1,5 @@
-# VectorMap grid, made 2026-12-13 14:26 by LIB_VectorMap/tools/make_grid.py from maps/sessions (kinds: see its header)
-grid	5000	4000	16200	8600	5	2026-11-09	55	685	60
+# VectorMap grid, made 2026-12-13 19:08 by LIB_VectorMap/tools/make_grid.py from maps/sessions (kinds: see its header)
+grid	5000	4000	16200	8600	5	2026-11-09	56	690	60
 day	2026-11-09	0	0	0	0	16200	8600	0	MON 09 NOV
 day	2026-11-10	1	0	17700	0	33900	8600	0	TUE 10 NOV
 day	2026-11-11	2	0	35400	0	51600	8600	2	WED 11 NOV
@@ -34,7 +34,7 @@ day	2026-12-09	2	4	35400	-40400	51600	-31800	2	WED 09 DEC
 day	2026-12-10	3	4	53100	-40400	69300	-31800	2	THU 10 DEC
 day	2026-12-11	4	4	70800	-40400	87000	-31800	3	FRI 11 DEC
 day	2026-12-12	5	4	88500	-40400	104700	-31800	2	SAT 12 DEC
-day	2026-12-13	6	4	106200	-40400	122400	-31800	0	SUN 13 DEC
+day	2026-12-13	6	4	106200	-40400	122400	-31800	1	SUN 13 DEC
 plot	2026-11-11_0826	2026-11-11	0	35400	4600	40400	8600	37900	6600	2	1	1	20	2026-11-11 08:26	2026-11-11 09:51
 block	2026-11-11_0826	xt3D_Raylib_Livecode_Bridge	ENGINES	37720	6420	1
 building	2026-11-11_0826	37900	6600	360	ENGINES	xt3D_Raylib_Livecode_Bridge	master	tower	75	20	1.00	green		master	2	76355	09:51	Window guards, raylib log file, double-click build, Mixamo animation
@@ -1240,3 +1240,13 @@ building	2026-12-12_2126	98478	-33704	232	TOOLS	LIB_ig3d	popup-ink	factory	2	7	0
 building	2026-12-12_2126	94226	-34304	232	SYSTEM	LIB_PUBLIC	main	toolshed	2	10	0.87	green		main	2	56	23:36	POSTED: 12 Dec post
 building	2026-12-12_2126	95122	-34368	360	SYSTEM	LIB_SYSTEM	main	toolshed	6	6	0.86	green		main	1	20	23:35	12 Dec work merged: issues and STATUS
 building	2026-12-12_2126	96034	-34320	264	SYSTEM	LIB_SYSTEM	lock-messages	toolshed	3	8	0.46	red	ISSUE0051,ISSUE0058	lock-messages	2	20	22:03	ISSUES 0058: the Python window lets see-through graphics take clicks
+plot	2026-12-13_1221	2026-12-13	0	106200	-35800	111200	-31800	108700	-33800	20	5	4	25	2026-12-13 12:21	2026-12-13 14:35
+block	2026-12-13_1221	LIB_DEV	TOOLS	108660	-33980	1
+block	2026-12-13_1221	LIB_SCREENS	BLOCKS	106620	-33980	2
+block	2026-12-13_1221	LIB_SYSTEM	SYSTEM	110516	-33884	1
+block	2026-12-13_1221	LIB_VectorMap	TOOLS	109440	-33916	1
+building	2026-12-13_1221	106800	-33800	360	BLOCKS	LIB_SCREENS	menu-maker-2	library	9	13	1.00	gold	s1-05	menu-maker-2	2	604	14:35	s1-05 built, waits for the owner's look: notes
+building	2026-12-13_1221	107820	-33800	360	BLOCKS	LIB_SCREENS	menu-maker-1	library	16	25	0.70	gold	s1-04,s1-19	menu-maker-1	7	2410	13:38	Menu Screen Maker: the list's line spacing is automatic, as the owner had it
+building	2026-12-13_1221	108840	-33800	360	TOOLS	LIB_DEV	menu-maker-plan	factory	6	19	1.00	gold	s1-03,s1-04,s1-05,s1-19	menu-maker-plan	6	166	14:35	s1-05 built, waits for the owner's look: notes
+building	2026-12-13_1221	109588	-33768	296	TOOLS	LIB_VectorMap	session-maps-13dec	factory	4	10	0.95	gold		session-maps-13dec	2	84	14:26	Session maps refreshed, grid rebuilt
+building	2026-12-13_1221	110648	-33752	264	SYSTEM	LIB_SYSTEM	issue-0059-message-lock	toolshed	3	11	1.00	gold	s1-05	issue-0059-message-lock	3	26	14:35	s1-05 built, waits for the owner's look: notes
