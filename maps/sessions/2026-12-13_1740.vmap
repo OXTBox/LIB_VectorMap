@@ -1,0 +1,16 @@
+# VectorMap table, session 2026-12-13_1740 (2026-12-13 17:40 - 2026-12-13 21:42), made 2026-12-14 09:56 by LIB_VectorMap/tools/make_vectormap.py (columns: see its header)
+# made with the Priority Tube at rev 98 · adff3607
+# system	concept	feature	kind	footprint	height	glow	colour	beacons	label	commits	lines	last	note
+TOOLS	LIB_DEV	vector-text-plan	factory	6	13	1.00	gold	s1-06,s1-22,s1-24	vector-text-plan	3	168	21:41	Handoff 13 Dec, end of the day: next is Fade (s1-24), top of the tube; s1-22 done
+TOOLS	LIB_DEV	game-under-menu	factory	6	11	0.56	gold	s1-06	game-under-menu	2	102	19:09	Handoff 13 Dec late: next is s1-06
+TOOLS	LIB_DEV	menu-maker-plan	factory	4	8	0.30	gold	s1-05,s1-06	menu-maker-plan	1	78	17:40	Handoff 13 Dec night: next is s1-06; tube: s1-05 done
+SYSTEM	LIB_PUBLIC	main	toolshed	4	19	1.00	green		main	6	135	21:42	Posted: vector letters
+BLOCKS	LIB_SCREENS	menu-maker-vector	library	11	16	1.00	gold	s1-22,s1-24	menu-maker-vector	3	907	21:41	Plan: the Fade slider is next (s1-24, the owner's idea); every letter style stays
+BLOCKS	LIB_SCREENS	vector-text-plan	library	2	8	0.75	gold	s1-06	vector-text-plan	1	74	20:16	Plan: vector letters as the default lettering of menu screens (the owner's idea), befor...
+BLOCKS	LIB_SCREENS	menu-maker-game	library	8	14	0.56	gold		menu-maker-game	2	897	19:09	The owner's Antack main menu; plan: a game under the menu is done
+BLOCKS	LIB_SCREENS	menu-maker-2	library	2	4	0.30	gold		menu-maker-2	1	4	17:40	Plans: steps 1 and 2 are done
+SYSTEM	LIB_SYSTEM	vector-text-plan	toolshed	1	7	1.00	gold	s1-06	vector-text-plan	2	6	21:41	Status: vector letters and tabs merged, next is Fade
+SYSTEM	LIB_SYSTEM	main	toolshed	1	5	0.56	green		main	1	8	19:09	STATUS: games play under the menu
+SYSTEM	LIB_SYSTEM	issue-0059-message-lock	toolshed	3	6	0.30	gold		issue-0059-message-lock	1	11	17:40	STATUS and issue 0059: merged
+TOOLS	LIB_VectorMap	session-maps-13dec-3	factory	2	5	1.00	gold		session-maps-13dec-3	1	6	21:41	Session maps refreshed, grid rebuilt (the evening of 13 Dec freezes next time)
+TOOLS	LIB_VectorMap	session-maps-13dec-2	factory	3	7	0.56	gold		session-maps-13dec-2	1	29	19:09	Session of 13 Dec (afternoon) frozen, grid rebuilt

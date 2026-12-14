@@ -1,5 +1,5 @@
-# VectorMap grid, made 2026-12-13 21:40 by LIB_VectorMap/tools/make_grid.py from maps/sessions (kinds: see its header)
-grid	5000	4000	16200	8600	5	2026-11-09	56	690	60
+# VectorMap grid, made 2026-12-14 09:56 by LIB_VectorMap/tools/make_grid.py from maps/sessions (kinds: see its header)
+grid	5000	4000	16200	8600	5	2026-11-09	57	703	60
 day	2026-11-09	0	0	0	0	16200	8600	0	MON 09 NOV
 day	2026-11-10	1	0	17700	0	33900	8600	0	TUE 10 NOV
 day	2026-11-11	2	0	35400	0	51600	8600	2	WED 11 NOV
@@ -34,7 +34,7 @@ day	2026-12-09	2	4	35400	-40400	51600	-31800	2	WED 09 DEC
 day	2026-12-10	3	4	53100	-40400	69300	-31800	2	THU 10 DEC
 day	2026-12-11	4	4	70800	-40400	87000	-31800	3	FRI 11 DEC
 day	2026-12-12	5	4	88500	-40400	104700	-31800	2	SAT 12 DEC
-day	2026-12-13	6	4	106200	-40400	122400	-31800	1	SUN 13 DEC
+day	2026-12-13	6	4	106200	-40400	122400	-31800	2	SUN 13 DEC
 plot	2026-11-11_0826	2026-11-11	0	35400	4600	40400	8600	37900	6600	2	1	1	20	2026-11-11 08:26	2026-11-11 09:51
 block	2026-11-11_0826	xt3D_Raylib_Livecode_Bridge	ENGINES	37720	6420	1
 building	2026-11-11_0826	37900	6600	360	ENGINES	xt3D_Raylib_Livecode_Bridge	master	tower	75	20	1.00	green		master	2	76355	09:51	Window guards, raylib log file, double-click build, Mixamo animation
@@ -1250,3 +1250,22 @@ building	2026-12-13_1221	107820	-33800	360	BLOCKS	LIB_SCREENS	menu-maker-1	libra
 building	2026-12-13_1221	108840	-33800	360	TOOLS	LIB_DEV	menu-maker-plan	factory	6	19	1.00	gold	s1-03,s1-04,s1-05,s1-19	menu-maker-plan	6	166	14:35	s1-05 built, waits for the owner's look: notes
 building	2026-12-13_1221	109588	-33768	296	TOOLS	LIB_VectorMap	session-maps-13dec	factory	4	10	0.95	gold		session-maps-13dec	2	84	14:26	Session maps refreshed, grid rebuilt
 building	2026-12-13_1221	110648	-33752	264	SYSTEM	LIB_SYSTEM	issue-0059-message-lock	toolshed	3	11	1.00	gold	s1-05	issue-0059-message-lock	3	26	14:35	s1-05 built, waits for the owner's look: notes
+plot	2026-12-13_1740	2026-12-13	1	111800	-35800	116800	-31800	114300	-33800	25	13	5	19	2026-12-13 17:40	2026-12-13 21:42
+block	2026-12-13_1740	LIB_DEV	TOOLS	115642	-33460	3
+block	2026-12-13_1740	LIB_PUBLIC	SYSTEM	114590	-33996	1
+block	2026-12-13_1740	LIB_SCREENS	BLOCKS	111818	-33460	4
+block	2026-12-13_1740	LIB_SYSTEM	SYSTEM	115486	-33900	3
+block	2026-12-13_1740	LIB_VectorMap	TOOLS	112534	-33932	2
+building	2026-12-13_1740	111998	-33280	360	BLOCKS	LIB_SCREENS	menu-maker-vector	library	11	16	1.00	gold	s1-22,s1-24	menu-maker-vector	3	907	21:41	Plan: the Fade slider is next (s1-24, the owner's idea); every letter style stays
+building	2026-12-13_1740	112954	-33216	232	BLOCKS	LIB_SCREENS	vector-text-plan	library	2	8	0.75	gold	s1-06	vector-text-plan	1	74	20:16	Plan: vector letters as the default lettering of menu screens (the owner's idea), befor...
+building	2026-12-13_1740	113910	-33280	360	BLOCKS	LIB_SCREENS	menu-maker-game	library	8	14	0.56	gold		menu-maker-game	2	897	19:09	The owner's Antack main menu; plan: a game under the menu is done
+building	2026-12-13_1740	114866	-33216	232	BLOCKS	LIB_SCREENS	menu-maker-2	library	2	4	0.30	gold		menu-maker-2	1	4	17:40	Plans: steps 1 and 2 are done
+building	2026-12-13_1740	115822	-33280	360	TOOLS	LIB_DEV	vector-text-plan	factory	6	13	1.00	gold	s1-06,s1-22,s1-24	vector-text-plan	3	168	21:41	Handoff 13 Dec, end of the day: next is Fade (s1-24), top of the tube; s1-22 done
+building	2026-12-13_1740	116602	-33280	360	TOOLS	LIB_DEV	game-under-menu	factory	6	11	0.56	gold	s1-06	game-under-menu	2	102	19:09	Handoff 13 Dec late: next is s1-06
+building	2026-12-13_1740	111966	-33848	296	TOOLS	LIB_DEV	menu-maker-plan	factory	4	8	0.30	gold	s1-05,s1-06	menu-maker-plan	1	78	17:40	Handoff 13 Dec night: next is s1-06; tube: s1-05 done
+building	2026-12-13_1740	112650	-33816	232	TOOLS	LIB_VectorMap	session-maps-13dec-3	factory	2	5	1.00	gold		session-maps-13dec-3	1	6	21:41	Session maps refreshed, grid rebuilt (the evening of 13 Dec freezes next time)
+building	2026-12-13_1740	113678	-33832	264	TOOLS	LIB_VectorMap	session-maps-13dec-2	factory	3	7	0.56	gold		session-maps-13dec-2	1	29	19:09	Session of 13 Dec (afternoon) frozen, grid rebuilt
+building	2026-12-13_1740	114738	-33848	296	SYSTEM	LIB_PUBLIC	main	toolshed	4	19	1.00	green		main	6	135	21:42	Posted: vector letters
+building	2026-12-13_1740	115586	-33800	200	SYSTEM	LIB_SYSTEM	vector-text-plan	toolshed	1	7	1.00	gold	s1-06	vector-text-plan	2	6	21:41	Status: vector letters and tabs merged, next is Fade
+building	2026-12-13_1740	116386	-33800	200	SYSTEM	LIB_SYSTEM	main	toolshed	1	5	0.56	green		main	1	8	19:09	STATUS: games play under the menu
+building	2026-12-13_1740	111950	-34368	264	SYSTEM	LIB_SYSTEM	issue-0059-message-lock	toolshed	3	6	0.30	gold		issue-0059-message-lock	1	11	17:40	STATUS and issue 0059: merged
