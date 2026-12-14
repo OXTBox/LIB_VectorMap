@@ -1,0 +1,8 @@
+# VectorMap table, session 2026-12-13_1221 (2026-12-13 12:21 - 2026-12-13 14:35), made 2026-12-13 19:08 by LIB_VectorMap/tools/make_vectormap.py (columns: see its header)
+# made with the Priority Tube at rev 92 · 3ed0e1e4
+# system	concept	feature	kind	footprint	height	glow	colour	beacons	label	commits	lines	last	note
+TOOLS	LIB_DEV	menu-maker-plan	factory	6	19	1.00	gold	s1-03,s1-04,s1-05,s1-19	menu-maker-plan	6	166	14:35	s1-05 built, waits for the owner's look: notes
+BLOCKS	LIB_SCREENS	menu-maker-2	library	9	13	1.00	gold	s1-05	menu-maker-2	2	604	14:35	s1-05 built, waits for the owner's look: notes
+BLOCKS	LIB_SCREENS	menu-maker-1	library	16	25	0.70	gold	s1-04,s1-19	menu-maker-1	7	2410	13:38	Menu Screen Maker: the list's line spacing is automatic, as the owner had it
+SYSTEM	LIB_SYSTEM	issue-0059-message-lock	toolshed	3	11	1.00	gold	s1-05	issue-0059-message-lock	3	26	14:35	s1-05 built, waits for the owner's look: notes
+TOOLS	LIB_VectorMap	session-maps-13dec	factory	4	10	0.95	gold		session-maps-13dec	2	84	14:26	Session maps refreshed, grid rebuilt
