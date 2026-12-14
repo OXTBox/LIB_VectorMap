@@ -1,5 +1,5 @@
-# VectorMap grid, made 2026-12-12 14:35 by LIB_VectorMap/tools/make_grid.py from maps/sessions (kinds: see its header)
-grid	5000	4000	16200	8600	5	2026-11-09	53	663	60
+# VectorMap grid, made 2026-12-13 14:26 by LIB_VectorMap/tools/make_grid.py from maps/sessions (kinds: see its header)
+grid	5000	4000	16200	8600	5	2026-11-09	55	685	60
 day	2026-11-09	0	0	0	0	16200	8600	0	MON 09 NOV
 day	2026-11-10	1	0	17700	0	33900	8600	0	TUE 10 NOV
 day	2026-11-11	2	0	35400	0	51600	8600	2	WED 11 NOV
@@ -33,7 +33,7 @@ day	2026-12-08	1	4	17700	-40400	33900	-31800	1	TUE 08 DEC
 day	2026-12-09	2	4	35400	-40400	51600	-31800	2	WED 09 DEC
 day	2026-12-10	3	4	53100	-40400	69300	-31800	2	THU 10 DEC
 day	2026-12-11	4	4	70800	-40400	87000	-31800	3	FRI 11 DEC
-day	2026-12-12	5	4	88500	-40400	104700	-31800	0	SAT 12 DEC
+day	2026-12-12	5	4	88500	-40400	104700	-31800	2	SAT 12 DEC
 day	2026-12-13	6	4	106200	-40400	122400	-31800	0	SUN 13 DEC
 plot	2026-11-11_0826	2026-11-11	0	35400	4600	40400	8600	37900	6600	2	1	1	20	2026-11-11 08:26	2026-11-11 09:51
 block	2026-11-11_0826	xt3D_Raylib_Livecode_Bridge	ENGINES	37720	6420	1
@@ -1199,3 +1199,44 @@ building	2026-12-11_2009	86438	-33532	360	TOOLS	LIB_VectorMap	grid-plan	factory	
 building	2026-12-11_2009	82530	-34100	296	SYSTEM	LIB_PUBLIC	main	toolshed	4	19	1.00	green		main	6	138	23:20	POSTED: discussion 12
 building	2026-12-11_2009	83378	-34052	200	SYSTEM	LIB_SYSTEM	main	toolshed	1	8	0.89	green		main	2	14	22:50	STATUS: VectorGrid after his look (no roads)
 building	2026-12-11_2009	84178	-34052	200	SYSTEM	LIB_SYSTEM	neon-gallery	toolshed	1	9	0.38	gold		neon-gallery	3	10	20:32	STATUS: the hand gallery online, handoff for 12 Dec
+plot	2026-12-12_1435	2026-12-12	0	88500	-35800	93500	-31800	91000	-33800	11	5	4	12	2026-12-12 14:35	2026-12-12 15:46
+block	2026-12-12_1435	LIB_DEV	TOOLS	90812	-33852	1
+block	2026-12-12_1435	LIB_SYSTEM	SYSTEM	92508	-33948	1
+block	2026-12-12_1435	LIB_VectorMap	TOOLS	91464	-33884	1
+block	2026-12-12_1435	xtalk_py	ENGINES	89164	-33980	2
+building	2026-12-12_1435	89344	-33800	360	ENGINES	xtalk_py	glyph-pictures	tower	6	11	1.00	gold	f1-13,ISSUE0049	glyph-pictures	2	135	15:46	sort keeps a field's pictures with their lines (measured 12 Dec)
+building	2026-12-12_1435	90168	-33784	328	ENGINES	xtalk_py	lock-messages	tower	5	12	0.48	gold	f1-12,ISSUE0048	lock-messages	2	211	14:53	Facts: lock messages and the open messages when the card changes (measured 12 Dec)
+building	2026-12-12_1435	90928	-33736	232	TOOLS	LIB_DEV	handoff-12dec	factory	2	11	1.00	red	f1-12,f1-13,ISSUE0057	handoff-12dec	3	43	15:46	ISSUES 0057 and handoff details, 12 Dec
+building	2026-12-12_1435	91596	-33752	264	TOOLS	LIB_VectorMap	session-maps-12dec	factory	3	7	0.30	gold		session-maps-12dec	1	37	14:35	Session 2026-12-11_2009 frozen, calendar rebuilt
+building	2026-12-12_1435	92672	-33784	328	SYSTEM	LIB_SYSTEM	lock-messages	toolshed	5	12	1.00	red	ISSUE0048,ISSUE0057	lock-messages	3	55	15:46	ISSUES 0057 and handoff details, 12 Dec
+plot	2026-12-12_2126	2026-12-12	1	94100	-35800	99100	-31800	96600	-33800	24	17	13	14	2026-12-12 21:26	2026-12-13 00:06
+block	2026-12-12_2126	LIB_AUDIO	BLOCKS	95802	-33252	1
+block	2026-12-12_2126	LIB_DEV	TOOLS	94110	-33916	4
+block	2026-12-12_2126	LIB_EDITOR	TOOLS	96942	-33788	1
+block	2026-12-12_2126	LIB_EMITTERS	BLOCKS	96542	-33252	1
+block	2026-12-12_2126	LIB_GIF	TOOLS	97742	-33788	1
+block	2026-12-12_2126	LIB_GUI	BLOCKS	97462	-33252	1
+block	2026-12-12_2126	LIB_MENU	BLOCKS	98082	-33348	1
+block	2026-12-12_2126	LIB_PUBLIC	SYSTEM	94110	-34420	1
+block	2026-12-12_2126	LIB_SCREENS	BLOCKS	98858	-33284	1
+block	2026-12-12_2126	LIB_SYSTEM	SYSTEM	94942	-34548	2
+block	2026-12-12_2126	LIB_ig3d	TOOLS	98362	-33820	1
+block	2026-12-12_2126	Vibecode3D	ENGINES	94110	-33252	1
+block	2026-12-12_2126	xt3D_Raylib_Livecode_Bridge	ENGINES	94910	-33284	1
+building	2026-12-12_2126	94210	-33152	200	ENGINES	Vibecode3D	popup-ink	tower	1	6	0.46	gold		popup-ink	1	13	22:03	Popup text white in OXT-Beyond, black in LiveCode, set just before the popup command (o...
+building	2026-12-12_2126	95026	-33168	232	ENGINES	xt3D_Raylib_Livecode_Bridge	popup-ink	tower	2	7	0.46	gold		popup-ink	1	30	22:03	Popup text white in OXT-Beyond, black in LiveCode, set just before the popup command (o...
+building	2026-12-12_2126	95902	-33152	200	BLOCKS	LIB_AUDIO	popup-ink	library	1	6	0.46	gold		popup-ink	1	13	22:03	Popup text white in OXT-Beyond, black in LiveCode, set just before the popup command (o...
+building	2026-12-12_2126	96642	-33152	200	BLOCKS	LIB_EMITTERS	popup-ink	library	1	10	0.57	gold		popup-ink	2	63	22:27	Energy Editor: About has a way back (button, click anywhere, Escape); arrow keys stay o...
+building	2026-12-12_2126	97562	-33152	200	BLOCKS	LIB_GUI	popup-ink	library	1	6	0.46	gold		popup-ink	1	13	22:03	Popup text white in OXT-Beyond, black in LiveCode, set just before the popup command (o...
+building	2026-12-12_2126	98230	-33200	296	BLOCKS	LIB_MENU	menu-contrast	library	4	14	0.46	gold	m1-01	menu-contrast	2	919	22:03	Popup text white in OXT-Beyond, black in LiveCode, set just before the popup command (o...
+building	2026-12-12_2126	98974	-33168	232	BLOCKS	LIB_SCREENS	menu-maker-plan	library	2	12	1.00	hotpink	s1-03	menu-maker-plan	2	203	00:06	Menu Screen Maker: the owner's answers (13 Dec)
+building	2026-12-12_2126	94274	-33752	328	TOOLS	LIB_DEV	menu-maker-plan	factory	5	10	1.00	hotpink	s1-03	menu-maker-plan	2	59	00:06	Menu Screen Maker: the owner's answers (13 Dec)
+building	2026-12-12_2126	94990	-33720	264	TOOLS	LIB_DEV	main	factory	3	6	0.86	green	f1-12,f1-13,m1-01	main	1	13	23:35	Tube: f1-12, f1-13, m1-01 done; handoff says merged
+building	2026-12-12_2126	95722	-33768	360	TOOLS	LIB_DEV	popup-ink	factory	10	11	0.57	gold		popup-ink	2	91	22:27	Handoff: menus done by the owner's word; Energy Editor About
+building	2026-12-12_2126	96422	-33688	200	TOOLS	LIB_DEV	handoff-12dec	factory	1	4	0.30	gold	m1-01	handoff-12dec	1	2	21:26	Handoff: m1-01 follows the owner's popup colour rule
+building	2026-12-12_2126	97042	-33688	200	TOOLS	LIB_EDITOR	popup-ink	factory	1	6	0.46	gold		popup-ink	1	19	22:03	Popup text white in OXT-Beyond, black in LiveCode, set just before the popup command (o...
+building	2026-12-12_2126	97842	-33688	200	TOOLS	LIB_GIF	popup-ink	factory	1	6	0.46	gold		popup-ink	1	14	22:03	Popup text white in OXT-Beyond, black in LiveCode, set just before the popup command (o...
+building	2026-12-12_2126	98478	-33704	232	TOOLS	LIB_ig3d	popup-ink	factory	2	7	0.46	gold		popup-ink	1	32	22:03	Popup text white in OXT-Beyond, black in LiveCode, set just before the popup command (o...
+building	2026-12-12_2126	94226	-34304	232	SYSTEM	LIB_PUBLIC	main	toolshed	2	10	0.87	green		main	2	56	23:36	POSTED: 12 Dec post
+building	2026-12-12_2126	95122	-34368	360	SYSTEM	LIB_SYSTEM	main	toolshed	6	6	0.86	green		main	1	20	23:35	12 Dec work merged: issues and STATUS
+building	2026-12-12_2126	96034	-34320	264	SYSTEM	LIB_SYSTEM	lock-messages	toolshed	3	8	0.46	red	ISSUE0051,ISSUE0058	lock-messages	2	20	22:03	ISSUES 0058: the Python window lets see-through graphics take clicks
