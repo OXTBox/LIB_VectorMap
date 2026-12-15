@@ -1,0 +1,13 @@
+# VectorMap table, session 2026-12-14_0957 (2026-12-14 09:57 - 2026-12-14 13:01), made 2026-12-14 22:08 by LIB_VectorMap/tools/make_vectormap.py (columns: see its header)
+# made with the Priority Tube at rev 115 · 0c5c6e52
+# system	concept	feature	kind	footprint	height	glow	colour	beacons	label	commits	lines	last	note
+TOOLS	LIB_DEV	menu-maker-3	factory	2	8	0.99	gold	s1-06	menu-maker-3	1	78	12:58	Game Player answers menu actions and needs (s1-06); handoff
+TOOLS	LIB_DEV	main	factory	1	4	0.67	green		main	1	4	11:35	Handoff 14 Dec: pushed
+TOOLS	LIB_DEV	menu-maker-fade	factory	4	11	0.59	gold	s1-06,s1-24	menu-maker-fade	2	133	11:14	Tube: s1-24 done; handoff 14 Dec: next is s1-06
+SYSTEM	LIB_PUBLIC	main	toolshed	2	9	0.68	green		main	2	38	11:36	Posted: Fade
+BLOCKS	LIB_SCREENS	menu-maker-3	library	9	14	1.00	gold	s1-06	menu-maker-3	2	836	13:01	s1-06: hand-written lines without an id, the action list is read again at each menu, te...
+BLOCKS	LIB_SCREENS	menu-maker-fade	library	9	21	0.59	gold	s1-24	menu-maker-fade	6	413	11:14	Fade: plain ink on backgrounds that are neither black nor white (the owner, 14 Dec)
+SYSTEM	LIB_SYSTEM	main	toolshed	1	4	0.67	green		main	1	2	11:35	Status: Fade pushed
+SYSTEM	LIB_SYSTEM	menu-maker-fade	toolshed	1	10	0.59	gold	s1-06	menu-maker-fade	3	13	11:14	Status: Fade merged, next is s1-06
+TOOLS	LIB_VectorMap	session-maps-14dec-b	factory	2	5	0.97	gold		session-maps-14dec-b	1	5	12:52	Session maps of 14 Dec, the rest of the morning
+TOOLS	LIB_VectorMap	session-maps-14dec	factory	3	8	0.30	gold		session-maps-14dec	1	45	09:57	Session of 13 Dec (evening) frozen, grid rebuilt
